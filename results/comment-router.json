@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-01T23:47:48.861Z",
+  "updated_at": "2026-12-01T23:52:01.554Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6886168631:2026-11-14T23:52:39Z:re_review",
-      "comment_id": "6886168631",
-      "comment_version_key": "6886168631:2026-11-14T23:52:39Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6886168631",
-      "comment_created_at": "2026-11-14T23:52:39Z",
-      "comment_updated_at": "2026-11-14T23:52:39Z",
-      "comment_body_sha256": "583c80630a252f8e8ce4e45c14a4ac74fe5529d8c2689b24078678d5b5584bfd",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — round 3 fixes are in (head 1e502cd5e72, 0 behind upstream/main). addressed: historical catalog hashes preserved byte-identical (new withlegacyskillselectioncompanionabsent transform, catalogs regenerated), input-truncation marking before digest suffix, canonical audit decoder reused, unrelated bootstrap extraction reverted, stale sequence cache invalidated, stale gateway validators regenerated (gateway 21/21 green), test hygiene, plus a pre-companion upgrade regression test. live-gateway proof in the pr body (round 3 section): real tool-boundary skill read → running gateway → shipped cli readback. focused suites green (catalog 203/203, audit 37, commands 36, gateway 21, skill-selection incl. new tests), tsgo:core clean, oxfmt clean",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-11-30T18:39:03.256Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6886425976:2026-11-15T00:14:12Z:re_review",
       "comment_id": "6886425976",
@@ -38334,6 +38307,51 @@
       "status": "skipped",
       "processed_at": "2026-12-01T23:47:48.861Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:210125:7329846807:2026-12-01T23:51:03Z:re_review",
+      "comment_id": "7329846807",
+      "comment_version_key": "7329846807:2026-12-01T23:51:03Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/210125#issuecomment-7329846807",
+      "comment_created_at": "2026-12-01T23:51:03Z",
+      "comment_updated_at": "2026-12-01T23:51:03Z",
+      "comment_body_sha256": "af6a15e84103b9aca87ae7b6867bb8f8947a3a02d66ba726f443458301009cd3",
+      "repo": "openclaw/openclaw",
+      "issue_number": 210125,
+      "author": "rogerallen1",
+      "author_id": 113236494,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-01T23:51:59.985Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "integrated-side-effect-01dec",
+        "head_sha": "a159f8fc3ccc4683b1b4977b05206414c96f64f8"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
