@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:09:51.180Z",
+  "updated_at": "2026-12-02T00:09:51.588Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6901859585:2026-11-15T21:45:05Z:re_review",
-      "comment_id": "6901859585",
-      "comment_version_key": "6901859585:2026-11-15T21:45:05Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6901859585",
-      "comment_created_at": "2026-11-15T21:45:05Z",
-      "comment_updated_at": "2026-11-15T21:45:05Z",
-      "comment_body_sha256": "16dfb7dae6d8deddde207693d0fd2969a5408cf5d6dec0a3dff98b6cc4d8d20e",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — round 8 is in (head d541860e07a, 0 behind upstream/main). fixes the last p2: schema readiness is now bound to the owning sqlite transaction (rollback/invalidate clear the established flag + warm count), so a rolled-back lazy ddl recreates instead of failing with no such table. new regression test recreates companion schema after lazy creation rolls back. suites green (skill-selection 8/8 incl. rollback-schema + v22 upgrade, hidden+runtime 17/17, gateway 21/21, tsgo:core + oxfmt clean). round 7 22→40 boot + live-gateway cli proof stands; real-agent/model trigger remains environment-blocked as documented. owner decision on default collection still open",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-11-30T18:39:03.256Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6902393018:2026-11-15T22:26:29Z:re_review",
       "comment_id": "6902393018",
@@ -38463,6 +38436,51 @@
         "kind": "pull_request",
         "branch": "fix/discord-dm-throttle-retry-210236",
         "head_sha": "3bbd1b935f530ab5392042d74596262cc68c20c7"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:210252:7330196698:2026-12-02T00:08:50Z:re_review",
+      "comment_id": "7330196698",
+      "comment_version_key": "7330196698:2026-12-02T00:08:50Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/210252#issuecomment-7330196698",
+      "comment_created_at": "2026-12-02T00:08:50Z",
+      "comment_updated_at": "2026-12-02T00:08:50Z",
+      "comment_body_sha256": "194a793517b7e025f89617ee9599a30212fb4a5742ce0df9bb029c73693f3a25",
+      "repo": "openclaw/openclaw",
+      "issue_number": 210252,
+      "author": "Tosko4",
+      "author_id": 1294707,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "review again",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-02T00:09:50.074Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "feat/fish-audio-transcription",
+        "head_sha": "8e6778aaf10521aa80ae69ba92da954ce1b13cf5"
       },
       "actions": [
         {
