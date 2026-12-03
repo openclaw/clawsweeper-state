@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-03T18:38:32.368Z",
+  "updated_at": "2026-12-03T18:38:43.270Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:150416:5724031250:2026-09-18T02:10:01Z:re_review",
-      "comment_id": "5724031250",
-      "comment_version_key": "5724031250:2026-09-18T02:10:01Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/150416#issuecomment-5724031250",
-      "comment_created_at": "2026-09-18T02:10:01Z",
-      "comment_updated_at": "2026-09-18T02:10:01Z",
-      "comment_body_sha256": "47ef0d28a45a1fcb5da51ce1e14ad501869a31101dbc1a86d44ecf611191a032",
-      "repo": "openclaw/openclaw",
-      "issue_number": 150416,
-      "author": "tzy-17",
-      "author_id": 56995822,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — real runtime trace added: the regression drives the real handler, real sdk debouncer, real ingress lifecycle, and real timers. before (parent d49937902): 1 merged dispatch; after: 2 dispatches whose routed session keys (via the real resolvemsteamsroutesessionkey) are distinct per thread root (:thread:root-a / :thread:root-b). channel boundary note: live teams/graph is unavailable in this sandbox, so this is the isolated mock-gateway harness covering the changed path (valid boundary proof); live-channel proof remains a stated gap",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-02T22:08:44.873Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:211043:7360353778:2026-12-02T22:11:39Z:re_review",
       "comment_id": "7360353778",
@@ -37775,6 +37748,51 @@
         "kind": "pull_request",
         "branch": "oce/ts-ssh-lifecycle-20261125-a9f3",
         "head_sha": "4bf15542cfe4ec5890cddeedc235dec1b9bd2503"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw-enterprise:7724:7388418978:2026-12-03T18:37:10Z:re_review",
+      "comment_id": "7388418978",
+      "comment_version_key": "7388418978:2026-12-03T18:37:10Z",
+      "comment_url": "https://github.com/openclaw/openclaw-enterprise/pull/7724#issuecomment-7388418978",
+      "comment_created_at": "2026-12-03T18:37:10Z",
+      "comment_updated_at": "2026-12-03T18:37:10Z",
+      "comment_body_sha256": "45a487fa5fd68616a1bb61e2a52429b1981b997ae7d342ed63c73ee38c2af08e",
+      "repo": "openclaw/openclaw-enterprise",
+      "issue_number": 7724,
+      "author": "freeqaz",
+      "author_id": 4573221,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-03T18:38:40.795Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "perf-k8s-parallel-manifest-reconcile",
+        "head_sha": "3b0b88185b5641e8cea683424314c7f12b3736f5"
       },
       "actions": [
         {
