@@ -3,9 +3,9 @@
   "slug": "openclaw-openclaw",
   "display_name": "OpenClaw",
   "target_repo": "openclaw/openclaw",
-  "state": "Planning review",
-  "detail": "Planner is scanning GitHub for the next review candidates. Selected candidates will be offered to the shared review queue.",
-  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/47216785849",
+  "state": "Apply in progress",
+  "detail": "Starting apply/comment-sync run for up to 40 fresh all closes. Close reasons: all. Scan window: 600 records (base_window). Existing Codex automated review comments are updated in place when closing or when comment-only sync is stale by 0 day(s); checkpoints commit every 40 fresh closes; close delay is 2000ms; sync-comments-only=true; item numbers=211627,211776,164294,136976,135178,129366,130219,125333,126532,110337,197048,206140,206187,211634,211635,211640,211645,211646,211652,211653,211660,211666,211667,211669,211672,211674,211675,211676,211678,211681,211682,211684,211685,211688,211690,211693,211696,211705,211706,211710.",
+  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/47207229215",
   "planned_count": null,
   "planned_capacity": null,
   "planned_shards": null,
@@ -19,163 +19,7 @@
   "failed_review_retry_exhaustions": null,
   "bot_owned_proof_decisions_requested": null,
   "bot_owned_proof_dispatches": null,
-  "apply_health": {
-    "schema_version": 1,
-    "generated_at": "2026-12-03T22:23:35.897Z",
-    "target_repo": "openclaw/openclaw",
-    "mode": "close",
-    "status": "ok",
-    "summary": "142 examined; 145/600 action records; 4 closed, 1 comments synced, 140 skipped; cursor at #198576.",
-    "examined": 142,
-    "action_records": 145,
-    "processed": 145,
-    "processed_limit": 600,
-    "close_limit": 40,
-    "closed": 4,
-    "comment_synced": 1,
-    "skipped": 140,
-    "skip_reasons": {
-      "kept_open": 48,
-      "skipped_changed_since_review": 13,
-      "skipped_low_signal_live_guard": 9,
-      "skipped_maintainer_authored": 9,
-      "skipped_protected_label": 41,
-      "skipped_runtime_budget": 2,
-      "skipped_stale_review_comment_sync": 18
-    },
-    "lanes": {
-      "closure": {
-        "processed": 126,
-        "closed": 4,
-        "comment_synced": 0,
-        "skipped": 122,
-        "skip_reasons": {
-          "kept_open": 48,
-          "skipped_changed_since_review": 13,
-          "skipped_low_signal_live_guard": 9,
-          "skipped_maintainer_authored": 9,
-          "skipped_protected_label": 41,
-          "skipped_runtime_budget": 2
-        }
-      },
-      "comment_sync": {
-        "processed": 19,
-        "closed": 0,
-        "comment_synced": 1,
-        "skipped": 18,
-        "skip_reasons": {
-          "skipped_stale_review_comment_sync": 18
-        }
-      }
-    },
-    "next_actions": [
-      {
-        "reason": "kept_open",
-        "count": 48,
-        "bucket": "inspect",
-        "owner": "maintainer",
-        "retryable": false,
-        "label": "Inspect skip",
-        "summary": "Apply reported an unmapped skip bucket.",
-        "next_step": "Inspect the workflow run and add a deterministic mapping if this repeats."
-      },
-      {
-        "reason": "skipped_protected_label",
-        "count": 41,
-        "bucket": "maintainer_review",
-        "owner": "maintainer",
-        "retryable": false,
-        "label": "Maintainer decision",
-        "summary": "A protected label or policy exemption blocks automated pruning.",
-        "next_step": "Confirm the policy should remain, or close manually if it should not."
-      },
-      {
-        "reason": "skipped_stale_review_comment_sync",
-        "count": 18,
-        "bucket": "review_refresh",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Refresh review state",
-        "summary": "The durable review comment is newer than the local review report.",
-        "next_step": "Queue a fresh review instead of overwriting the newer durable comment."
-      },
-      {
-        "reason": "skipped_changed_since_review",
-        "count": 13,
-        "bucket": "review_refresh",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Refresh review",
-        "summary": "The item changed after the review that proposed closing it.",
-        "next_step": "Queue a fresh ClawSweeper review before any close retry."
-      },
-      {
-        "reason": "skipped_maintainer_authored",
-        "count": 9,
-        "bucket": "maintainer_review",
-        "owner": "maintainer",
-        "retryable": false,
-        "label": "Maintainer-authored",
-        "summary": "Automation does not close maintainer-authored items without human judgement.",
-        "next_step": "Route to maintainer review or close manually if the owner agrees."
-      },
-      {
-        "reason": "skipped_low_signal_live_guard",
-        "count": 9,
-        "bucket": "stable_skip",
-        "owner": "none",
-        "retryable": false,
-        "label": "Live close guard",
-        "summary": "Current GitHub state no longer satisfies the low-signal close policy.",
-        "next_step": "Leave the item open until a later review or live-state change makes it eligible."
-      },
-      {
-        "reason": "skipped_runtime_budget",
-        "count": 2,
-        "bucket": "run_budget",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Runtime budget",
-        "summary": "The apply lane stopped because it reached its bounded runtime.",
-        "next_step": "Let the next scheduled run continue; tune runtime or batch size if this repeats."
-      }
-    ],
-    "next_action_buckets": {
-      "inspect": 48,
-      "maintainer_review": 50,
-      "review_refresh": 31,
-      "run_budget": 2,
-      "stable_skip": 9
-    },
-    "cycle": {
-      "basis": "scheduled_close_cursor",
-      "apply_ready_count": 181,
-      "candidate_counts": {
-        "confirmed_proposal": 21,
-        "guarded_retry": 160,
-        "proof_required": 2,
-        "promotion_total": 4,
-        "promotion_eligible": 0,
-        "promotion_cooldown_eligible": 0,
-        "cooldown_eligible_total": 189,
-        "inconsistent_or_stale": 0
-      },
-      "window_size": 142,
-      "estimated_full_cycle_windows": 2,
-      "estimated_full_cycle_minutes": 30,
-      "scheduled_interval_minutes": 15,
-      "label": "181 currently actionable close candidates (21 confirmed proposals, 160 guarded retries, 0/4 promotion probes admitted; 2 require proof; 189 cooldown-eligible backlog (0 promotions); 0 inconsistent or stale records excluded) at 142 records per latest cursor advance: about 2 windows; scheduled cadence alone would take roughly 30 min at 15-minute intervals, while successful windows can continue sooner."
-    },
-    "attention_reasons": [],
-    "cursor_required": true,
-    "cursor": {
-      "path": "results/apply-cursors/openclaw-openclaw.json",
-      "next_after_number": 198576,
-      "next_after_apply_checked_at": "2026-12-03T22:21:38.944Z",
-      "updated_at": "2026-12-03T22:21:43.141Z"
-    },
-    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/47200544610"
-  },
+  "apply_health": null,
   "last_close_apply_health": {
     "schema_version": 1,
     "generated_at": "2026-12-03T22:23:35.897Z",
@@ -333,5 +177,5 @@
     },
     "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/47200544610"
   },
-  "updated_at": "2026-12-03T22:46:43.459Z"
+  "updated_at": "2026-12-03T22:50:12.230Z"
 }
