@@ -1,45 +1,6 @@
 {
-  "updated_at": "2026-12-05T04:21:35.398Z",
+  "updated_at": "2026-12-05T04:23:04.585Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:211479:7405354826:2026-12-04T07:59:37Z:retired",
-      "comment_id": "7405354826",
-      "comment_version_key": "7405354826:2026-12-04T07:59:37Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/211479#issuecomment-7405354826",
-      "comment_created_at": "2026-12-04T07:59:37Z",
-      "comment_updated_at": "2026-12-04T07:59:37Z",
-      "comment_body_sha256": "d46d104a36c25bfa4b5c6831d0725fc02584ad85b1a15ad0703933073d91e07e",
-      "repo": "openclaw/openclaw",
-      "issue_number": 211479,
-      "author": "fuller-stack-dev",
-      "author_id": 263060202,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review\\n\\nhead is now  (docs-only on top of ). status of the items raised in the last review:\\n\\n- **retirement semantics:** independent component verification bound to this head passed 8/8 (api-key and portal routes × both row orders × explicit denials on/off); it is a trusted-fixture comparison, not a fork execution or a live vendor call. old behaviour reproduces 8/8 and the output-cap checks pass 4/4.\\n- **gateway-backed usage/cli:** saladday's live minimax cn run on  reports  with tokens present, transcripts recording , and usage cost (1 days)",
-      "intent": "retired",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-04T08:00:37.210Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "feat/minimax-m4",
-        "head_sha": "048b65aff7c6a068f803dfd8df21171ef31d72ee"
-      },
-      "actions": [
-        {
-          "action": "comment",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:203469:7405358358:2026-12-04T07:59:47Z:re_review",
       "comment_id": "7405358358",
@@ -36825,6 +36786,51 @@
         "kind": "pull_request",
         "branch": "openclaw/browser-back-discards-unsaved-role-edits-ebb235",
         "head_sha": "39c75ad7ac15066034751e0000470bfbf3b1e422"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:212854:7431784349:2026-12-05T04:22:10Z:re_review",
+      "comment_id": "7431784349",
+      "comment_version_key": "7431784349:2026-12-05T04:22:10Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/212854#issuecomment-7431784349",
+      "comment_created_at": "2026-12-05T04:22:10Z",
+      "comment_updated_at": "2026-12-05T04:22:10Z",
+      "comment_body_sha256": "f205bbb2f8fbf9974b7a76a4e8dd49e549faf822c0aaf0d4dfdbb3f8df6069a4",
+      "repo": "openclaw/openclaw",
+      "issue_number": 212854,
+      "author": "joshavant",
+      "author_id": 830519,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-05T04:23:03.075Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "security/discord-voice-tool-policy-20261204",
+        "head_sha": "6f6df38a927187a5bf0060baa45dafefda6f2e2f"
       },
       "actions": [
         {
