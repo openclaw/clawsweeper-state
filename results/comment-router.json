@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-06T00:22:25.294Z",
+  "updated_at": "2026-12-06T00:22:33.483Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:5947466882:2026-10-02T07:35:35Z:re_review",
-      "comment_id": "5947466882",
-      "comment_version_key": "5947466882:2026-10-02T07:35:35Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-5947466882",
-      "comment_created_at": "2026-10-02T07:35:35Z",
-      "comment_updated_at": "2026-10-02T07:35:35Z",
-      "comment_body_sha256": "6e57a79a3049f3dfc9fb53de5276f52a034f5229814db350b480540103eaafdd",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — fixed the 2 ci failures on this head: (1) added `// safety:` invariant comment for the legacy `status:\"observed\"` cast in `src/gateway/server-methods/audit.ts`, (2) raised the schema-repair read-query budget 860→870 in `openclaw-state-db.test.ts` to cover the new `audit_skill_selection_events` table + 5 indexes. focused tests (74) + the budget test pass locally; the other ci failure mode (query count 865) was our own growth, not a flake. branch is current with main (0 behind)",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-04T19:34:48.758Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:5949299816:2026-10-02T09:34:38Z:re_review",
       "comment_id": "5949299816",
@@ -40043,6 +40016,51 @@
         "kind": "pull_request",
         "branch": "fix/bounded-seed-model-window",
         "head_sha": "a3a2d47664212d4d6d854122bb4556eb47edeefd"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:211394:7448298625:2026-12-06T00:21:37Z:re_review",
+      "comment_id": "7448298625",
+      "comment_version_key": "7448298625:2026-12-06T00:21:37Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/211394#issuecomment-7448298625",
+      "comment_created_at": "2026-12-06T00:21:37Z",
+      "comment_updated_at": "2026-12-06T00:21:37Z",
+      "comment_body_sha256": "b9689cfc5d6c579a8781403c42d55d0223f4629824bb56bb42abc1917c16c447",
+      "repo": "openclaw/openclaw",
+      "issue_number": 211394,
+      "author": "ericcurtin",
+      "author_id": 1694275,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-06T00:22:31.884Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "docs/llama-cpp-linux-gpu-llmman",
+        "head_sha": "b9c36c63cdc76e39163fb5af40afe3ad626d174f"
       },
       "actions": [
         {
