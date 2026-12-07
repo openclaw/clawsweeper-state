@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:53:11.165Z",
+  "updated_at": "2026-12-07T18:53:11.736Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6157851825:2026-10-14T00:07:17Z:re_review",
-      "comment_id": "6157851825",
-      "comment_version_key": "6157851825:2026-10-14T00:07:17Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6157851825",
-      "comment_created_at": "2026-10-14T00:07:17Z",
-      "comment_updated_at": "2026-10-14T00:07:17Z",
-      "comment_body_sha256": "2153b4b7e27c68471ecea804df9fe45f636eae71cc717458556e2a1a751b24a3",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please. synced branch with upstream/main (983f4a3bdb, 93 commits). resolved merge conflicts in `src/audit/audit-event-store.ts` (upstream refactored retention/fast-path insert + inlined row helpers; re-applied skill-selection companion-table hooks on top) and `src/audit/audit-events.test.ts` (took upstream bigint sequence guard). focused audit tests (39) + tsc clean. skill-selection contract preserved: async worker listauditeventsindatabase, companion table audit_skill_selection_events, workspace-bootstrap-privacy re-export, 4-field run-usage contract",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-06T19:34:00.465Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6158905683:2026-10-14T01:34:38Z:re_review",
       "comment_id": "6158905683",
@@ -37967,6 +37940,51 @@
         "kind": "pull_request",
         "branch": "fix-compaction-retry-losing-the",
         "head_sha": "66e602ed886159aad84a76a150e7e779aa1ecd54"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/crabbox:3318:7492603996:2026-12-07T18:48:17Z:re_review",
+      "comment_id": "7492603996",
+      "comment_version_key": "7492603996:2026-12-07T18:48:17Z",
+      "comment_url": "https://github.com/openclaw/crabbox/pull/3318#issuecomment-7492603996",
+      "comment_created_at": "2026-12-07T18:48:17Z",
+      "comment_updated_at": "2026-12-07T18:48:17Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/crabbox",
+      "issue_number": 3318,
+      "author": "daniel-lxs",
+      "author_id": 57051444,
+      "author_name": null,
+      "author_association": "MEMBER",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-07T18:53:09.584Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/aws-private-workload-scratch",
+        "head_sha": "ae6ba2c9d54cfbcbc15cc412d487d495e76cb3e5"
       },
       "actions": [
         {
