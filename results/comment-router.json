@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-08T19:19:43.941Z",
+  "updated_at": "2026-12-08T19:20:00.771Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6901859585:2026-11-15T21:45:05Z:re_review",
-      "comment_id": "6901859585",
-      "comment_version_key": "6901859585:2026-11-15T21:45:05Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6901859585",
-      "comment_created_at": "2026-11-15T21:45:05Z",
-      "comment_updated_at": "2026-11-15T21:45:05Z",
-      "comment_body_sha256": "16dfb7dae6d8deddde207693d0fd2969a5408cf5d6dec0a3dff98b6cc4d8d20e",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — round 8 is in (head d541860e07a, 0 behind upstream/main). fixes the last p2: schema readiness is now bound to the owning sqlite transaction (rollback/invalidate clear the established flag + warm count), so a rolled-back lazy ddl recreates instead of failing with no such table. new regression test recreates companion schema after lazy creation rolls back. suites green (skill-selection 8/8 incl. rollback-schema + v22 upgrade, hidden+runtime 17/17, gateway 21/21, tsgo:core + oxfmt clean). round 7 22→40 boot + live-gateway cli proof stands; real-agent/model trigger remains environment-blocked as documented. owner decision on default collection still open",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-07T19:55:13.514Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6902393018:2026-11-15T22:26:29Z:re_review",
       "comment_id": "6902393018",
@@ -42636,11 +42609,56 @@
       "expected_head_sha": null,
       "finding_id": null,
       "status": "executed",
-      "processed_at": "2026-12-08T19:19:42.125Z",
+      "processed_at": "2026-12-08T19:19:55.597Z",
       "target": {
         "kind": "pull_request",
         "branch": "openclaw/good-krill-7921d4",
         "head_sha": "3588109197f3c46911f92c53728e7bcdeb0dc53b"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:141004:7528337269:2026-12-08T19:19:07Z:re_review",
+      "comment_id": "7528337269",
+      "comment_version_key": "7528337269:2026-12-08T19:19:07Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-7528337269",
+      "comment_created_at": "2026-12-08T19:19:07Z",
+      "comment_updated_at": "2026-12-08T19:19:07Z",
+      "comment_body_sha256": "a5ba1522f6cdf6e601b7ba3d1deebbeb0c452841f026ee32aadf25aef3ac02c3",
+      "repo": "openclaw/openclaw",
+      "issue_number": 141004,
+      "author": "wiecon-dev",
+      "author_id": 61579505,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-08T19:19:55.597Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "memorytunning-pr-v2",
+        "head_sha": "69c2e375befd0dcb76f70449b97b995b90b2b415"
       },
       "actions": [
         {
