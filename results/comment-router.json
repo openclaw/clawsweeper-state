@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-08T19:09:56.396Z",
+  "updated_at": "2026-12-08T19:10:40.912Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6886827840:2026-11-15T00:47:08Z:re_review",
-      "comment_id": "6886827840",
-      "comment_version_key": "6886827840:2026-11-15T00:47:08Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6886827840",
-      "comment_created_at": "2026-11-15T00:47:08Z",
-      "comment_updated_at": "2026-11-15T00:47:08Z",
-      "comment_body_sha256": "49e0bec252fdef91b4f20ea5731d80b46380c33af336fbf9e153650b76320aad",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — round 6 is in (head a71b0be6d94, 0 behind upstream/main). fixed the reviewer's version finding: the compat fixture now targets the true published v2026.11.3 (schema v22, verified against the release tag; predecessor(22) reproduces its audit/settings tables byte-identically). the test migrates 22→40 with settings + legacy audit row intact, lazy companion creation, continued sequencing. removed the last flagged low-value variant. suites green (storage 8/8 incl. rollback + v22 upgrade, gateway 21/21, tsgo:core + oxfmt clean)",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-07T19:55:13.514Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6887028664:2026-11-15T01:03:49Z:re_review",
       "comment_id": "6887028664",
@@ -42551,6 +42524,51 @@
         "kind": "pull_request",
         "branch": "openclaw/e2e-provider-failure-card-shows-previous-9a895e",
         "head_sha": "3664655effd7e7340a97e93cbb409f699d865f02"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:216070:7528050722:2026-12-08T19:09:18Z:re_review",
+      "comment_id": "7528050722",
+      "comment_version_key": "7528050722:2026-12-08T19:09:18Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/216070#issuecomment-7528050722",
+      "comment_created_at": "2026-12-08T19:09:18Z",
+      "comment_updated_at": "2026-12-08T19:09:18Z",
+      "comment_body_sha256": "27b98c8ea0dc9261503d813de11b061a3d4e238b14b8ffa5608d4d597d207443",
+      "repo": "openclaw/openclaw",
+      "issue_number": 216070,
+      "author": "roboclaw-bot",
+      "author_id": 309084314,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-08T19:10:39.193Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "openclaw/repro-arrowup-recalls-clipped-prompt-after-5e6c37",
+        "head_sha": "6e3436e9ad04375742e6c48b12d888a89edb6f06"
       },
       "actions": [
         {
