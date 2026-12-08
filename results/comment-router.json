@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-08T18:56:08.912Z",
+  "updated_at": "2026-12-08T18:58:59.400Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:6220009636:2026-10-16T16:29:38Z:re_review",
-      "comment_id": "6220009636",
-      "comment_version_key": "6220009636:2026-10-16T16:29:38Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-6220009636",
-      "comment_created_at": "2026-10-16T16:29:38Z",
-      "comment_updated_at": "2026-10-16T16:29:38Z",
-      "comment_body_sha256": "d3bdef75478aa94ba3993d577b331f44e28086d5614a16a29d86f3c61ba580f5",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — branch synced with upstream/main `cfb9b5082d` (78 commits merged, new head `6a8d1d74e0`). merge conflicts in generated schema catalogs resolved via `pnpm db:postgres:gen`, skill-selection contract preserved (`audit_skill_selection_events` entries intact, worker `listauditeventsindatabase`, bootstrap re-export, 4-field run-usage). note: `tsgo:core` shows 125 pre-existing errors in upstream-owned files (none in pr files); local vitest runner hits a toolchain crash (`symbol.dispose`), so relying on ci for test signal",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-07T19:55:13.514Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:6222084973:2026-10-16T18:27:20Z:re_review",
       "comment_id": "6222084973",
@@ -42389,6 +42362,51 @@
         "kind": "pull_request",
         "branch": "fix/superseded-review-receipt",
         "head_sha": "5dfd5a9f03a69cca2d510779298c3a946b1be23c"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:216190:7527719159:2026-12-08T18:57:50Z:re_review",
+      "comment_id": "7527719159",
+      "comment_version_key": "7527719159:2026-12-08T18:57:50Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/216190#issuecomment-7527719159",
+      "comment_created_at": "2026-12-08T18:57:50Z",
+      "comment_updated_at": "2026-12-08T18:57:50Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/openclaw",
+      "issue_number": 216190,
+      "author": "roboclaw-bot",
+      "author_id": 309084314,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-08T18:58:57.776Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "openclaw/e2e-subagents-header-fixture-after-waiting-3c6184",
+        "head_sha": "ecda0a2ed14f33678a73bc98135b4146b53aea04"
       },
       "actions": [
         {
