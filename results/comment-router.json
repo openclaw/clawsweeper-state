@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-09T09:31:34.139Z",
+  "updated_at": "2026-12-09T09:32:24.006Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:141004:5947466882:2026-10-02T07:35:35Z:re_review",
-      "comment_id": "5947466882",
-      "comment_version_key": "5947466882:2026-10-02T07:35:35Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/141004#issuecomment-5947466882",
-      "comment_created_at": "2026-10-02T07:35:35Z",
-      "comment_updated_at": "2026-10-02T07:35:35Z",
-      "comment_body_sha256": "6e57a79a3049f3dfc9fb53de5276f52a034f5229814db350b480540103eaafdd",
-      "repo": "openclaw/openclaw",
-      "issue_number": 141004,
-      "author": "wiecon-dev",
-      "author_id": 61579505,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review please — fixed the 2 ci failures on this head: (1) added `// safety:` invariant comment for the legacy `status:\"observed\"` cast in `src/gateway/server-methods/audit.ts`, (2) raised the schema-repair read-query budget 860→870 in `openclaw-state-db.test.ts` to cover the new `audit_skill_selection_events` table + 5 indexes. focused tests (74) + the budget test pass locally; the other ci failure mode (query count 865) was our own growth, not a flake. branch is current with main (0 behind)",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-08T19:34:38.183Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:141004:5949299816:2026-10-02T09:34:38Z:re_review",
       "comment_id": "5949299816",
@@ -36341,6 +36314,51 @@
         "kind": "pull_request",
         "branch": "openclaw/queued-control-ui-messages-lose-steer-3bc323",
         "head_sha": "c3e5edf3128d16f4551e30938b869e8a915d584d"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:215320:7546595404:2026-12-09T09:31:14Z:re_review",
+      "comment_id": "7546595404",
+      "comment_version_key": "7546595404:2026-12-09T09:31:14Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/215320#issuecomment-7546595404",
+      "comment_created_at": "2026-12-09T09:31:14Z",
+      "comment_updated_at": "2026-12-09T09:31:14Z",
+      "comment_body_sha256": "27b98c8ea0dc9261503d813de11b061a3d4e238b14b8ffa5608d4d597d207443",
+      "repo": "openclaw/openclaw",
+      "issue_number": 215320,
+      "author": "daniel-lxs",
+      "author_id": 57051444,
+      "author_name": null,
+      "author_association": "MEMBER",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-09T09:32:22.066Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "knowledge-import-agent-lancedb-rows",
+        "head_sha": "c7277bc92c73987db05a5ed4fbd2682f2fef0660"
       },
       "actions": [
         {
