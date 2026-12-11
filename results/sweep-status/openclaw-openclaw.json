@@ -3,9 +3,9 @@
   "slug": "openclaw-openclaw",
   "display_name": "OpenClaw",
   "target_repo": "openclaw/openclaw",
-  "state": "Planning review",
-  "detail": "Planner is scanning GitHub for the next review candidates. Selected candidates will be offered to the shared review queue.",
-  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/48767879567",
+  "state": "Apply comments synced",
+  "detail": "Comment-only apply checkpoint 1 finished. Synced durable review comments: 3. Result records: 18. Item numbers: 216159,218299,218322,218324,212017,125333,126532,136976,164294,197700,141346,130219,206187,206140,87790,215109,216695,203121,198910,135178,187552,129366,138924,197048,198297,110337,216160,216169,216170,216192,216197,216199,216206,216215,216216,216225,216230,216233,216237,216242. Next cursor: none.",
+  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/48762114334",
   "planned_count": null,
   "planned_capacity": null,
   "planned_shards": null,
@@ -19,7 +19,105 @@
   "failed_review_retry_exhaustions": null,
   "bot_owned_proof_decisions_requested": null,
   "bot_owned_proof_dispatches": null,
-  "apply_health": null,
+  "apply_health": {
+    "schema_version": 1,
+    "generated_at": "2026-12-11T11:03:30.044Z",
+    "target_repo": "openclaw/openclaw",
+    "mode": "comment_sync",
+    "status": "needs_attention",
+    "summary": "0 examined; 18/40 action records; 0 closed, 3 comments synced, 15 skipped; cursor at #216150. Attention: skipped_runtime_budget.",
+    "examined": 0,
+    "action_records": 18,
+    "processed": 18,
+    "processed_limit": 40,
+    "close_limit": 40,
+    "closed": 0,
+    "comment_synced": 3,
+    "skipped": 15,
+    "skip_reasons": {
+      "kept_open": 2,
+      "skipped_runtime_budget": 2,
+      "skipped_stale_review_comment_sync": 11
+    },
+    "lanes": {
+      "closure": {
+        "processed": 0,
+        "closed": 0,
+        "comment_synced": 0,
+        "skipped": 0,
+        "skip_reasons": {}
+      },
+      "comment_sync": {
+        "processed": 18,
+        "closed": 0,
+        "comment_synced": 3,
+        "skipped": 15,
+        "skip_reasons": {
+          "kept_open": 2,
+          "skipped_runtime_budget": 2,
+          "skipped_stale_review_comment_sync": 11
+        }
+      }
+    },
+    "next_actions": [
+      {
+        "reason": "skipped_stale_review_comment_sync",
+        "count": 11,
+        "bucket": "review_refresh",
+        "owner": "clawsweeper",
+        "retryable": true,
+        "label": "Refresh review state",
+        "summary": "The durable review comment is newer than the local review report.",
+        "next_step": "Queue a fresh review instead of overwriting the newer durable comment."
+      },
+      {
+        "reason": "skipped_runtime_budget",
+        "count": 2,
+        "bucket": "run_budget",
+        "owner": "clawsweeper",
+        "retryable": true,
+        "label": "Runtime budget",
+        "summary": "The apply lane stopped because it reached its bounded runtime.",
+        "next_step": "Let the next scheduled run continue; tune runtime or batch size if this repeats."
+      },
+      {
+        "reason": "kept_open",
+        "count": 2,
+        "bucket": "inspect",
+        "owner": "maintainer",
+        "retryable": false,
+        "label": "Inspect skip",
+        "summary": "Apply reported an unmapped skip bucket.",
+        "next_step": "Inspect the workflow run and add a deterministic mapping if this repeats."
+      }
+    ],
+    "next_action_buckets": {
+      "inspect": 2,
+      "review_refresh": 11,
+      "run_budget": 2
+    },
+    "cycle": {
+      "basis": "not_close_cursor",
+      "apply_ready_count": null,
+      "candidate_counts": null,
+      "window_size": null,
+      "estimated_full_cycle_windows": null,
+      "estimated_full_cycle_minutes": null,
+      "scheduled_interval_minutes": null,
+      "label": "Cycle estimate is only reported for scheduled close cursor windows."
+    },
+    "attention_reasons": [
+      "skipped_runtime_budget"
+    ],
+    "cursor_required": true,
+    "cursor": {
+      "path": "results/comment-sync-cursors/openclaw-openclaw.json",
+      "next_after_number": 216150,
+      "next_after_apply_checked_at": null,
+      "updated_at": "2026-12-10T22:36:10.640Z"
+    },
+    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/48762114334"
+  },
   "last_close_apply_health": {
     "schema_version": 1,
     "generated_at": "2026-12-11T10:51:21.091Z",
@@ -130,5 +228,5 @@
     },
     "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/48761743396"
   },
-  "updated_at": "2026-12-11T11:01:16.153Z"
+  "updated_at": "2026-12-11T11:03:30.260Z"
 }
