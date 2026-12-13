@@ -31,6 +31,12 @@ jobs:
           path: state
           fetch-depth: 1
           persist-credentials: false
+          sparse-checkout: |
+            ledger
+            records
+            results/runs
+            results/audit
+            results/sweep-status
 
       - uses: actions/setup-node@v6
         with:
