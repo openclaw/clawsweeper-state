@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-14T01:53:22.888Z",
+  "updated_at": "2026-12-14T01:53:46.724Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:218757:7665112342:2026-12-13T03:24:56Z:re_review",
-      "comment_id": "7665112342",
-      "comment_version_key": "7665112342:2026-12-13T03:24:56Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/218757#issuecomment-7665112342",
-      "comment_created_at": "2026-12-13T03:24:56Z",
-      "comment_updated_at": "2026-12-13T03:24:56Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 218757,
-      "author": "daniel-lxs",
-      "author_id": 57051444,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-13T17:08:47.698Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:218757:7666585673:2026-12-13T05:17:07Z:re_review",
       "comment_id": "7666585673",
@@ -35989,6 +35962,51 @@
         "kind": "pull_request",
         "branch": "openclaw/young-crab-ed0d42",
         "head_sha": "2a619ba53a833709403ac955f99668084ed561eb"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:221774:7684980819:2026-12-14T01:52:52Z:re_review",
+      "comment_id": "7684980819",
+      "comment_version_key": "7684980819:2026-12-14T01:52:52Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/221774#issuecomment-7684980819",
+      "comment_created_at": "2026-12-14T01:52:52Z",
+      "comment_updated_at": "2026-12-14T01:52:52Z",
+      "comment_body_sha256": "a5187af4555839569914cf7114f01f98f0d0696256edac22f4215a074b4c0430",
+      "repo": "openclaw/openclaw",
+      "issue_number": 221774,
+      "author": "PCTEJA",
+      "author_id": 39472754,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review please. the rollback encoding is reworked: partial state now lives on the events with a guard event the previous release replays past the real answer and notice, then settles unresolved instead of acknowledging the missing attachment. rollback proof and its bounds are in the pr body under upgrade and rollback compatibility. the earlier rollback claim there was wrong and is corrected",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-14T01:53:45.303Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/matrix-missing-attachment-221765",
+        "head_sha": "aea5d4ea68e16bfd24e0713de4ec4334ee3aeb38"
       },
       "actions": [
         {
