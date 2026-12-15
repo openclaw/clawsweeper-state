@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-15T00:06:05.196Z",
+  "updated_at": "2026-12-15T00:06:59.044Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:221840:7698215362:2026-12-14T12:06:52Z:re_review",
-      "comment_id": "7698215362",
-      "comment_version_key": "7698215362:2026-12-14T12:06:52Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/221840#issuecomment-7698215362",
-      "comment_created_at": "2026-12-14T12:06:52Z",
-      "comment_updated_at": "2026-12-14T12:06:52Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 221840,
-      "author": "roboclaw-bot",
-      "author_id": 309084314,
-      "author_name": null,
-      "author_association": "COLLABORATOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-14T18:25:43.934Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:221541:7709493099:2026-12-14T18:24:44Z:re_review",
       "comment_id": "7709493099",
@@ -32899,6 +32872,51 @@
         "kind": "pull_request",
         "branch": "alix/fix-telegram-private-topic-child-origin-20261211",
         "head_sha": "b185ea5a734ba42d6999965fdd515c4de4244b11"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:221774:7718243143:2026-12-15T00:05:58Z:re_review",
+      "comment_id": "7718243143",
+      "comment_version_key": "7718243143:2026-12-15T00:05:58Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/221774#issuecomment-7718243143",
+      "comment_created_at": "2026-12-15T00:05:58Z",
+      "comment_updated_at": "2026-12-15T00:05:58Z",
+      "comment_body_sha256": "30713e3deead26d866b6d3c2b7a9d33a5a738200c5386b1dbc2ddec61983bdf1",
+      "repo": "openclaw/openclaw",
+      "issue_number": 221774,
+      "author": "PCTEJA",
+      "author_id": 39472754,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review please. split rollout is done: this pr is now the non-durable fix only, with one shared matrix sequencer and normalized partial receipt indexes. the compatible reader is staged separately in #222604, and durable fallback writing stays a follow-up. durable and queued sends keep the raw 404 behavior. proof and the honest live gateway gap are in the updated description",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-15T00:06:57.524Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/matrix-missing-attachment-221765",
+        "head_sha": "54763ef46448e4ff77bca7e717932e3f2a379a83"
       },
       "actions": [
         {
