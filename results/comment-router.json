@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-15T17:37:50.193Z",
+  "updated_at": "2026-12-15T17:37:50.677Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:217777:7734071434:2026-12-15T11:57:40Z:re_review",
-      "comment_id": "7734071434",
-      "comment_version_key": "7734071434:2026-12-15T11:57:40Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/217777#issuecomment-7734071434",
-      "comment_created_at": "2026-12-15T11:57:40Z",
-      "comment_updated_at": "2026-12-15T11:57:40Z",
-      "comment_body_sha256": "f0c59984ce89c4194295e4d914065a15ec3e9e875f1d3ca537188de70d4bc16a",
-      "repo": "openclaw/openclaw",
-      "issue_number": 217777,
-      "author": "olyashok",
-      "author_id": 50547198,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-15T11:58:50.905Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "upstream-pr/matrix-per-room-send-scheduler",
-        "head_sha": "9328d8d93ddf1833db454da3e104b58627eacf2f"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:223161:7734100673:2026-12-15T11:58:31Z:re_review",
       "comment_id": "7734100673",
@@ -34855,6 +34810,51 @@
         "kind": "pull_request",
         "branch": "codex/korean-localization",
         "head_sha": "c56daa85be0f5e8d2eadde0674811e018e0eb5f9"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:223241:7744027066:2026-12-15T17:36:36Z:re_review",
+      "comment_id": "7744027066",
+      "comment_version_key": "7744027066:2026-12-15T17:36:36Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/223241#issuecomment-7744027066",
+      "comment_created_at": "2026-12-15T17:36:36Z",
+      "comment_updated_at": "2026-12-15T17:36:36Z",
+      "comment_body_sha256": "83690dbc8263e2779b179ed91fb2ad264ef7fb66e25dd8599bba271138aa6134",
+      "repo": "openclaw/openclaw",
+      "issue_number": 223241,
+      "author": "Amano13",
+      "author_id": 18105511,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review — head 962654726. fixed the remaining disclosure path: one shared replicated-voice classifier now drives launch defaults and relay presentation, so a saved google stateless key is not inherited or echoed by an openai relay (proof: operator.talk+operator.read, no talk.secrets; talk.session.create returned provider openai, voice alloy, no dummy key; relay ready in 1,203 ms with audio). live proofs, config proofs and relay proof were re-run at this head; the requested source-comment/pr-text/commit-trailer cleanup is applied",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-15T17:37:48.849Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/google-live-replicated-voice",
+        "head_sha": "9626547266feb4febcff4f11687ebcd1ba2cf5f1"
       },
       "actions": [
         {
