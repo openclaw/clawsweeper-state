@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-15T18:32:21.636Z",
+  "updated_at": "2026-12-15T18:33:26.404Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:218233:7727928495:2026-12-15T08:00:39Z:re_review",
-      "comment_id": "7727928495",
-      "comment_version_key": "7727928495:2026-12-15T08:00:39Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/218233#issuecomment-7727928495",
-      "comment_created_at": "2026-12-15T08:00:39Z",
-      "comment_updated_at": "2026-12-15T08:00:39Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 218233,
-      "author": "daniel-lxs",
-      "author_id": 57051444,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-15T12:56:37.539Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:223119:7735649499:2026-12-15T12:55:54Z:re_review",
       "comment_id": "7735649499",
@@ -35144,6 +35117,51 @@
       "status": "skipped",
       "processed_at": "2026-12-15T18:32:21.636Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:223241:7745604867:2026-12-15T18:32:28Z:re_review",
+      "comment_id": "7745604867",
+      "comment_version_key": "7745604867:2026-12-15T18:32:28Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/223241#issuecomment-7745604867",
+      "comment_created_at": "2026-12-15T18:32:28Z",
+      "comment_updated_at": "2026-12-15T18:32:28Z",
+      "comment_body_sha256": "90d7096339be5f1c8e73719bd7475fc8ff86cd3c81206476b5efc41f70573dd5",
+      "repo": "openclaw/openclaw",
+      "issue_number": 223241,
+      "author": "Amano13",
+      "author_id": 18105511,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review — head d94baefc5. fixed all three findings: (1) launch voice is now bound after provider resolution in both gateway-relay and browser-session paths, so an automatically selected non-google provider uses its own voice and never sends the saved google key; (2) speech routing and redaction now share one classifier in src/talk/replicated-voice.ts, re-exported through the plugin sdk for the google metadata; (3) a provider's own advertised opaque voice ids (e.g. voice_support) are preserved in launch, talk.config projection and relay presentation. pr body updated with exact-head proof: automatic-provider-selection relay trace (no provider configured, dummy top-level google key, talk-scoped client without talk.secrets; outbound openai setup voice alloy, containsdummyvoicekey false; relay ready 2,261 ms, 145 audio events) plus re-run google config/browser/relay and translate/unsupported traces on this head. note: no xai credential is available here, so openai was the only configured realtime provider for the automatic-selection trace",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-15T18:33:24.650Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/google-live-replicated-voice",
+        "head_sha": "d94baefc502280ae24ca48d86b1fd5b9405c36dc"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
