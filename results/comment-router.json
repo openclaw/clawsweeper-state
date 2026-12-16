@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-16T00:20:32.300Z",
+  "updated_at": "2026-12-16T00:21:30.641Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:223241:7742970856:2026-12-15T17:01:33Z:re_review",
-      "comment_id": "7742970856",
-      "comment_version_key": "7742970856:2026-12-15T17:01:33Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/223241#issuecomment-7742970856",
-      "comment_created_at": "2026-12-15T17:01:33Z",
-      "comment_updated_at": "2026-12-15T17:01:33Z",
-      "comment_body_sha256": "3764aa15e4230093d8f76c78182315314e1fc070c90a567763fae201fdcff301",
-      "repo": "openclaw/openclaw",
-      "issue_number": 223241,
-      "author": "Amano13",
-      "author_id": 18105511,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review — head d829bb5e0. fixed both findings: (1) top-level replicated voice aliases are scrubbed at the shared talk config boundary before active-provider projection, with operator.read-only talk.config proof after switching to openai showing dummy keys absent and preset metadata visible; (2) google's gateway-relay validategatewayrelaylaunch hook returns the gemini-4-live remediation synchronously, and the browser path shows the same guidance. pr body also includes the relay/browser failure messages, a successful gemini-4-live retry, and live traces re-run at this head",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-15T17:02:45.728Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/google-live-replicated-voice",
-        "head_sha": "d829bb5e0f04362956d4f9a9f8c7ac663823cd8d"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:218353:7742995381:2026-12-15T17:02:23Z:re_review",
       "comment_id": "7742995381",
@@ -35299,6 +35254,51 @@
         "kind": "pull_request",
         "branch": "fix/settle-wake-sandbox-projected-cwd",
         "head_sha": "69f016c3246022ec40c34c9d9a97df7cb5e36038"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:223834:7754420850:2026-12-16T00:20:31Z:re_review",
+      "comment_id": "7754420850",
+      "comment_version_key": "7754420850:2026-12-16T00:20:31Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/223834#issuecomment-7754420850",
+      "comment_created_at": "2026-12-16T00:20:31Z",
+      "comment_updated_at": "2026-12-16T00:20:31Z",
+      "comment_body_sha256": "7a792210f557507f80034f80403b685b1d7686a335c98ffb030bf8fbdbe28e99",
+      "repo": "openclaw/openclaw",
+      "issue_number": 223834,
+      "author": "joshavant",
+      "author_id": 830519,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-16T00:21:28.671Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/mcp-app-resource-policy-20261215",
+        "head_sha": "81438df1a0283120f3e1dffaa8c2aea03065f43b"
       },
       "actions": [
         {
