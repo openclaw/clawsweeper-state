@@ -4,7 +4,7 @@ Generated from the durable state branch for [openclaw/clawsweeper](https://githu
 
 ## Sweep Dashboard
 
-Last source update: Dec 16, 2026, 10:46 UTC
+Last source update: Dec 16, 2026, 11:06 UTC
 
 ### Fleet
 
@@ -22,8 +22,8 @@ Last source update: Dec 16, 2026, 10:46 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply finished | Dec 16, 2026, 10:46 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/49772046490) |
-| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply finished | Dec 16, 2026, 10:43 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/49777467269) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply in progress | Dec 16, 2026, 11:06 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/49779171065) |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply finished | Dec 16, 2026, 10:58 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/49780110250) |
 | [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Planning review | Dec 16, 2026, 09:40 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/49766053973) |
 
 ### Repositories
