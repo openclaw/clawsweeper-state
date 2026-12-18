@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-18T22:34:35.057Z",
+  "updated_at": "2026-12-18T22:35:05.374Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:225429:7827826575:2026-12-18T02:13:09Z:re_review",
-      "comment_id": "7827826575",
-      "comment_version_key": "7827826575:2026-12-18T02:13:09Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/225429#issuecomment-7827826575",
-      "comment_created_at": "2026-12-18T02:13:09Z",
-      "comment_updated_at": "2026-12-18T02:13:09Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 225429,
-      "author": "daniel-lxs",
-      "author_id": 57051444,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-18T02:14:31.873Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "feat/exec-ssh-machines",
-        "head_sha": "c4fe3dd6454343ad0bb822f4a105dc8d4d1c5868"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:223843:7801497018:2026-12-17T09:30:18Z:re_review",
       "comment_id": "7801497018",
@@ -36288,6 +36243,51 @@
       "status": "skipped",
       "processed_at": "2026-12-18T22:34:35.057Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:227408:7855220427:2026-12-18T22:34:01Z:re_review",
+      "comment_id": "7855220427",
+      "comment_version_key": "7855220427:2026-12-18T22:34:01Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/227408#issuecomment-7855220427",
+      "comment_created_at": "2026-12-18T22:34:01Z",
+      "comment_updated_at": "2026-12-18T22:34:01Z",
+      "comment_body_sha256": "1a674560b6b2bb29d13247d0675987b0564a5f6dfff84c70e7a918780148420d",
+      "repo": "openclaw/openclaw",
+      "issue_number": 227408,
+      "author": "SunnyShu0925",
+      "author_id": 265248434,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review — head `1b2beddc` resolves the 8.3 identity mismatch: the worker now forwards the root it actually opened (`realpathsync.native` expansion) through the host channel as `directorywatch.openedroot`, and the observer compares against `watcher?.openedroot ?? candidate`; the regression covers the alias case. evidence now includes contributor @vinny4820's native windows two-arm proof (windows-2025 runner, real `fs.watch`/host/observer, long + 8.3 spellings, ~268k→2 callbacks and never→256 ms recovery) with before/after tables, plus a re-verified focused suite on this head (23/23; before arm 1 failed / 10 passed)",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-18T22:35:03.379Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/owned-dir-watch-root-deletion-227214",
+        "head_sha": "1b2beddc8463d8c95776904523a8a3dc1b3c6b11"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
