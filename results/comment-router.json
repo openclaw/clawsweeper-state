@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-18T23:59:14.070Z",
+  "updated_at": "2026-12-19T00:03:14.018Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:225070:7800513751:2026-12-17T08:50:24Z:re_review",
-      "comment_id": "7800513751",
-      "comment_version_key": "7800513751:2026-12-17T08:50:24Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/225070#issuecomment-7800513751",
-      "comment_created_at": "2026-12-17T08:50:24Z",
-      "comment_updated_at": "2026-12-17T08:50:24Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 225070,
-      "author": "vincentkoc",
-      "author_id": 25068,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-18T02:57:40.479Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:225070:7800871197:2026-12-17T09:05:13Z:re_review",
       "comment_id": "7800871197",
@@ -36494,6 +36467,51 @@
       "status": "skipped",
       "processed_at": "2026-12-18T23:59:14.070Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/autoreview:1:7856803424:2026-12-18T23:57:21Z:re_review",
+      "comment_id": "7856803424",
+      "comment_version_key": "7856803424:2026-12-18T23:57:21Z",
+      "comment_url": "https://github.com/openclaw/autoreview/pull/1#issuecomment-7856803424",
+      "comment_created_at": "2026-12-18T23:57:21Z",
+      "comment_updated_at": "2026-12-18T23:57:21Z",
+      "comment_body_sha256": "67d43fa190f29a35565a1af7ccb5e1fd02d64e1e43f8e38f1c0aa273b9a8b7ad",
+      "repo": "openclaw/autoreview",
+      "issue_number": 1,
+      "author": "joshavant",
+      "author_id": 830519,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-19T00:03:12.757Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/node-26-15-1-builds",
+        "head_sha": "94755e9dc0b0ce0374484fe8d5bf2d80d944763a"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
