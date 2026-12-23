@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-23T08:45:32.491Z",
+  "updated_at": "2026-12-23T08:51:45.406Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:228471:7878819552:2026-12-20T02:13:13Z:re_review",
-      "comment_id": "7878819552",
-      "comment_version_key": "7878819552:2026-12-20T02:13:13Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/228471#issuecomment-7878819552",
-      "comment_created_at": "2026-12-20T02:13:13Z",
-      "comment_updated_at": "2026-12-20T02:13:13Z",
-      "comment_body_sha256": "9a2c96efce3c581deb1668cec1620a6b90528a10afcc5bc311ee0c22326c95c0",
-      "repo": "openclaw/openclaw",
-      "issue_number": 228471,
-      "author": "SunnyShu0925",
-      "author_id": 265248434,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — updated the evidence section to a standalone two-arm run (real loopback gateway + production src/entry.ts config set subprocess, isolated state; base vs head). the two arms share one seed and differ only in the two source files. positive controls (l1/l2) and refusals without --replace (c1/c3/c5) are identical across arms; the only deltas are the --replace array->object cases c2/c4/c6, where base refuses and head saves and readback matches while the gateway keeps running. c4 (numeric plain-object key stays literal items.0.rules) vs c6 (true array index folds to stages[].rules) exercise both formatter branches",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-22T14:13:23.626Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:218483:7954182914:2026-12-22T14:13:39Z:re_review",
       "comment_id": "7954182914",
@@ -37771,6 +37744,51 @@
         "kind": "pull_request",
         "branch": "reef-approve-sends-the-held",
         "head_sha": "60307da35f7937d34f70373e430f16ce7b56ba77"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:230822:7986129321:2026-12-23T08:50:15Z:re_review",
+      "comment_id": "7986129321",
+      "comment_version_key": "7986129321:2026-12-23T08:50:15Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/230822#issuecomment-7986129321",
+      "comment_created_at": "2026-12-23T08:50:15Z",
+      "comment_updated_at": "2026-12-23T08:50:15Z",
+      "comment_body_sha256": "27b98c8ea0dc9261503d813de11b061a3d4e238b14b8ffa5608d4d597d207443",
+      "repo": "openclaw/openclaw",
+      "issue_number": 230822,
+      "author": "roboclaw-bot",
+      "author_id": 309084314,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-23T08:51:43.626Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/path-non-english-headings",
+        "head_sha": "970516ba9b5beacd389a03fe8658d0725140952a"
       },
       "actions": [
         {
