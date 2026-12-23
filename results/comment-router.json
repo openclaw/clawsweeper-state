@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-23T21:33:15.090Z",
+  "updated_at": "2026-12-23T21:34:03.414Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:230976:7980967599:2026-12-23T05:36:17Z:re_review",
-      "comment_id": "7980967599",
-      "comment_version_key": "7980967599:2026-12-23T05:36:17Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/230976#issuecomment-7980967599",
-      "comment_created_at": "2026-12-23T05:36:17Z",
-      "comment_updated_at": "2026-12-23T05:36:17Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 230976,
-      "author": "hannesrudolph",
-      "author_id": 49103247,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-23T05:38:42.520Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "openclaw/let-openclaw-s-setup-tool-install-d5504f",
-        "head_sha": "6c6d89e4532eceefad1b0fa061965f12d0e222ac"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:230971:7980984109:2026-12-23T05:36:59Z:re_review",
       "comment_id": "7980984109",
@@ -41347,6 +41302,51 @@
         "kind": "pull_request",
         "branch": "chat-image-preview-recovers-after",
         "head_sha": "6306eb3f1c12ee742e497251d0d889ce62017357"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:222044:8009633442:2026-12-23T21:32:35Z:re_review",
+      "comment_id": "8009633442",
+      "comment_version_key": "8009633442:2026-12-23T21:32:35Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/222044#issuecomment-8009633442",
+      "comment_created_at": "2026-12-23T21:32:35Z",
+      "comment_updated_at": "2026-12-23T21:32:35Z",
+      "comment_body_sha256": "9952380aa7a73e3a35e14d25a93ba11019fb4b198166afd4f4bcfcc850d76929",
+      "repo": "openclaw/openclaw",
+      "issue_number": 222044,
+      "author": "moguangyu5-design",
+      "author_id": 237363243,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review — head `ee76d616a5a` fixes the p2 doc finding: `docs/reference/session-management-compaction/maintenance.md:63` now states that a changed value applies to eligible runs already in the store, not only to new runs, and explains that the next eligible append runs cleanup with the updated cutoff, so lowering `trajectorymaxage` can delete stored runs older than the new value. the append trigger and protections (older runs first, writing session protected) stay in the same paragraph",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-23T21:34:01.563Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "feat/trajectory-max-age",
+        "head_sha": "ee76d616a5a891d4bca97ee8a9ba78f2df0a73d4"
       },
       "actions": [
         {
