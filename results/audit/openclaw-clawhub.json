@@ -1,24 +1,25 @@
 {
-  "generatedAt": "2026-07-28T07:09:09.777Z",
+  "generatedAt": "2026-12-23T00:33:33.770Z",
   "targetRepo": "openclaw/clawhub",
   "scan": {
     "complete": true,
     "pagesScanned": 1,
-    "openItemsSeen": 74
+    "openItemsSeen": 72
   },
   "counts": {
-    "itemRecords": 54,
-    "closedRecords": 562,
-    "missingOpen": 20,
-    "missingEligibleOpen": 5,
+    "itemRecords": 65,
+    "closedRecords": 1630,
+    "missingOpen": 7,
+    "missingEligibleOpen": 0,
     "missingMaintainerOpen": 0,
-    "missingProtectedOpen": 8,
-    "missingRecentOpen": 7,
+    "missingProtectedOpen": 7,
+    "missingRecentOpen": 0,
     "openArchived": 0,
     "staleItemRecords": 0,
     "duplicateRecords": 0,
     "protectedProposed": 0,
-    "staleReviews": 1
+    "autoCloseOpen": 0,
+    "staleReviews": 10
   },
   "findings": {
     "missingOpen": [
@@ -44,7 +45,7 @@
         ],
         "authorAssociation": "NONE",
         "createdAt": "2026-05-15T09:53:11Z",
-        "updatedAt": "2026-06-07T13:54:57Z",
+        "updatedAt": "2026-12-05T17:07:49Z",
         "missingReason": "protected_label"
       },
       {
@@ -92,18 +93,6 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 3075,
-        "kind": "issue",
-        "title": "Expose trusted GitHub Actions publisher separately from artifact provenance",
-        "labels": [
-          "security"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-13T15:03:42Z",
-        "updatedAt": "2026-07-13T15:04:02Z",
-        "missingReason": "protected_label"
-      },
-      {
         "number": 3083,
         "kind": "issue",
         "title": "Proposal: optional pre-install known-bad check for ClawHub skills (free)",
@@ -114,38 +103,6 @@
         "createdAt": "2026-07-14T18:33:03Z",
         "updatedAt": "2026-07-14T18:33:22Z",
         "missingReason": "protected_label"
-      },
-      {
-        "number": 3086,
-        "kind": "issue",
-        "title": "Official external plugin review: @nexez/openclaw-nexez",
-        "labels": [
-          "security"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-15T03:39:27Z",
-        "updatedAt": "2026-07-15T03:39:41Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 3228,
-        "kind": "pull_request",
-        "title": "fix: use bookmark icons consistently",
-        "labels": [],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-07-22T21:00:38Z",
-        "updatedAt": "2026-07-27T20:26:48Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3229,
-        "kind": "pull_request",
-        "title": "feat: make skills.sh refreshes version-safe",
-        "labels": [],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-07-22T21:19:43Z",
-        "updatedAt": "2026-07-23T14:08:52Z",
-        "missingReason": "eligible"
       },
       {
         "number": 3244,
@@ -160,176 +117,19 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 3255,
-        "kind": "pull_request",
-        "title": "chore(deps): bump the production-minor-and-patch group across 1 directory with 16 updates",
-        "labels": [
-          "dependencies",
-          "javascript",
-          "needs-cli-release"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-24T20:01:04Z",
-        "updatedAt": "2026-07-27T16:19:39Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3262,
-        "kind": "pull_request",
-        "title": "feat(claws): publish CLAW.md prompts",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-25T00:39:21Z",
-        "updatedAt": "2026-07-27T21:34:02Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3266,
-        "kind": "pull_request",
-        "title": "Add skill: macos-calendar-automation",
-        "labels": [
-          "triage: direct-skill-content"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-25T23:01:29Z",
-        "updatedAt": "2026-07-25T23:01:43Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3274,
-        "kind": "pull_request",
-        "title": "[automation] Update Convex AI files",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T08:13:40Z",
-        "updatedAt": "2026-07-27T08:16:17Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3275,
+        "number": 3299,
         "kind": "issue",
-        "title": "package publish fails on npm 12: 'npm pack did not return a tarball filename' (pack --json is now an object, not an array)",
-        "labels": [],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-27T08:15:06Z",
-        "updatedAt": "2026-07-27T14:31:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3277,
-        "kind": "pull_request",
-        "title": "chore(deps-dev): bump the development-minor-and-patch group across 1 directory with 7 updates",
+        "title": "RFC: Typed + security-scanned hooks contract for the skill format (supersedes #707)",
         "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T16:08:03Z",
-        "updatedAt": "2026-07-27T16:12:35Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3278,
-        "kind": "pull_request",
-        "title": "chore(deps): bump the github-actions group across 1 directory with 3 updates",
-        "labels": [
-          "dependencies",
-          "github_actions"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T16:09:08Z",
-        "updatedAt": "2026-07-27T16:13:31Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3281,
-        "kind": "pull_request",
-        "title": "fix(home): contain app category scroller on mobile",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-27T19:15:13Z",
-        "updatedAt": "2026-07-27T19:24:46Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3283,
-        "kind": "pull_request",
-        "title": "fix(catalog): show Official skills during backend rollout",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-27T19:38:58Z",
-        "updatedAt": "2026-07-27T19:39:38Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3285,
-        "kind": "pull_request",
-        "title": "Integrate Krill Switch feature flags",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-28T06:55:23Z",
-        "updatedAt": "2026-07-28T06:55:30Z",
-        "missingReason": "recently_created"
-      }
-    ],
-    "missingEligibleOpen": [
-      {
-        "number": 3228,
-        "kind": "pull_request",
-        "title": "fix: use bookmark icons consistently",
-        "labels": [],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-07-22T21:00:38Z",
-        "updatedAt": "2026-07-27T20:26:48Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3229,
-        "kind": "pull_request",
-        "title": "feat: make skills.sh refreshes version-safe",
-        "labels": [],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-07-22T21:19:43Z",
-        "updatedAt": "2026-07-23T14:08:52Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3255,
-        "kind": "pull_request",
-        "title": "chore(deps): bump the production-minor-and-patch group across 1 directory with 16 updates",
-        "labels": [
-          "dependencies",
-          "javascript",
-          "needs-cli-release"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-24T20:01:04Z",
-        "updatedAt": "2026-07-27T16:19:39Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3262,
-        "kind": "pull_request",
-        "title": "feat(claws): publish CLAW.md prompts",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-25T00:39:21Z",
-        "updatedAt": "2026-07-27T21:34:02Z",
-        "missingReason": "eligible"
-      },
-      {
-        "number": 3266,
-        "kind": "pull_request",
-        "title": "Add skill: macos-calendar-automation",
-        "labels": [
-          "triage: direct-skill-content"
+          "security"
         ],
         "authorAssociation": "NONE",
-        "createdAt": "2026-07-25T23:01:29Z",
-        "updatedAt": "2026-07-25T23:01:43Z",
-        "missingReason": "eligible"
+        "createdAt": "2026-07-30T04:57:48Z",
+        "updatedAt": "2026-07-30T04:58:00Z",
+        "missingReason": "protected_label"
       }
     ],
+    "missingEligibleOpen": [],
     "missingMaintainerOpen": [],
     "missingProtectedOpen": [
       {
@@ -354,7 +154,7 @@
         ],
         "authorAssociation": "NONE",
         "createdAt": "2026-05-15T09:53:11Z",
-        "updatedAt": "2026-06-07T13:54:57Z",
+        "updatedAt": "2026-12-05T17:07:49Z",
         "missingReason": "protected_label"
       },
       {
@@ -402,18 +202,6 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 3075,
-        "kind": "issue",
-        "title": "Expose trusted GitHub Actions publisher separately from artifact provenance",
-        "labels": [
-          "security"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-13T15:03:42Z",
-        "updatedAt": "2026-07-13T15:04:02Z",
-        "missingReason": "protected_label"
-      },
-      {
         "number": 3083,
         "kind": "issue",
         "title": "Proposal: optional pre-install known-bad check for ClawHub skills (free)",
@@ -423,18 +211,6 @@
         "authorAssociation": "NONE",
         "createdAt": "2026-07-14T18:33:03Z",
         "updatedAt": "2026-07-14T18:33:22Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 3086,
-        "kind": "issue",
-        "title": "Official external plugin review: @nexez/openclaw-nexez",
-        "labels": [
-          "security"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-07-15T03:39:27Z",
-        "updatedAt": "2026-07-15T03:39:41Z",
         "missingReason": "protected_label"
       },
       {
@@ -448,91 +224,53 @@
         "createdAt": "2026-07-23T19:36:31Z",
         "updatedAt": "2026-07-23T19:36:43Z",
         "missingReason": "protected_label"
-      }
-    ],
-    "missingRecentOpen": [
-      {
-        "number": 3274,
-        "kind": "pull_request",
-        "title": "[automation] Update Convex AI files",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T08:13:40Z",
-        "updatedAt": "2026-07-27T08:16:17Z",
-        "missingReason": "recently_created"
       },
       {
-        "number": 3275,
+        "number": 3299,
         "kind": "issue",
-        "title": "package publish fails on npm 12: 'npm pack did not return a tarball filename' (pack --json is now an object, not an array)",
-        "labels": [],
+        "title": "RFC: Typed + security-scanned hooks contract for the skill format (supersedes #707)",
+        "labels": [
+          "security"
+        ],
         "authorAssociation": "NONE",
-        "createdAt": "2026-07-27T08:15:06Z",
-        "updatedAt": "2026-07-27T14:31:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3277,
-        "kind": "pull_request",
-        "title": "chore(deps-dev): bump the development-minor-and-patch group across 1 directory with 7 updates",
-        "labels": [
-          "dependencies",
-          "javascript"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T16:08:03Z",
-        "updatedAt": "2026-07-27T16:12:35Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3278,
-        "kind": "pull_request",
-        "title": "chore(deps): bump the github-actions group across 1 directory with 3 updates",
-        "labels": [
-          "dependencies",
-          "github_actions"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-07-27T16:09:08Z",
-        "updatedAt": "2026-07-27T16:13:31Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3281,
-        "kind": "pull_request",
-        "title": "fix(home): contain app category scroller on mobile",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-27T19:15:13Z",
-        "updatedAt": "2026-07-27T19:24:46Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3283,
-        "kind": "pull_request",
-        "title": "fix(catalog): show Official skills during backend rollout",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-27T19:38:58Z",
-        "updatedAt": "2026-07-27T19:39:38Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 3285,
-        "kind": "pull_request",
-        "title": "Integrate Krill Switch feature flags",
-        "labels": [],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-07-28T06:55:23Z",
-        "updatedAt": "2026-07-28T06:55:30Z",
-        "missingReason": "recently_created"
+        "createdAt": "2026-07-30T04:57:48Z",
+        "updatedAt": "2026-07-30T04:58:00Z",
+        "missingReason": "protected_label"
       }
     ],
+    "missingRecentOpen": [],
     "openArchived": [],
     "staleItemRecords": [],
     "duplicateRecords": [],
     "protectedProposed": [],
+    "autoCloseOpen": [],
     "staleReviews": [
+      {
+        "number": 792,
+        "kind": "issue",
+        "title": "Feature: Inject post-install/update system event into active session",
+        "labels": [
+          "enhancement",
+          "P2",
+          "clawsweeper:source-repro",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-maintainer-review",
+          "clawsweeper:needs-product-decision",
+          "clawsweeper:needs-security-review",
+          "impact:security",
+          "impact:session-state",
+          "issue-rating: 🦞 diamond lobster",
+          "impact:ux-friction"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "medium",
+        "reviewedAt": "2026-07-19T18:58:42.392Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/792.md"
+      },
       {
         "number": 2524,
         "kind": "issue",
@@ -553,9 +291,185 @@
         "action": "kept_open",
         "decision": "keep_open",
         "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-07-05T21:29:00.639Z",
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-clawhub/items/2524.md"
+      },
+      {
+        "number": 3064,
+        "kind": "issue",
+        "title": "perf: bound publisher profile, membership, and catalog reads",
+        "labels": [
+          "enhancement",
+          "clawsweeper:source-repro",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision",
+          "issue-rating: 🦞 diamond lobster",
+          "P2",
+          "impact:other",
+          "clawsweeper:needs-maintainer-review"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-12T13:57:48.012Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3064.md"
+      },
+      {
+        "number": 3068,
+        "kind": "issue",
+        "title": "perf: measure and reduce the shared route entry bundle",
+        "labels": [
+          "enhancement",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision",
+          "P3",
+          "impact:other",
+          "issue-rating: 🦪 silver shellfish"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-11T04:42:04.946Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3068.md"
+      },
+      {
+        "number": 3422,
+        "kind": "issue",
+        "title": "RFC: Unify discovery views, filters, sorts, and display state",
+        "labels": [
+          "security",
+          "P3",
+          "impact:ux-friction",
+          "issue-rating: 🦞 diamond lobster",
+          "clawsweeper:source-repro",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-08-06T00:02:33.933Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3422.md"
+      },
+      {
+        "number": 3469,
+        "kind": "issue",
+        "title": "RFC: owner-scoped skill listing for the CLI and HTTP API",
+        "labels": [
+          "security",
+          "P2",
+          "impact:security",
+          "issue-rating: 🌊 off-meta tidepool",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision",
+          "clawsweeper:needs-security-review"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-08-15T13:35:35.910Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3469.md"
+      },
+      {
+        "number": 3924,
+        "kind": "issue",
+        "title": "Org claim:Org claim: openclaw-owner-governance",
+        "labels": [
+          "security",
+          "status: review",
+          "area: moderation",
+          "area: security",
+          "P3",
+          "impact:security",
+          "issue-rating: 🌊 off-meta tidepool",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-security-review"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-07T07:48:20.395Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3924.md"
+      },
+      {
+        "number": 3930,
+        "kind": "issue",
+        "title": "music-assistant skill (rodrigosiviero): documented music/search argument is wrong — returns HTTP 500",
+        "labels": [
+          "security",
+          "P2",
+          "impact:ux-friction",
+          "issue-rating: 🦪 silver shellfish"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-09T02:50:22.537Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3930.md"
+      },
+      {
+        "number": 3934,
+        "kind": "issue",
+        "title": "Published plugin artifact downloads return Vercel Security Checkpoint",
+        "labels": [
+          "security",
+          "P0",
+          "impact:ux-release-blocker",
+          "issue-rating: 🦪 silver shellfish",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-security-review"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-11T14:19:53.860Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/3934.md"
+      },
+      {
+        "number": 4016,
+        "kind": "issue",
+        "title": "Trusted publishing for packages: support CircleCI OIDC (provider-neutral trusted publisher config)",
+        "labels": [
+          "security",
+          "P2",
+          "impact:security",
+          "issue-rating: 🌊 off-meta tidepool",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision",
+          "clawsweeper:needs-security-review"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-10-22T01:02:23.740Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-clawhub/items/4016.md"
       }
     ]
   }
