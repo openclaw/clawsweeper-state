@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-23T12:25:35.394Z",
+  "generatedAt": "2026-12-23T18:24:15.848Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
     "pagesScanned": 100,
-    "openItemsSeen": 9966
+    "openItemsSeen": 9976
   },
   "counts": {
-    "itemRecords": 9944,
-    "closedRecords": 124502,
-    "missingOpen": 22,
+    "itemRecords": 9950,
+    "closedRecords": 124689,
+    "missingOpen": 27,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
-    "missingProtectedOpen": 5,
-    "missingRecentOpen": 7,
+    "missingProtectedOpen": 6,
+    "missingRecentOpen": 11,
     "openArchived": 0,
-    "staleItemRecords": 0,
+    "staleItemRecords": 1,
     "duplicateRecords": 0,
     "protectedProposed": 6,
-    "autoCloseOpen": 210,
-    "staleReviews": 3828
+    "autoCloseOpen": 211,
+    "staleReviews": 3818
   },
   "findings": {
     "missingOpen": [
@@ -208,128 +208,216 @@
         "missingReason": "eligible"
       },
       {
-        "number": 231253,
+        "number": 231442,
         "kind": "pull_request",
-        "title": "fix(gateway): return cached partial usage.cost summary at deadline",
+        "title": "fix(usage): avoid worker heap false positives, 100k checkpoint loads, and redundant pageSummary recounts",
+        "labels": [
+          "size: L",
+          "P2",
+          "impact:other",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T17:28:00Z",
+        "updatedAt": "2026-12-23T18:16:02Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231460,
+        "kind": "pull_request",
+        "title": "fix: keep shortened names joined to their ending",
+        "labels": [
+          "app: web-ui",
+          "size: M",
+          "proof: sufficient",
+          "P3",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "proof: 📸 screenshot"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T17:58:00Z",
+        "updatedAt": "2026-12-23T18:19:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231462,
+        "kind": "pull_request",
+        "title": "fix: keep Skills and Plugins pages from loading chat code",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T17:58:48Z",
+        "updatedAt": "2026-12-23T18:23:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231464,
+        "kind": "pull_request",
+        "title": "fix: keep Settings pages from loading chat transcript assets",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P2",
+          "impact:ux-friction",
+          "ci:full",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:03:50Z",
+        "updatedAt": "2026-12-23T18:23:11Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231465,
+        "kind": "pull_request",
+        "title": "fix: tell agents when a restart drops an unread correction",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "gateway",
+          "agents",
+          "size: M",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T18:09:04Z",
+        "updatedAt": "2026-12-23T18:19:17Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231466,
+        "kind": "pull_request",
+        "title": "fix(cli): keep the selected workspace when baseline setup runs elsewhere",
+        "labels": [
+          "commands",
+          "size: S",
+          "P2",
+          "impact:session-state"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:13:35Z",
+        "updatedAt": "2026-12-23T18:15:02Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231467,
+        "kind": "pull_request",
+        "title": "docs: keep new Templates on the host tool policy unless asked",
+        "labels": [
+          "docs",
+          "size: XS",
+          "P3"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-23T18:16:27Z",
+        "updatedAt": "2026-12-23T18:17:38Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231468,
+        "kind": "pull_request",
+        "title": "fix(install): offer to resume unfinished setup on a rerun",
+        "labels": [
+          "docs",
+          "cli",
+          "scripts",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-23T18:16:30Z",
+        "updatedAt": "2026-12-23T18:17:55Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231469,
+        "kind": "pull_request",
+        "title": "fix: stop a running automation when its owner's role is lowered",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: S",
+          "P1",
+          "impact:session-state",
+          "impact:security",
+          "security-sensitive-changed"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:16:59Z",
+        "updatedAt": "2026-12-23T18:18:23Z",
+        "missingReason": "protected_label"
+      },
+      {
+        "number": 231470,
+        "kind": "pull_request",
+        "title": "fix: keep automation history readable after its workspace is recreated",
         "labels": [
           "gateway",
           "size: S",
           "P2",
-          "triage: needs-pr-context",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:12:09Z",
-        "updatedAt": "2026-12-23T12:23:48Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T18:17:23Z",
+        "updatedAt": "2026-12-23T18:21:12Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231255,
+        "number": 231471,
         "kind": "pull_request",
-        "title": "fix: keep worker startup tests independent of terminal colors",
+        "title": "feat(knowledge): open earlier versions of a page and ask to bring something back",
         "labels": [
-          "size: XS",
-          "P3"
+          "docs",
+          "size: M",
+          "P2",
+          "impact:ux-friction",
+          "plugin: knowledge"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T12:16:15Z",
-        "updatedAt": "2026-12-23T12:17:27Z",
+        "createdAt": "2026-12-23T18:18:04Z",
+        "updatedAt": "2026-12-23T18:19:27Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231256,
+        "number": 231472,
         "kind": "pull_request",
-        "title": "fix: load .env keys saved from Windows PowerShell",
+        "title": "fix: keep read-only requests read-only across Gateway restarts",
         "labels": [
-          "size: S",
-          "P2",
-          "impact:security",
-          "security-sensitive-changed",
-          "impact:ux-friction",
-          "security-review-required"
+          "gateway",
+          "size: XS",
+          "P1",
+          "impact:session-state",
+          "impact:security"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:19Z",
-        "updatedAt": "2026-12-23T12:17:37Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:20:51Z",
+        "updatedAt": "2026-12-23T18:22:02Z",
         "missingReason": "protected_label"
       },
       {
-        "number": 231257,
+        "number": 231473,
         "kind": "pull_request",
-        "title": "fix: save only the key when you paste an export line as an API key",
+        "title": "fix: make an installed plugin the default for its tools however you install it",
         "labels": [
-          "commands",
-          "size: XS",
-          "P2",
-          "impact:ux-friction"
+          "docs",
+          "gateway",
+          "size: M"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:26Z",
-        "updatedAt": "2026-12-23T12:17:44Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231258,
-        "kind": "pull_request",
-        "title": "fix: keep IRC port, TLS and channels when you re-run channels add",
-        "labels": [
-          "channel: irc",
-          "size: S",
-          "P2",
-          "impact:message-loss",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:32Z",
-        "updatedAt": "2026-12-23T12:17:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231259,
-        "kind": "pull_request",
-        "title": "fix: warn on install that a Linux Gateway stops when you log out",
-        "labels": [
-          "cli",
-          "commands",
-          "size: S",
-          "P2",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:38Z",
-        "updatedAt": "2026-12-23T12:17:56Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231260,
-        "kind": "issue",
-        "title": "Signal group announces always end deliveryStatus unknown: the send reports a bare group id, the target is group:<id>",
-        "labels": [
-          "no-stale",
-          "P2",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-23T12:16:47Z",
-        "updatedAt": "2026-12-23T12:23:18Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231261,
-        "kind": "pull_request",
-        "title": "fix: stop extended-stable updates from recommending an install that breaks the Gateway",
-        "labels": [
-          "size: XS"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:24:28Z",
-        "updatedAt": "2026-12-23T12:24:43Z",
+        "createdAt": "2026-12-23T18:23:03Z",
+        "updatedAt": "2026-12-23T18:23:23Z",
         "missingReason": "recently_created"
       }
     ],
@@ -523,135 +611,246 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 231256,
+        "number": 231469,
         "kind": "pull_request",
-        "title": "fix: load .env keys saved from Windows PowerShell",
+        "title": "fix: stop a running automation when its owner's role is lowered",
         "labels": [
+          "docs",
+          "gateway",
+          "agents",
           "size: S",
-          "P2",
+          "P1",
+          "impact:session-state",
           "impact:security",
-          "security-sensitive-changed",
-          "impact:ux-friction",
-          "security-review-required"
+          "security-sensitive-changed"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:19Z",
-        "updatedAt": "2026-12-23T12:17:37Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:16:59Z",
+        "updatedAt": "2026-12-23T18:18:23Z",
+        "missingReason": "protected_label"
+      },
+      {
+        "number": 231472,
+        "kind": "pull_request",
+        "title": "fix: keep read-only requests read-only across Gateway restarts",
+        "labels": [
+          "gateway",
+          "size: XS",
+          "P1",
+          "impact:session-state",
+          "impact:security"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:20:51Z",
+        "updatedAt": "2026-12-23T18:22:02Z",
         "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 231253,
+        "number": 231442,
         "kind": "pull_request",
-        "title": "fix(gateway): return cached partial usage.cost summary at deadline",
+        "title": "fix(usage): avoid worker heap false positives, 100k checkpoint loads, and redundant pageSummary recounts",
+        "labels": [
+          "size: L",
+          "P2",
+          "impact:other",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T17:28:00Z",
+        "updatedAt": "2026-12-23T18:16:02Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231460,
+        "kind": "pull_request",
+        "title": "fix: keep shortened names joined to their ending",
+        "labels": [
+          "app: web-ui",
+          "size: M",
+          "proof: sufficient",
+          "P3",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "proof: 📸 screenshot"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T17:58:00Z",
+        "updatedAt": "2026-12-23T18:19:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231462,
+        "kind": "pull_request",
+        "title": "fix: keep Skills and Plugins pages from loading chat code",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T17:58:48Z",
+        "updatedAt": "2026-12-23T18:23:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231464,
+        "kind": "pull_request",
+        "title": "fix: keep Settings pages from loading chat transcript assets",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P2",
+          "impact:ux-friction",
+          "ci:full",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:03:50Z",
+        "updatedAt": "2026-12-23T18:23:11Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231465,
+        "kind": "pull_request",
+        "title": "fix: tell agents when a restart drops an unread correction",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "gateway",
+          "agents",
+          "size: M",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T18:09:04Z",
+        "updatedAt": "2026-12-23T18:19:17Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231466,
+        "kind": "pull_request",
+        "title": "fix(cli): keep the selected workspace when baseline setup runs elsewhere",
+        "labels": [
+          "commands",
+          "size: S",
+          "P2",
+          "impact:session-state"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-23T18:13:35Z",
+        "updatedAt": "2026-12-23T18:15:02Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231467,
+        "kind": "pull_request",
+        "title": "docs: keep new Templates on the host tool policy unless asked",
+        "labels": [
+          "docs",
+          "size: XS",
+          "P3"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-23T18:16:27Z",
+        "updatedAt": "2026-12-23T18:17:38Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231468,
+        "kind": "pull_request",
+        "title": "fix(install): offer to resume unfinished setup on a rerun",
+        "labels": [
+          "docs",
+          "cli",
+          "scripts",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-23T18:16:30Z",
+        "updatedAt": "2026-12-23T18:17:55Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231470,
+        "kind": "pull_request",
+        "title": "fix: keep automation history readable after its workspace is recreated",
         "labels": [
           "gateway",
           "size: S",
           "P2",
-          "triage: needs-pr-context",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:12:09Z",
-        "updatedAt": "2026-12-23T12:23:48Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-23T18:17:23Z",
+        "updatedAt": "2026-12-23T18:21:12Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231255,
+        "number": 231471,
         "kind": "pull_request",
-        "title": "fix: keep worker startup tests independent of terminal colors",
+        "title": "feat(knowledge): open earlier versions of a page and ask to bring something back",
         "labels": [
-          "size: XS",
-          "P3"
+          "docs",
+          "size: M",
+          "P2",
+          "impact:ux-friction",
+          "plugin: knowledge"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T12:16:15Z",
-        "updatedAt": "2026-12-23T12:17:27Z",
+        "createdAt": "2026-12-23T18:18:04Z",
+        "updatedAt": "2026-12-23T18:19:27Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231257,
+        "number": 231473,
         "kind": "pull_request",
-        "title": "fix: save only the key when you paste an export line as an API key",
+        "title": "fix: make an installed plugin the default for its tools however you install it",
         "labels": [
-          "commands",
-          "size: XS",
-          "P2",
-          "impact:ux-friction"
+          "docs",
+          "gateway",
+          "size: M"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:26Z",
-        "updatedAt": "2026-12-23T12:17:44Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231258,
-        "kind": "pull_request",
-        "title": "fix: keep IRC port, TLS and channels when you re-run channels add",
-        "labels": [
-          "channel: irc",
-          "size: S",
-          "P2",
-          "impact:message-loss",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:32Z",
-        "updatedAt": "2026-12-23T12:17:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231259,
-        "kind": "pull_request",
-        "title": "fix: warn on install that a Linux Gateway stops when you log out",
-        "labels": [
-          "cli",
-          "commands",
-          "size: S",
-          "P2",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:16:38Z",
-        "updatedAt": "2026-12-23T12:17:56Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231260,
-        "kind": "issue",
-        "title": "Signal group announces always end deliveryStatus unknown: the send reports a bare group id, the target is group:<id>",
-        "labels": [
-          "no-stale",
-          "P2",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-23T12:16:47Z",
-        "updatedAt": "2026-12-23T12:23:18Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231261,
-        "kind": "pull_request",
-        "title": "fix: stop extended-stable updates from recommending an install that breaks the Gateway",
-        "labels": [
-          "size: XS"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T12:24:28Z",
-        "updatedAt": "2026-12-23T12:24:43Z",
+        "createdAt": "2026-12-23T18:23:03Z",
+        "updatedAt": "2026-12-23T18:23:23Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
-    "staleItemRecords": [],
+    "staleItemRecords": [
+      {
+        "number": 230985,
+        "kind": "pull_request",
+        "title": "fix: keep accepted agent corrections across restarts",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: XL",
+          "P1",
+          "impact:session-state",
+          "impact:data-loss",
+          "security-sensitive-changed"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-23T04:36:19.371Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/230985.md"
+      }
+    ],
     "duplicateRecords": [],
     "protectedProposed": [
       {
@@ -3263,7 +3462,7 @@
           "impact:ux-friction",
           "extensions: browser"
         ],
-        "action": "kept_open",
+        "action": "skipped_changed_since_review",
         "decision": "close",
         "closeReason": "unconfirmed_product_direction",
         "confidence": "high",
@@ -4417,17 +4616,19 @@
         "kind": "issue",
         "title": "[Feature]: Add Vora Compute model provider plugin (EU OpenAI-compatible inference)",
         "labels": [
-          "P3"
+          "stale",
+          "P3",
+          "impact:auth-provider"
         ],
         "action": "proposed_close",
         "decision": "close",
         "closeReason": "clawhub",
         "confidence": "high",
-        "reviewedAt": "2026-12-10T00:09:22.218Z",
+        "reviewedAt": "2026-12-23T14:37:08.273Z",
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/215605.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T03:29:38Z"
+        "updatedAt": "2026-12-23T14:37:49Z"
       },
       {
         "number": 215619,
@@ -4939,7 +5140,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/221795.md",
         "currentState": "open",
-        "updatedAt": "2026-12-21T20:06:14Z"
+        "updatedAt": "2026-12-23T15:25:49Z"
       },
       {
         "number": 221881,
@@ -4959,7 +5160,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/221881.md",
         "currentState": "open",
-        "updatedAt": "2026-12-13T22:41:21Z"
+        "updatedAt": "2026-12-23T15:27:23Z"
       },
       {
         "number": 222272,
@@ -4977,7 +5178,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/222272.md",
         "currentState": "open",
-        "updatedAt": "2026-12-14T08:11:35Z"
+        "updatedAt": "2026-12-23T15:31:14Z"
       },
       {
         "number": 222407,
@@ -5019,7 +5220,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/222602.md",
         "currentState": "open",
-        "updatedAt": "2026-12-14T19:30:41Z"
+        "updatedAt": "2026-12-23T15:35:04Z"
       },
       {
         "number": 222925,
@@ -5041,7 +5242,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/222925.md",
         "currentState": "open",
-        "updatedAt": "2026-12-15T05:50:47Z"
+        "updatedAt": "2026-12-23T15:37:54Z"
       },
       {
         "number": 222938,
@@ -5065,7 +5266,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/222938.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T07:22:13Z"
+        "updatedAt": "2026-12-23T15:38:12Z"
       },
       {
         "number": 223254,
@@ -5524,7 +5725,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/231134.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T12:10:22Z"
+        "updatedAt": "2026-12-23T12:36:21Z"
       },
       {
         "number": 231168,
@@ -5611,6 +5812,27 @@
         "itemPath": "records/openclaw-openclaw/items/231189.md",
         "currentState": "open",
         "updatedAt": "2026-12-23T09:35:54Z"
+      },
+      {
+        "number": 231336,
+        "kind": "pull_request",
+        "title": "fix: keep the installed CLI when uninstalling state only",
+        "labels": [
+          "commands",
+          "size: XS",
+          "proof: sufficient",
+          "P2",
+          "rating: 🦞 diamond lobster"
+        ],
+        "action": "skipped_changed_since_review",
+        "decision": "close",
+        "closeReason": "duplicate_or_superseded",
+        "confidence": "high",
+        "reviewedAt": "2026-12-23T17:12:16.957Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-openclaw/items/231336.md",
+        "updatedAt": "2026-12-23T17:23:28Z"
       }
     ],
     "staleReviews": [
@@ -33741,25 +33963,6 @@
         "itemPath": "records/openclaw-openclaw/items/167386.md"
       },
       {
-        "number": 167435,
-        "kind": "pull_request",
-        "title": "fix: stop skipping streamed tools when call IDs repeat",
-        "labels": [
-          "size: S",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-22T08:34:47.671Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/167435.md"
-      },
-      {
         "number": 167545,
         "kind": "issue",
         "title": "[Feature]: Which interface should support device provisioning before first start?",
@@ -45928,28 +46131,6 @@
         "itemPath": "records/openclaw-openclaw/items/184728.md"
       },
       {
-        "number": 184730,
-        "kind": "issue",
-        "title": "Telegram native followup drops authenticated raw chat identity in V2 plugin tool context",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:session-state",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-02T02:55:28.105Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/184730.md"
-      },
-      {
         "number": 184774,
         "kind": "issue",
         "title": "[Bug]: Stalled-startup OAuth refresh leaves a terminal failed fence that destroys a still-valid refresh token (verified recoverable)",
@@ -50547,26 +50728,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/189542.md"
-      },
-      {
-        "number": 189559,
-        "kind": "pull_request",
-        "title": "fix(plugins): valid community ClawHub installs report provenance-invalid",
-        "labels": [
-          "docs",
-          "size: S",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-31T17:00:02.485Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/189559.md"
       },
       {
         "number": 189569,
@@ -58230,26 +58391,6 @@
         "itemPath": "records/openclaw-openclaw/items/195346.md"
       },
       {
-        "number": 195352,
-        "kind": "pull_request",
-        "title": "fix(ios): motion activity entries all report the query end as their end time",
-        "labels": [
-          "app: ios",
-          "size: XS",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-10T17:35:40.345Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195352.md"
-      },
-      {
         "number": 195365,
         "kind": "pull_request",
         "title": "fix: replies fail when long tool runs fill model context",
@@ -59716,26 +59857,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/195981.md"
-      },
-      {
-        "number": 195985,
-        "kind": "issue",
-        "title": "Codex harness: apply_patch intermittently fails with \\\"No usable execution environment is available\\\" since 2026.11.1 (Codex 0.164.0)",
-        "labels": [
-          "P1",
-          "impact:other",
-          "issue-rating: 🦪 silver shellfish",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-09T13:11:40.855Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195985.md"
       },
       {
         "number": 195986,
@@ -67929,26 +68050,6 @@
         "itemPath": "records/openclaw-openclaw/items/200892.md"
       },
       {
-        "number": 200901,
-        "kind": "pull_request",
-        "title": "docs: guide small-host setup from saved keys to verified chat",
-        "labels": [
-          "docs",
-          "size: XS",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look",
-          "P3"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-24T19:34:21.724Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/200901.md"
-      },
-      {
         "number": 200906,
         "kind": "issue",
         "title": "[Feature]: Add opt-in origin identifiers to OpenTelemetry traces without capturing content",
@@ -71730,25 +71831,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/202783.md"
-      },
-      {
-        "number": 202788,
-        "kind": "pull_request",
-        "title": "fix: keep terminal formatting out of Meme Maker SVGs",
-        "labels": [
-          "size: XS",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-21T00:00:53.389Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/202788.md"
       },
       {
         "number": 202799,
@@ -77376,27 +77458,6 @@
         "itemPath": "records/openclaw-openclaw/items/204686.md"
       },
       {
-        "number": 204689,
-        "kind": "issue",
-        "title": "[Bug]: Tool Search directory mode hydrates deferred tools mid-run, busting the prefix cache on providers that render tools first (vLLM/Qwen)",
-        "labels": [
-          "P2",
-          "impact:other",
-          "issue-rating: 🦐 gold shrimp",
-          "clawsweeper:needs-info",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-24T14:48:15.530Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204689.md"
-      },
-      {
         "number": 204694,
         "kind": "issue",
         "title": "Qualify a stable Knowledge Browse renderer under one UI owner",
@@ -77932,28 +77993,6 @@
         "itemPath": "records/openclaw-openclaw/items/204854.md"
       },
       {
-        "number": 204875,
-        "kind": "issue",
-        "title": "[Bug]: memory-wiki Related Pages treats shared source pages as relatedness; omnibus daily notes cross-link ~20 unrelated pages (fan-out cap 24)",
-        "labels": [
-          "P2",
-          "impact:ux-friction",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-24T20:28:56.390Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204875.md"
-      },
-      {
         "number": 204877,
         "kind": "pull_request",
         "title": "fix(doctor): skip the initialize advice for disabled plugin stores",
@@ -78095,28 +78134,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/204931.md"
-      },
-      {
-        "number": 204937,
-        "kind": "issue",
-        "title": "[Feature]: Make Parallel Search API mode configurable for the parallel web_search provider",
-        "labels": [
-          "P2",
-          "impact:other",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-24T22:19:03.856Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204937.md"
       },
       {
         "number": 204941,
@@ -83489,30 +83506,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/207561.md"
-      },
-      {
-        "number": 207565,
-        "kind": "pull_request",
-        "title": "fix(diagnostics-otel): GenAI token usage metric drops cached prompt tokens from input",
-        "labels": [
-          "docs",
-          "gateway",
-          "extensions: diagnostics-otel",
-          "size: XS",
-          "P2",
-          "impact:other",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T14:53:00.482Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207565.md"
       },
       {
         "number": 207566,
@@ -89722,6 +89715,26 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/226319.md"
+      },
+      {
+        "number": 231336,
+        "kind": "pull_request",
+        "title": "fix: keep the installed CLI when uninstalling state only",
+        "labels": [
+          "commands",
+          "size: XS",
+          "proof: sufficient",
+          "P2",
+          "rating: 🦞 diamond lobster"
+        ],
+        "action": "skipped_changed_since_review",
+        "decision": "close",
+        "closeReason": "duplicate_or_superseded",
+        "confidence": "high",
+        "reviewedAt": "2026-12-23T17:12:16.957Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-openclaw/items/231336.md"
       }
     ]
   }
