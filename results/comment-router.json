@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-24T04:37:57.860Z",
+  "updated_at": "2026-12-24T04:39:38.017Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:215521:8005256883:2026-12-23T19:06:51Z:re_review",
-      "comment_id": "8005256883",
-      "comment_version_key": "8005256883:2026-12-23T19:06:51Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/215521#issuecomment-8005256883",
-      "comment_created_at": "2026-12-23T19:06:51Z",
-      "comment_updated_at": "2026-12-23T19:06:51Z",
-      "comment_body_sha256": "0eaca2778c3bead24bedb8275010079bef6b16cdddfc4e2d1d6b48db5be5e63d",
-      "repo": "openclaw/openclaw",
-      "issue_number": 215521,
-      "author": "moguangyu5-design",
-      "author_id": 237363243,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — head `263d8997ee1` moves the saved-key fallback into the elevenlabs voice-listing owner after its request/configured/environment/shell-profile choices, removing the host lookup in `src/tts/tts-payload.ts`. both findings (shell-profile precedence and azure region-as-key) no longer apply: the shared host path is unchanged from main, so other providers' auth rules are untouched. added a provider test covering saved-only and each precedence step",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-23T19:07:57.151Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/talk-voice-credential-store-key",
-        "head_sha": "263d8997ee1c48f12a3c5ec49f76b66acecf0be4"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:steipete/CodexBar:5835:8005126378:2026-12-23T19:02:36Z:re_review",
       "comment_id": "8005126378",
@@ -38837,6 +38792,51 @@
       "status": "skipped",
       "processed_at": "2026-12-24T04:37:57.860Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:229962:8020723985:2026-12-24T04:38:27Z:re_review",
+      "comment_id": "8020723985",
+      "comment_version_key": "8020723985:2026-12-24T04:38:27Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/229962#issuecomment-8020723985",
+      "comment_created_at": "2026-12-24T04:38:27Z",
+      "comment_updated_at": "2026-12-24T04:38:27Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/openclaw",
+      "issue_number": 229962,
+      "author": "roboclaw-bot",
+      "author_id": 309084314,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-24T04:39:35.569Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "openclaw/search-and-sort-active-projects-and-4d895a",
+        "head_sha": "66ea96323e4262e042296ad6b625046453a20a77"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
