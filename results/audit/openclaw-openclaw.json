@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-23T18:24:15.848Z",
+  "generatedAt": "2026-12-24T00:39:44.681Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
     "pagesScanned": 100,
-    "openItemsSeen": 9976
+    "openItemsSeen": 9972
   },
   "counts": {
-    "itemRecords": 9950,
-    "closedRecords": 124689,
-    "missingOpen": 27,
+    "itemRecords": 9951,
+    "closedRecords": 124827,
+    "missingOpen": 21,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
-    "missingProtectedOpen": 6,
-    "missingRecentOpen": 11,
+    "missingProtectedOpen": 5,
+    "missingRecentOpen": 6,
     "openArchived": 0,
-    "staleItemRecords": 1,
+    "staleItemRecords": 0,
     "duplicateRecords": 0,
     "protectedProposed": 6,
-    "autoCloseOpen": 211,
-    "staleReviews": 3818
+    "autoCloseOpen": 214,
+    "staleReviews": 3806
   },
   "findings": {
     "missingOpen": [
@@ -208,216 +208,125 @@
         "missingReason": "eligible"
       },
       {
-        "number": 231442,
+        "number": 231613,
         "kind": "pull_request",
-        "title": "fix(usage): avoid worker heap false positives, 100k checkpoint loads, and redundant pageSummary recounts",
+        "title": "fix: keep other chats working when one drive stops responding",
         "labels": [
-          "size: L",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T17:28:00Z",
-        "updatedAt": "2026-12-23T18:16:02Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231460,
-        "kind": "pull_request",
-        "title": "fix: keep shortened names joined to their ending",
-        "labels": [
-          "app: web-ui",
-          "size: M",
-          "proof: sufficient",
-          "P3",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on author",
-          "proof: 📸 screenshot"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T17:58:00Z",
-        "updatedAt": "2026-12-23T18:19:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231462,
-        "kind": "pull_request",
-        "title": "fix: keep Skills and Plugins pages from loading chat code",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T17:58:48Z",
-        "updatedAt": "2026-12-23T18:23:22Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231464,
-        "kind": "pull_request",
-        "title": "fix: keep Settings pages from loading chat transcript assets",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "ci:full",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:03:50Z",
-        "updatedAt": "2026-12-23T18:23:11Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231465,
-        "kind": "pull_request",
-        "title": "fix: tell agents when a restart drops an unread correction",
-        "labels": [
-          "docs",
-          "app: web-ui",
-          "gateway",
+          "scripts",
+          "docker",
           "agents",
           "size: M",
-          "P2",
-          "impact:session-state",
+          "P1",
+          "impact:crash-loop",
+          "security-sensitive-changed",
+          "impact:ux-friction",
           "clawsweeper:intake:bug"
         ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T18:09:04Z",
-        "updatedAt": "2026-12-23T18:19:17Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231466,
-        "kind": "pull_request",
-        "title": "fix(cli): keep the selected workspace when baseline setup runs elsewhere",
-        "labels": [
-          "commands",
-          "size: S",
-          "P2",
-          "impact:session-state"
-        ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:13:35Z",
-        "updatedAt": "2026-12-23T18:15:02Z",
-        "missingReason": "recently_created"
+        "createdAt": "2026-12-24T00:13:54Z",
+        "updatedAt": "2026-12-24T00:35:12Z",
+        "missingReason": "protected_label"
       },
       {
-        "number": 231467,
+        "number": 231615,
         "kind": "pull_request",
-        "title": "docs: keep new Templates on the host tool policy unless asked",
+        "title": "fix: stop Doctor from keeping the Gateway down for minutes right after an update",
         "labels": [
-          "docs",
-          "size: XS",
-          "P3"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:16:27Z",
-        "updatedAt": "2026-12-23T18:17:38Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231468,
-        "kind": "pull_request",
-        "title": "fix(install): offer to resume unfinished setup on a rerun",
-        "labels": [
-          "docs",
+          "gateway",
           "cli",
-          "scripts",
           "size: M",
-          "P2",
+          "P1",
+          "impact:crash-loop",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 availability",
+          "status: 📣 needs proof",
           "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:16:30Z",
-        "updatedAt": "2026-12-23T18:17:55Z",
+        "createdAt": "2026-12-24T00:15:38Z",
+        "updatedAt": "2026-12-24T00:34:54Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231469,
+        "number": 231617,
         "kind": "pull_request",
-        "title": "fix: stop a running automation when its owner's role is lowered",
+        "title": "docs: missing-dependency remedy names a command the running Gateway refuses",
         "labels": [
           "docs",
-          "gateway",
-          "agents",
-          "size: S",
-          "P1",
-          "impact:session-state",
-          "impact:security",
-          "security-sensitive-changed"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:16:59Z",
-        "updatedAt": "2026-12-23T18:18:23Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 231470,
-        "kind": "pull_request",
-        "title": "fix: keep automation history readable after its workspace is recreated",
-        "labels": [
-          "gateway",
-          "size: S",
-          "P2",
-          "impact:session-state"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T18:17:23Z",
-        "updatedAt": "2026-12-23T18:21:12Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231471,
-        "kind": "pull_request",
-        "title": "feat(knowledge): open earlier versions of a page and ask to bring something back",
-        "labels": [
-          "docs",
-          "size: M",
-          "P2",
-          "impact:ux-friction",
-          "plugin: knowledge"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:18:04Z",
-        "updatedAt": "2026-12-23T18:19:27Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231472,
-        "kind": "pull_request",
-        "title": "fix: keep read-only requests read-only across Gateway restarts",
-        "labels": [
-          "gateway",
           "size: XS",
-          "P1",
-          "impact:session-state",
-          "impact:security"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:20:51Z",
-        "updatedAt": "2026-12-23T18:22:02Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 231473,
-        "kind": "pull_request",
-        "title": "fix: make an installed plugin the default for its tools however you install it",
-        "labels": [
-          "docs",
-          "gateway",
-          "size: M"
+          "P2",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:23:03Z",
-        "updatedAt": "2026-12-23T18:23:23Z",
+        "createdAt": "2026-12-24T00:19:14Z",
+        "updatedAt": "2026-12-24T00:35:09Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231618,
+        "kind": "pull_request",
+        "title": "fix: keep LiteLLM usage tracking after the first turn",
+        "labels": [
+          "agents",
+          "size: S",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 compatibility",
+          "status: 📣 needs proof",
+          "impact:other"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-24T00:19:22Z",
+        "updatedAt": "2026-12-24T00:37:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231619,
+        "kind": "pull_request",
+        "title": "fix(talk): speak follow-up answers while the agent is working",
+        "labels": [
+          "docs",
+          "gateway",
+          "size: L",
+          "P2",
+          "impact:other"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-24T00:22:27Z",
+        "updatedAt": "2026-12-24T00:31:16Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231620,
+        "kind": "pull_request",
+        "title": "fix: prevent Gateway freezes when stopping sessions with many subagents",
+        "labels": [
+          "agents",
+          "size: M",
+          "P2",
+          "impact:other"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-24T00:28:10Z",
+        "updatedAt": "2026-12-24T00:38:12Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231621,
+        "kind": "pull_request",
+        "title": "fix: report cancellation once when you stop a queued reply in progress",
+        "labels": [
+          "gateway",
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-24T00:29:23Z",
+        "updatedAt": "2026-12-24T00:30:23Z",
         "missingReason": "recently_created"
       }
     ],
@@ -611,246 +520,132 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 231469,
+        "number": 231613,
         "kind": "pull_request",
-        "title": "fix: stop a running automation when its owner's role is lowered",
+        "title": "fix: keep other chats working when one drive stops responding",
         "labels": [
-          "docs",
-          "gateway",
+          "scripts",
+          "docker",
           "agents",
-          "size: S",
+          "size: M",
           "P1",
-          "impact:session-state",
-          "impact:security",
-          "security-sensitive-changed"
+          "impact:crash-loop",
+          "security-sensitive-changed",
+          "impact:ux-friction",
+          "clawsweeper:intake:bug"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:16:59Z",
-        "updatedAt": "2026-12-23T18:18:23Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 231472,
-        "kind": "pull_request",
-        "title": "fix: keep read-only requests read-only across Gateway restarts",
-        "labels": [
-          "gateway",
-          "size: XS",
-          "P1",
-          "impact:session-state",
-          "impact:security"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:20:51Z",
-        "updatedAt": "2026-12-23T18:22:02Z",
+        "createdAt": "2026-12-24T00:13:54Z",
+        "updatedAt": "2026-12-24T00:35:12Z",
         "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 231442,
+        "number": 231615,
         "kind": "pull_request",
-        "title": "fix(usage): avoid worker heap false positives, 100k checkpoint loads, and redundant pageSummary recounts",
+        "title": "fix: stop Doctor from keeping the Gateway down for minutes right after an update",
         "labels": [
-          "size: L",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T17:28:00Z",
-        "updatedAt": "2026-12-23T18:16:02Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231460,
-        "kind": "pull_request",
-        "title": "fix: keep shortened names joined to their ending",
-        "labels": [
-          "app: web-ui",
-          "size: M",
-          "proof: sufficient",
-          "P3",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on author",
-          "proof: 📸 screenshot"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T17:58:00Z",
-        "updatedAt": "2026-12-23T18:19:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231462,
-        "kind": "pull_request",
-        "title": "fix: keep Skills and Plugins pages from loading chat code",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T17:58:48Z",
-        "updatedAt": "2026-12-23T18:23:22Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231464,
-        "kind": "pull_request",
-        "title": "fix: keep Settings pages from loading chat transcript assets",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "ci:full",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:03:50Z",
-        "updatedAt": "2026-12-23T18:23:11Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231465,
-        "kind": "pull_request",
-        "title": "fix: tell agents when a restart drops an unread correction",
-        "labels": [
-          "docs",
-          "app: web-ui",
           "gateway",
-          "agents",
-          "size: M",
-          "P2",
-          "impact:session-state",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T18:09:04Z",
-        "updatedAt": "2026-12-23T18:19:17Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231466,
-        "kind": "pull_request",
-        "title": "fix(cli): keep the selected workspace when baseline setup runs elsewhere",
-        "labels": [
-          "commands",
-          "size: S",
-          "P2",
-          "impact:session-state"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:13:35Z",
-        "updatedAt": "2026-12-23T18:15:02Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231467,
-        "kind": "pull_request",
-        "title": "docs: keep new Templates on the host tool policy unless asked",
-        "labels": [
-          "docs",
-          "size: XS",
-          "P3"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:16:27Z",
-        "updatedAt": "2026-12-23T18:17:38Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231468,
-        "kind": "pull_request",
-        "title": "fix(install): offer to resume unfinished setup on a rerun",
-        "labels": [
-          "docs",
           "cli",
-          "scripts",
           "size: M",
-          "P2",
+          "P1",
+          "impact:crash-loop",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 availability",
+          "status: 📣 needs proof",
           "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:16:30Z",
-        "updatedAt": "2026-12-23T18:17:55Z",
+        "createdAt": "2026-12-24T00:15:38Z",
+        "updatedAt": "2026-12-24T00:34:54Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 231470,
+        "number": 231617,
         "kind": "pull_request",
-        "title": "fix: keep automation history readable after its workspace is recreated",
+        "title": "docs: missing-dependency remedy names a command the running Gateway refuses",
+        "labels": [
+          "docs",
+          "size: XS",
+          "P2",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-24T00:19:14Z",
+        "updatedAt": "2026-12-24T00:35:09Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231618,
+        "kind": "pull_request",
+        "title": "fix: keep LiteLLM usage tracking after the first turn",
+        "labels": [
+          "agents",
+          "size: S",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 compatibility",
+          "status: 📣 needs proof",
+          "impact:other"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-24T00:19:22Z",
+        "updatedAt": "2026-12-24T00:37:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231619,
+        "kind": "pull_request",
+        "title": "fix(talk): speak follow-up answers while the agent is working",
+        "labels": [
+          "docs",
+          "gateway",
+          "size: L",
+          "P2",
+          "impact:other"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-24T00:22:27Z",
+        "updatedAt": "2026-12-24T00:31:16Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231620,
+        "kind": "pull_request",
+        "title": "fix: prevent Gateway freezes when stopping sessions with many subagents",
+        "labels": [
+          "agents",
+          "size: M",
+          "P2",
+          "impact:other"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-24T00:28:10Z",
+        "updatedAt": "2026-12-24T00:38:12Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 231621,
+        "kind": "pull_request",
+        "title": "fix: report cancellation once when you stop a queued reply in progress",
         "labels": [
           "gateway",
           "size: S",
           "P2",
-          "impact:session-state"
+          "impact:session-state",
+          "impact:message-loss"
         ],
         "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-23T18:17:23Z",
-        "updatedAt": "2026-12-23T18:21:12Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231471,
-        "kind": "pull_request",
-        "title": "feat(knowledge): open earlier versions of a page and ask to bring something back",
-        "labels": [
-          "docs",
-          "size: M",
-          "P2",
-          "impact:ux-friction",
-          "plugin: knowledge"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-23T18:18:04Z",
-        "updatedAt": "2026-12-23T18:19:27Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 231473,
-        "kind": "pull_request",
-        "title": "fix: make an installed plugin the default for its tools however you install it",
-        "labels": [
-          "docs",
-          "gateway",
-          "size: M"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-23T18:23:03Z",
-        "updatedAt": "2026-12-23T18:23:23Z",
+        "createdAt": "2026-12-24T00:29:23Z",
+        "updatedAt": "2026-12-24T00:30:23Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
-    "staleItemRecords": [
-      {
-        "number": 230985,
-        "kind": "pull_request",
-        "title": "fix: keep accepted agent corrections across restarts",
-        "labels": [
-          "docs",
-          "gateway",
-          "agents",
-          "size: XL",
-          "P1",
-          "impact:session-state",
-          "impact:data-loss",
-          "security-sensitive-changed"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-23T04:36:19.371Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/230985.md"
-      }
-    ],
+    "staleItemRecords": [],
     "duplicateRecords": [],
     "protectedProposed": [
       {
@@ -4339,6 +4134,32 @@
         "updatedAt": "2026-12-23T06:20:55Z"
       },
       {
+        "number": 212492,
+        "kind": "pull_request",
+        "title": "feat(google): forward language hints through talk.client.create to Google Live browser sessions",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "gateway",
+          "size: S",
+          "extensions: google",
+          "P2",
+          "impact:ux-friction",
+          "rating: 🧂 unranked krab",
+          "status: 📣 needs proof",
+          "merge-risk: 🚨 compatibility"
+        ],
+        "action": "skipped_changed_since_review",
+        "decision": "close",
+        "closeReason": "author_pr_budget_exceeded",
+        "confidence": "high",
+        "reviewedAt": "2026-12-16T17:40:57.624Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/212492.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-23T22:19:01Z"
+      },
+      {
         "number": 212888,
         "kind": "issue",
         "title": "web_fetch TLS 握手失败：fake-IP 路由器环境下 Node.js ERR_SSL_BAD_ECPOINT",
@@ -4551,6 +4372,7 @@
         "kind": "issue",
         "title": "[Feature]: Add an opt-in “Use pointer cursors” setting to the Control UI",
         "labels": [
+          "stale",
           "P3",
           "clawsweeper:no-new-fix-pr",
           "clawsweeper:needs-product-decision",
@@ -4560,11 +4382,11 @@
         "decision": "close",
         "closeReason": "unsponsored_feature_request",
         "confidence": "high",
-        "reviewedAt": "2026-12-11T11:54:23.656Z",
+        "reviewedAt": "2026-12-23T18:47:39.890Z",
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/215109.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T10:21:11Z"
+        "updatedAt": "2026-12-23T18:47:51Z"
       },
       {
         "number": 215345,
@@ -5120,6 +4942,52 @@
         "updatedAt": "2026-12-11T12:56:35Z"
       },
       {
+        "number": 218485,
+        "kind": "issue",
+        "title": "Follow-up to #210964: Windows node host still cannot verify Gateway ownership in 2026.12.7 (Session 0 gateway / Session 1 node) + working workaround",
+        "labels": [
+          "stale",
+          "P2",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-maintainer-review",
+          "clawsweeper:needs-live-repro",
+          "impact:crash-loop",
+          "issue-rating: 🐚 platinum hermit"
+        ],
+        "action": "skipped_protected_label",
+        "decision": "close",
+        "closeReason": "implemented_on_main",
+        "confidence": "high",
+        "reviewedAt": "2026-12-23T19:08:50.725Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/218485.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-23T19:09:01Z"
+      },
+      {
+        "number": 218861,
+        "kind": "issue",
+        "title": "[Feature]: Guarded mid-run steering for ACP runtimes (text and Live Voice)",
+        "labels": [
+          "stale",
+          "P2",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:needs-product-decision",
+          "clawsweeper:source-repro",
+          "issue-rating: 🦞 diamond lobster",
+          "impact:ux-friction"
+        ],
+        "action": "skipped_protected_label",
+        "decision": "close",
+        "closeReason": "implemented_on_main",
+        "confidence": "high",
+        "reviewedAt": "2026-12-23T23:24:55.396Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/218861.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-23T23:25:06Z"
+      },
+      {
         "number": 221795,
         "kind": "pull_request",
         "title": "fix(whatsapp): keep reply text when an attachment link is missing",
@@ -5223,6 +5091,33 @@
         "updatedAt": "2026-12-23T15:35:04Z"
       },
       {
+        "number": 222654,
+        "kind": "pull_request",
+        "title": "fix: let Control UI create new agents with shared SecretRef credentials",
+        "labels": [
+          "gateway",
+          "agents",
+          "size: L",
+          "P2",
+          "impact:security",
+          "impact:auth-provider",
+          "security-sensitive-changed",
+          "impact:ux-friction",
+          "security-review-required",
+          "rating: 🦐 gold shrimp",
+          "status: 🛠️ actively grinding"
+        ],
+        "action": "skipped_protected_label",
+        "decision": "close",
+        "closeReason": "author_pr_budget_exceeded",
+        "confidence": "high",
+        "reviewedAt": "2026-12-15T03:51:02.938Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/222654.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-23T22:18:04Z"
+      },
+      {
         "number": 222925,
         "kind": "pull_request",
         "title": "fix: keep capped cron jobs from calling unavailable automations",
@@ -5283,7 +5178,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/223254.md",
         "currentState": "open",
-        "updatedAt": "2026-12-15T14:29:53Z"
+        "updatedAt": "2026-12-23T21:24:35Z"
       },
       {
         "number": 223790,
@@ -5305,7 +5200,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/223790.md",
         "currentState": "open",
-        "updatedAt": "2026-12-15T23:00:23Z"
+        "updatedAt": "2026-12-23T21:25:49Z"
       },
       {
         "number": 224186,
@@ -5327,7 +5222,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/224186.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T05:23:10Z"
+        "updatedAt": "2026-12-23T21:27:25Z"
       },
       {
         "number": 225911,
@@ -5398,7 +5293,7 @@
           "proof: sufficient",
           "rating: 🐚 platinum hermit"
         ],
-        "action": "kept_open",
+        "action": "skipped_changed_since_review",
         "decision": "close",
         "closeReason": "duplicate_or_superseded",
         "confidence": "high",
@@ -5611,28 +5506,6 @@
         "itemPath": "records/openclaw-openclaw/items/229608.md",
         "currentState": "open",
         "updatedAt": "2026-12-21T15:46:32Z"
-      },
-      {
-        "number": 229713,
-        "kind": "issue",
-        "title": "Bug: validateJsonSchemaValue rejects string-form integer/number/boolean args",
-        "labels": [
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "duplicate_or_superseded",
-        "confidence": "high",
-        "reviewedAt": "2026-12-21T18:40:58.924Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/229713.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-21T18:41:09Z"
       },
       {
         "number": 230297,
@@ -26818,121 +26691,6 @@
         "itemPath": "records/openclaw-openclaw/items/162120.md"
       },
       {
-        "number": 162132,
-        "kind": "pull_request",
-        "title": "fix: gateway cron test times out waiting for a forced run ack on a loaded shard",
-        "labels": [
-          "docs",
-          "channel: discord",
-          "channel: googlechat",
-          "channel: imessage",
-          "channel: line",
-          "channel: matrix",
-          "channel: mattermost",
-          "channel: msteams",
-          "channel: nextcloud-talk",
-          "channel: nostr",
-          "channel: signal",
-          "channel: slack",
-          "channel: telegram",
-          "channel: tlon",
-          "channel: voice-call",
-          "channel: whatsapp-web",
-          "channel: zalo",
-          "channel: zalouser",
-          "app: macos",
-          "app: web-ui",
-          "gateway",
-          "extensions: copilot-proxy",
-          "extensions: diagnostics-otel",
-          "extensions: llm-task",
-          "extensions: lobster",
-          "extensions: memory-core",
-          "extensions: memory-lancedb",
-          "cli",
-          "security",
-          "scripts",
-          "commands",
-          "docker",
-          "agents",
-          "channel: feishu",
-          "channel: twitch",
-          "channel: irc",
-          "size: XL",
-          "extensions: acpx",
-          "extensions: byteplus",
-          "extensions: duckduckgo",
-          "extensions: deepseek",
-          "channel: qa-channel",
-          "extensions: qa-lab",
-          "extensions: memory-wiki",
-          "extensions: arcee",
-          "extensions: tokenjuice",
-          "extensions: tencent",
-          "plugin: bonjour",
-          "plugin: google-meet",
-          "plugin: azure-speech",
-          "extensions: diagnostics-prometheus",
-          "plugin: migrate-hermes",
-          "channel: synology-chat",
-          "plugin: migrate-claude",
-          "extensions: cerebras",
-          "extensions: deepinfra",
-          "plugin: zoom",
-          "plugin: file-transfer",
-          "proof: sufficient",
-          "extensions: oc-path",
-          "extensions: admin-http-rpc",
-          "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "extensions: policy",
-          "plugin: pixverse",
-          "plugin: workboard",
-          "extensions: gmi",
-          "channel: sms",
-          "extensions: llama-cpp",
-          "extensions: clawrouter",
-          "channel: raft",
-          "plugin: logbook",
-          "extensions: featherless",
-          "extensions: vault",
-          "extensions: crabbox",
-          "extensions: onepassword",
-          "plugin: mxc",
-          "channel: reef",
-          "plugin: linux-node",
-          "extensions: baseten",
-          "plugin: teams-meetings",
-          "plugin: beam",
-          "plugin: cua-computer",
-          "channel: buzz",
-          "plugin: facetime",
-          "extensions: deepgram",
-          "extensions: web-readability",
-          "extensions: document-extract",
-          "extensions: clickclack",
-          "plugin: geolocation",
-          "channel: a2a",
-          "plugin: imap",
-          "plugin: visitor-access",
-          "plugin: session-share",
-          "plugin: team-reports",
-          "plugin: typesafe",
-          "plugin: onnx",
-          "plugin: code-mode-quickjs",
-          "plugin: slack-huddles"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-08T01:28:41.438Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/162132.md"
-      },
-      {
         "number": 162164,
         "kind": "issue",
         "title": "[Feature]: Opt-in personal identity in iOS/macOS while preserving Shared owner",
@@ -27046,30 +26804,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/162223.md"
-      },
-      {
-        "number": 162229,
-        "kind": "pull_request",
-        "title": "fix(mcp): unreachable remote MCP server no longer blocks Doctor-gated Gateway startup",
-        "labels": [
-          "docs",
-          "gateway",
-          "agents",
-          "size: L",
-          "proof: sufficient",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on maintainer",
-          "P1",
-          "merge-risk: 🚨 compatibility"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-17T20:33:11.309Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/162229.md"
       },
       {
         "number": 162238,
@@ -58504,27 +58238,6 @@
         "itemPath": "records/openclaw-openclaw/items/195388.md"
       },
       {
-        "number": 195421,
-        "kind": "pull_request",
-        "title": "fix(ui): collapsed sidebar keeps polling session catalogs",
-        "labels": [
-          "app: web-ui",
-          "size: M",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-18T21:47:05.391Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195421.md"
-      },
-      {
         "number": 195426,
         "kind": "pull_request",
         "title": "fix(exec): literal Mac script commands fail before approval",
@@ -63250,26 +62963,6 @@
         "itemPath": "records/openclaw-openclaw/items/198047.md"
       },
       {
-        "number": 198049,
-        "kind": "pull_request",
-        "title": "fix(agents): keep bootstrap completion in long sessions",
-        "labels": [
-          "agents",
-          "size: M",
-          "rating: 🦪 silver shellfish",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-17T20:04:32.867Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/198049.md"
-      },
-      {
         "number": 198051,
         "kind": "issue",
         "title": "openclaw id rebind prints literal \\\\n in multi-line publication/follow-up failures",
@@ -67909,26 +67602,6 @@
         "itemPath": "records/openclaw-openclaw/items/200755.md"
       },
       {
-        "number": 200759,
-        "kind": "pull_request",
-        "title": "fix: keep memory notes that start with a CR or CRLF line break exactly as written",
-        "labels": [
-          "agents",
-          "size: XS",
-          "rating: 🦐 gold shrimp",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-17T19:27:40.342Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/200759.md"
-      },
-      {
         "number": 200803,
         "kind": "issue",
         "title": "[Bug]: OpenAI device-code re-auth points remote Control UI users to Terminal",
@@ -68914,29 +68587,6 @@
         "itemPath": "records/openclaw-openclaw/items/201368.md"
       },
       {
-        "number": 201385,
-        "kind": "issue",
-        "title": "[Bug]: onboard --tailscale funnel error suggests --gateway-auth token, which Funnel silently overrides",
-        "labels": [
-          "P2",
-          "impact:ux-friction",
-          "maturity:stable",
-          "no-stale",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-18T19:04:38.871Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/201385.md"
-      },
-      {
         "number": 201390,
         "kind": "issue",
         "title": "[Bug]: doctor recommends --fix for foreign launchd jobs even when --fix will refuse the repair",
@@ -69711,46 +69361,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/201705.md"
-      },
-      {
-        "number": 201721,
-        "kind": "pull_request",
-        "title": "fix(skills): accept quoted field names when validating skills",
-        "labels": [
-          "size: XS",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-19T08:40:32.717Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/201721.md"
-      },
-      {
-        "number": 201722,
-        "kind": "pull_request",
-        "title": "fix(tmux): report when a pane cannot be read",
-        "labels": [
-          "size: XS",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer",
-          "P3"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-19T08:40:51.969Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/201722.md"
       },
       {
         "number": 201756,
@@ -75368,28 +74978,6 @@
         "itemPath": "records/openclaw-openclaw/items/204025.md"
       },
       {
-        "number": 204040,
-        "kind": "pull_request",
-        "title": "fix(cli): trust the Gateway's own certificate when the dashboard checks its custom bind host",
-        "labels": [
-          "docs",
-          "cli",
-          "size: S",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-23T11:11:39.426Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204040.md"
-      },
-      {
         "number": 204041,
         "kind": "issue",
         "title": "[Feature]: `tts.speak` should read a reply in its agent's voice (optional `sessionKey`)",
@@ -75524,26 +75112,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/204059.md"
-      },
-      {
-        "number": 204072,
-        "kind": "issue",
-        "title": "Gateway stop hits 325s watchdog SIGKILL: session-admissions and memory-preparation wait without timeout",
-        "labels": [
-          "P2",
-          "impact:crash-loop",
-          "issue-rating: 🦪 silver shellfish",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-23T13:29:54.257Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204072.md"
       },
       {
         "number": 204074,
@@ -85781,27 +85349,6 @@
         "itemPath": "records/openclaw-openclaw/items/209420.md"
       },
       {
-        "number": 209427,
-        "kind": "pull_request",
-        "title": "fix(status): report the default agent on a first-run status report",
-        "labels": [
-          "commands",
-          "size: S",
-          "P3",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-30T17:32:06.437Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/209427.md"
-      },
-      {
         "number": 209467,
         "kind": "pull_request",
         "title": "test(ios): stop automation setup tests flagging a correct Gateway TLS URL",
@@ -89579,29 +89126,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/217884.md"
-      },
-      {
-        "number": 218409,
-        "kind": "issue",
-        "title": "[Bug]: Memory Wiki overview stays stale after an external compile replaces a warm snapshot",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-11T13:46:46.203Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/218409.md"
       },
       {
         "number": 220011,
