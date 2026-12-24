@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:18:57.908Z",
+  "updated_at": "2026-12-24T06:19:07.770Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:215521:8008720525:2026-12-23T21:02:25Z:re_review",
-      "comment_id": "8008720525",
-      "comment_version_key": "8008720525:2026-12-23T21:02:25Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/215521#issuecomment-8008720525",
-      "comment_created_at": "2026-12-23T21:02:25Z",
-      "comment_updated_at": "2026-12-23T21:02:25Z",
-      "comment_body_sha256": "0335b654bbefd3661faf51a9c95507b4bdc22e048ddecab1096dbc373a4ce930",
-      "repo": "openclaw/openclaw",
-      "issue_number": 215521,
-      "author": "moguangyu5-design",
-      "author_id": 237363243,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — head `34be5225369` now limits the saved-key fallback to api-key auth profiles (`profiletypes: [\"api_key\"]`), so an oauth/model-route credential is never forwarded as an elevenlabs voice key. the pr body evidence section is refreshed with the redacted gateway transcript on this head: saved-only `/voice list` + authorized `/voice set`, configured tts key wins, shell-profile key wins, saved profile wins over a model-route key, and a model-route key with no saved profile sends no speech request and fails with \"elevenlabs api key missing\". the provider integration test also asserts the model-route key never reaches the loopback voice endpoint",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-23T21:03:35.421Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/talk-voice-credential-store-key",
-        "head_sha": "34be522536925f0a14b595a58cd004d4c600eff9"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:211479:8008720889:2026-12-23T21:02:26Z:re_review",
       "comment_id": "8008720889",
@@ -38220,6 +38175,51 @@
         "kind": "pull_request",
         "branch": "fix/230957-block-timeout",
         "head_sha": "2ad4833d4e7c8a6732d8f84cdacd7c8a8c8501cd"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:231767:8023254180:2026-12-24T06:17:55Z:re_review",
+      "comment_id": "8023254180",
+      "comment_version_key": "8023254180:2026-12-24T06:17:55Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/231767#issuecomment-8023254180",
+      "comment_created_at": "2026-12-24T06:17:55Z",
+      "comment_updated_at": "2026-12-24T06:17:55Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/openclaw",
+      "issue_number": 231767,
+      "author": "Satoshi-Kusumoto",
+      "author_id": 29630164,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-24T06:19:05.773Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/agent-empty-reply-message",
+        "head_sha": "731431d64a569c1421b324de1a90f46e26fe9e6a"
       },
       "actions": [
         {
