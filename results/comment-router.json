@@ -1,141 +1,6 @@
 {
-  "updated_at": "2026-12-25T15:08:05.811Z",
+  "updated_at": "2026-12-25T15:08:23.782Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:232585:8061643130:2026-12-25T08:58:16Z:re_review",
-      "comment_id": "8061643130",
-      "comment_version_key": "8061643130:2026-12-25T08:58:16Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/232585#issuecomment-8061643130",
-      "comment_created_at": "2026-12-25T08:58:16Z",
-      "comment_updated_at": "2026-12-25T08:58:16Z",
-      "comment_body_sha256": "a3491a2e801a21859365be3a9dc72a783ab7e106506cffa126a66076d5f5ca11",
-      "repo": "openclaw/openclaw",
-      "issue_number": 232585,
-      "author": "vivekmyers",
-      "author_id": 33012196,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-25T08:59:23.870Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/mcp-cleanup-receipt-keeps-fallbacks",
-        "head_sha": "9f211daeb6202bbe7e0858f70c08c0b6dabc350c"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:227539:8061642849:2026-12-25T08:58:16Z:re_review",
-      "comment_id": "8061642849",
-      "comment_version_key": "8061642849:2026-12-25T08:58:16Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/227539#issuecomment-8061642849",
-      "comment_created_at": "2026-12-25T08:58:16Z",
-      "comment_updated_at": "2026-12-25T08:58:16Z",
-      "comment_body_sha256": "ec0fc0f854a49fd4c6c4c524326c7e937d89f4dd66794e17440c2bc1b8a5d4c0",
-      "repo": "openclaw/openclaw",
-      "issue_number": 227539,
-      "author": "shuisadev",
-      "author_id": 350713691,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — the retry regression is fixed on `8dd6e5d8`. suppression is now consumed by the editor's first build only, so the coordinator's replay (`config-patch-coordinator.ts:37`) builds without it and the successful retry bumps the shell receipt again; `suppresssavednotice` no longer leaks into shared recovery. extended the existing cloud recovery test (`keeps a later shared retry failure…`) to assert the receipt advanced by one — it fails with `expected +0 to be 1` when suppression is carried into the replay, passes with the fix. direct-save frames were re-captured on this head",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-25T08:59:25.511Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/cloud-workers-save-notice-510",
-        "head_sha": "8dd6e5d8bd97cd0677dc924e2f58e544a6bb2a1d"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
-    {
-      "idempotency_key": "comment-router:steipete/CodexBar:5898:8061499536:2026-12-25T08:51:27Z:re_review",
-      "comment_id": "8061499536",
-      "comment_version_key": "8061499536:2026-12-25T08:51:27Z",
-      "comment_url": "https://github.com/steipete/CodexBar/pull/5898#issuecomment-8061499536",
-      "comment_created_at": "2026-12-25T08:51:27Z",
-      "comment_updated_at": "2026-12-25T08:51:27Z",
-      "comment_body_sha256": "9d06147690bd0837a767f2d5b2f9729128e4d16454c037748b96d151d6ff0302",
-      "repo": "steipete/CodexBar",
-      "issue_number": 5898,
-      "author": "ngutman",
-      "author_id": 1540134,
-      "author_name": null,
-      "author_association": "COLLABORATOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-25T08:59:53.323Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "feat/overview-token-chart",
-        "head_sha": "4761a207d81b1ff5f8965732bdb497f4463fd334"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:211967:8061679330:2026-12-25T09:00:04Z:re_review",
       "comment_id": "8061679330",
@@ -34366,6 +34231,105 @@
           "job_path": null
         }
       ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:204034:7685161200:2026-12-14T02:04:00Z:re_review",
+      "comment_id": "7685161200",
+      "comment_version_key": "7685161200:2026-12-14T02:04:00Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/204034#issuecomment-7685161200",
+      "comment_created_at": "2026-12-14T02:04:00Z",
+      "comment_updated_at": "2026-12-14T02:04:00Z",
+      "comment_body_sha256": "27b98c8ea0dc9261503d813de11b061a3d4e238b14b8ffa5608d4d597d207443",
+      "repo": "openclaw/openclaw",
+      "issue_number": 204034,
+      "author": "Linux2010",
+      "author_id": 35169750,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-25T15:08:19.737Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "codex/fix-feishu-explicit-reply-204018",
+        "head_sha": "4f4a9dc9b69a2cd419fedc40cdd40b1fabe36b9b"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:204034:7636575745:2026-12-11T22:12:35Z:re_review",
+      "comment_id": "7636575745",
+      "comment_version_key": "7636575745:2026-12-11T22:12:35Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/204034#issuecomment-7636575745",
+      "comment_created_at": "2026-12-11T22:12:35Z",
+      "comment_updated_at": "2026-12-11T22:12:35Z",
+      "comment_body_sha256": "c9a5642bc7bdc2fd3ef1169aeb2089bd6feade75813f92ffa1c66f0aa031e0ea",
+      "repo": "openclaw/openclaw",
+      "issue_number": 204034,
+      "author": "vincentkoc",
+      "author_id": 25068,
+      "author_name": null,
+      "author_association": "MEMBER",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "skipped",
+      "processed_at": "2026-12-25T15:08:23.782Z",
+      "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:204034:7638149459:2026-12-11T23:07:24Z:re_review",
+      "comment_id": "7638149459",
+      "comment_version_key": "7638149459:2026-12-11T23:07:24Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/204034#issuecomment-7638149459",
+      "comment_created_at": "2026-12-11T23:07:24Z",
+      "comment_updated_at": "2026-12-11T23:07:24Z",
+      "comment_body_sha256": "766e11a8c50a518c4f6f9321f21c27696ea9d2e6a764061547bec1123c7aeaa6",
+      "repo": "openclaw/openclaw",
+      "issue_number": 204034,
+      "author": "Linux2010",
+      "author_id": 35169750,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "skipped",
+      "processed_at": "2026-12-25T15:08:23.782Z",
+      "target": null
     }
   ]
 }
