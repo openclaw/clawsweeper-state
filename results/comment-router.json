@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:19:55.820Z",
+  "updated_at": "2026-12-25T08:20:10.693Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:229299:7922452520:2026-12-21T18:30:27Z:re_review",
-      "comment_id": "7922452520",
-      "comment_version_key": "7922452520:2026-12-21T18:30:27Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/229299#issuecomment-7922452520",
-      "comment_created_at": "2026-12-21T18:30:27Z",
-      "comment_updated_at": "2026-12-21T18:30:27Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 229299,
-      "author": "roboclaw-bot",
-      "author_id": 309084314,
-      "author_name": null,
-      "author_association": "COLLABORATOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-25T00:02:41.549Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:229299:7922890966:2026-12-21T18:47:23Z:re_review",
       "comment_id": "7922890966",
@@ -35761,6 +35734,51 @@
         "kind": "pull_request",
         "branch": "fix/cli-steer-232289",
         "head_sha": "ac6564f83a1308905a6b0bb7589a7a5870be6f34"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:227539:8060813530:2026-12-25T08:18:59Z:re_review",
+      "comment_id": "8060813530",
+      "comment_version_key": "8060813530:2026-12-25T08:18:59Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/227539#issuecomment-8060813530",
+      "comment_created_at": "2026-12-25T08:18:59Z",
+      "comment_updated_at": "2026-12-25T08:18:59Z",
+      "comment_body_sha256": "af8efaec1936e21699a5447741f159254eb89bef7477872eb44c7e713d0146e6",
+      "repo": "openclaw/openclaw",
+      "issue_number": 227539,
+      "author": "shuisadev",
+      "author_id": 350713691,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review — the duplicate confirmation is fixed at the shared writer: cloud saves now pass `suppresssavednotice`, so each write produces exactly one status region (the callout beside the control). new head `a15ff7a0`: screenshots re-captured, `role=status` after the pool save is now `[\"0 notifications\", \"no matches\", \"saved.\", \"connected\"]` with no second `saved`",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-25T08:20:08.436Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/cloud-workers-save-notice-510",
+        "head_sha": "a15ff7a074506c7376ed47f1ba795a3a20cdb442"
       },
       "actions": [
         {
