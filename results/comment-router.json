@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:46:04.158Z",
+  "updated_at": "2026-12-26T04:46:10.281Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:232294:8077462501:2026-12-25T22:02:20Z:re_review",
-      "comment_id": "8077462501",
-      "comment_version_key": "8077462501:2026-12-25T22:02:20Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/232294#issuecomment-8077462501",
-      "comment_created_at": "2026-12-25T22:02:20Z",
-      "comment_updated_at": "2026-12-25T22:02:20Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 232294,
-      "author": "daniel-lxs",
-      "author_id": 57051444,
-      "author_name": null,
-      "author_association": "MEMBER",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-25T22:03:33.383Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "build-automations-visible-in-private",
-        "head_sha": "2d1548f83c58039810d8b1a1b33f992d7164006b"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:232991:8077472254:2026-12-25T22:02:52Z:re_review",
       "comment_id": "8077472254",
@@ -34678,6 +34633,51 @@
       "status": "skipped",
       "processed_at": "2026-12-26T04:46:04.158Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:233195:8084813236:2026-12-26T04:45:05Z:re_review",
+      "comment_id": "8084813236",
+      "comment_version_key": "8084813236:2026-12-26T04:45:05Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/233195#issuecomment-8084813236",
+      "comment_created_at": "2026-12-26T04:45:05Z",
+      "comment_updated_at": "2026-12-26T04:45:05Z",
+      "comment_body_sha256": "866f85125e5e4ab989ba099b13ae4a004e061bf3f18073620c59e39992cc260d",
+      "repo": "openclaw/openclaw",
+      "issue_number": 233195,
+      "author": "huwei-xydt",
+      "author_id": 298529157,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review — addressed the remaining p2: canonical sendmessage declares a2a-version: 1.0, while the legacy message/send retry now stays unversioned with the established unversioned 0.3 payload. retry triggers on -32601 and -32009. updated pr body with shipped-cli before/after evidence for version-aware 0.3, method-first 0.3, strict 1.0 peers and negative control; unit tests 12/12",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-26T04:46:08.442Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/a2a-outbound-version-header",
+        "head_sha": "2e3c5e2303985bf68f3ca969975306704e21ce7a"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
