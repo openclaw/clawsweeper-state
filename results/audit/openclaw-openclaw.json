@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-26T06:27:56.968Z",
+  "generatedAt": "2026-12-26T12:24:00.319Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
-    "pagesScanned": 103,
-    "openItemsSeen": 10270
+    "pagesScanned": 104,
+    "openItemsSeen": 10312
   },
   "counts": {
-    "itemRecords": 10243,
-    "closedRecords": 126072,
-    "missingOpen": 30,
+    "itemRecords": 10292,
+    "closedRecords": 126180,
+    "missingOpen": 20,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
     "missingProtectedOpen": 4,
-    "missingRecentOpen": 16,
+    "missingRecentOpen": 6,
     "openArchived": 0,
-    "staleItemRecords": 3,
+    "staleItemRecords": 0,
     "duplicateRecords": 0,
     "protectedProposed": 6,
     "autoCloseOpen": 217,
-    "staleReviews": 3506
+    "staleReviews": 3501
   },
   "findings": {
     "missingOpen": [
@@ -223,253 +223,106 @@
         "missingReason": "eligible"
       },
       {
-        "number": 233248,
+        "number": 233413,
         "kind": "pull_request",
-        "title": "fix: Don't drop plugin guidance from an ACP agent's saved chat",
+        "title": "fix: keep a direct WebRTC Talk call quiet when Stop cancels its lookup",
+        "labels": [
+          "app: web-ui",
+          "gateway",
+          "size: S",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-26T11:54:58Z",
+        "updatedAt": "2026-12-26T12:19:19Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233416,
+        "kind": "pull_request",
+        "title": "fix: stop Google responses from adding text after you stop a run",
+        "labels": [
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss",
+          "rating: 🦪 silver shellfish",
+          "status: 📣 needs proof"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-26T12:04:26Z",
+        "updatedAt": "2026-12-26T12:21:41Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233417,
+        "kind": "pull_request",
+        "title": "fix: stop one chat's save from making other chats wait while a long chat is read again",
         "labels": [
           "agents",
           "size: S",
           "P2",
           "impact:session-state",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on author"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:04:54Z",
-        "updatedAt": "2026-12-26T06:25:04Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233249,
-        "kind": "pull_request",
-        "title": "fix: keep Ollama fallback usable after a failed model download",
-        "labels": [
-          "size: S",
-          "extensions: ollama",
-          "P2",
-          "impact:auth-provider",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:06:43Z",
-        "updatedAt": "2026-12-26T06:24:41Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233250,
-        "kind": "pull_request",
-        "title": "improve: speed up plugin discovery for large agent rosters",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P3",
-          "rating: 🦐 gold shrimp",
-          "status: 📣 needs proof"
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 session-state",
+          "status: 📣 needs proof",
+          "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:09:35Z",
-        "updatedAt": "2026-12-26T06:25:53Z",
+        "createdAt": "2026-12-26T12:04:40Z",
+        "updatedAt": "2026-12-26T12:22:52Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233251,
+        "number": 233418,
         "kind": "pull_request",
-        "title": "improve: open large Skill Library files and chat attachments faster",
+        "title": "fix(google): keep Gemini CLI chats going when tools are limited",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: S",
+          "extensions: google",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-26T12:11:00Z",
+        "updatedAt": "2026-12-26T12:22:35Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233419,
+        "kind": "pull_request",
+        "title": "fix: keep the WebChat working timer from resetting on reload",
         "labels": [
           "app: web-ui",
-          "size: XS",
-          "P3",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:10:18Z",
-        "updatedAt": "2026-12-26T06:26:42Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233252,
-        "kind": "pull_request",
-        "title": "fix(auto-reply): cancel no messages when a Stop filter fails",
-        "labels": [
-          "size: XS",
-          "P2",
-          "impact:message-loss",
-          "rating: 🐚 platinum hermit",
-          "merge-risk: 🚨 compatibility",
-          "status: 👀 ready for maintainer look"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:10:37Z",
-        "updatedAt": "2026-12-26T06:26:39Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233253,
-        "kind": "pull_request",
-        "title": "improve: process large replies faster on streaming providers",
-        "labels": [
-          "scripts",
-          "agents",
-          "size: S",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:10:59Z",
-        "updatedAt": "2026-12-26T06:27:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233254,
-        "kind": "pull_request",
-        "title": "improve: show settings commands in chat history with less CPU work",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P2"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:11:05Z",
-        "updatedAt": "2026-12-26T06:27:09Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233255,
-        "kind": "pull_request",
-        "title": "docs: tell outside contributors which Telegram proof they owe",
-        "labels": [
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:intake:docs"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:12:31Z",
-        "updatedAt": "2026-12-26T06:24:30Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233256,
-        "kind": "pull_request",
-        "title": "improve: spend less time scheduling deferred wakes outside active hours",
-        "labels": [
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:13:37Z",
-        "updatedAt": "2026-12-26T06:25:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233257,
-        "kind": "pull_request",
-        "title": "improve: show session capabilities sooner during status checks",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P2"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:09Z",
-        "updatedAt": "2026-12-26T06:16:49Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233258,
-        "kind": "pull_request",
-        "title": "improve: open groups of settings faster with fewer temporary allocations",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P3",
-          "clawsweeper:intake:feature"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:15Z",
-        "updatedAt": "2026-12-26T06:26:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233259,
-        "kind": "pull_request",
-        "title": "improve: speed up memory search for keyword matches",
-        "labels": [
-          "extensions: memory-core",
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:feature"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:16Z",
-        "updatedAt": "2026-12-26T06:26:08Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233261,
-        "kind": "pull_request",
-        "title": "fix: keep memory search working after adding a folder with an unreadable subfolder",
-        "labels": [
-          "extensions: memory-core",
-          "size: S",
-          "P2",
-          "impact:other"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-26T06:21:47Z",
-        "updatedAt": "2026-12-26T06:22:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233262,
-        "kind": "pull_request",
-        "title": "fix(cli): honor --json for mcp set",
-        "labels": [
-          "docs",
-          "cli",
           "size: S",
           "P2",
           "impact:ux-friction"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:22:34Z",
-        "updatedAt": "2026-12-26T06:23:47Z",
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-26T12:15:58Z",
+        "updatedAt": "2026-12-26T12:17:09Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233263,
+        "number": 233420,
         "kind": "pull_request",
-        "title": "fix(models): honor --json for model fallback write commands",
+        "title": "fix: tell people why their browser couldn't be set up for remote access",
         "labels": [
-          "docs",
-          "cli",
-          "commands",
-          "size: S",
-          "P3"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:22:53Z",
-        "updatedAt": "2026-12-26T06:23:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233264,
-        "kind": "pull_request",
-        "title": "fix(models): honor --json for auth profile order writes",
-        "labels": [
-          "docs",
-          "cli",
-          "commands",
-          "size: S",
+          "gateway",
+          "size: M",
           "P2",
           "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:23:00Z",
-        "updatedAt": "2026-12-26T06:24:20Z",
+        "createdAt": "2026-12-26T12:19:44Z",
+        "updatedAt": "2026-12-26T12:21:10Z",
         "missingReason": "recently_created"
       }
     ],
@@ -680,326 +533,111 @@
     ],
     "missingRecentOpen": [
       {
-        "number": 233248,
+        "number": 233413,
         "kind": "pull_request",
-        "title": "fix: Don't drop plugin guidance from an ACP agent's saved chat",
+        "title": "fix: keep a direct WebRTC Talk call quiet when Stop cancels its lookup",
+        "labels": [
+          "app: web-ui",
+          "gateway",
+          "size: S",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-26T11:54:58Z",
+        "updatedAt": "2026-12-26T12:19:19Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233416,
+        "kind": "pull_request",
+        "title": "fix: stop Google responses from adding text after you stop a run",
+        "labels": [
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss",
+          "rating: 🦪 silver shellfish",
+          "status: 📣 needs proof"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-26T12:04:26Z",
+        "updatedAt": "2026-12-26T12:21:41Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233417,
+        "kind": "pull_request",
+        "title": "fix: stop one chat's save from making other chats wait while a long chat is read again",
         "labels": [
           "agents",
           "size: S",
           "P2",
           "impact:session-state",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on author"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:04:54Z",
-        "updatedAt": "2026-12-26T06:25:04Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233249,
-        "kind": "pull_request",
-        "title": "fix: keep Ollama fallback usable after a failed model download",
-        "labels": [
-          "size: S",
-          "extensions: ollama",
-          "P2",
-          "impact:auth-provider",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:06:43Z",
-        "updatedAt": "2026-12-26T06:24:41Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233250,
-        "kind": "pull_request",
-        "title": "improve: speed up plugin discovery for large agent rosters",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P3",
-          "rating: 🦐 gold shrimp",
-          "status: 📣 needs proof"
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 session-state",
+          "status: 📣 needs proof",
+          "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:09:35Z",
-        "updatedAt": "2026-12-26T06:25:53Z",
+        "createdAt": "2026-12-26T12:04:40Z",
+        "updatedAt": "2026-12-26T12:22:52Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233251,
+        "number": 233418,
         "kind": "pull_request",
-        "title": "improve: open large Skill Library files and chat attachments faster",
+        "title": "fix(google): keep Gemini CLI chats going when tools are limited",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: S",
+          "extensions: google",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-26T12:11:00Z",
+        "updatedAt": "2026-12-26T12:22:35Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233419,
+        "kind": "pull_request",
+        "title": "fix: keep the WebChat working timer from resetting on reload",
         "labels": [
           "app: web-ui",
-          "size: XS",
-          "P3",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:10:18Z",
-        "updatedAt": "2026-12-26T06:26:42Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233252,
-        "kind": "pull_request",
-        "title": "fix(auto-reply): cancel no messages when a Stop filter fails",
-        "labels": [
-          "size: XS",
-          "P2",
-          "impact:message-loss",
-          "rating: 🐚 platinum hermit",
-          "merge-risk: 🚨 compatibility",
-          "status: 👀 ready for maintainer look"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-26T06:10:37Z",
-        "updatedAt": "2026-12-26T06:26:39Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233253,
-        "kind": "pull_request",
-        "title": "improve: process large replies faster on streaming providers",
-        "labels": [
-          "scripts",
-          "agents",
-          "size: S",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:10:59Z",
-        "updatedAt": "2026-12-26T06:27:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233254,
-        "kind": "pull_request",
-        "title": "improve: show settings commands in chat history with less CPU work",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P2"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:11:05Z",
-        "updatedAt": "2026-12-26T06:27:09Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233255,
-        "kind": "pull_request",
-        "title": "docs: tell outside contributors which Telegram proof they owe",
-        "labels": [
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:intake:docs"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:12:31Z",
-        "updatedAt": "2026-12-26T06:24:30Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233256,
-        "kind": "pull_request",
-        "title": "improve: spend less time scheduling deferred wakes outside active hours",
-        "labels": [
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:13:37Z",
-        "updatedAt": "2026-12-26T06:25:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233257,
-        "kind": "pull_request",
-        "title": "improve: show session capabilities sooner during status checks",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P2"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:09Z",
-        "updatedAt": "2026-12-26T06:16:49Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233258,
-        "kind": "pull_request",
-        "title": "improve: open groups of settings faster with fewer temporary allocations",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P3",
-          "clawsweeper:intake:feature"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:15Z",
-        "updatedAt": "2026-12-26T06:26:16Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233259,
-        "kind": "pull_request",
-        "title": "improve: speed up memory search for keyword matches",
-        "labels": [
-          "extensions: memory-core",
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:feature"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:14:16Z",
-        "updatedAt": "2026-12-26T06:26:08Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233261,
-        "kind": "pull_request",
-        "title": "fix: keep memory search working after adding a folder with an unreadable subfolder",
-        "labels": [
-          "extensions: memory-core",
-          "size: S",
-          "P2",
-          "impact:other"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-26T06:21:47Z",
-        "updatedAt": "2026-12-26T06:22:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233262,
-        "kind": "pull_request",
-        "title": "fix(cli): honor --json for mcp set",
-        "labels": [
-          "docs",
-          "cli",
           "size: S",
           "P2",
           "impact:ux-friction"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:22:34Z",
-        "updatedAt": "2026-12-26T06:23:47Z",
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-26T12:15:58Z",
+        "updatedAt": "2026-12-26T12:17:09Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233263,
+        "number": 233420,
         "kind": "pull_request",
-        "title": "fix(models): honor --json for model fallback write commands",
+        "title": "fix: tell people why their browser couldn't be set up for remote access",
         "labels": [
-          "docs",
-          "cli",
-          "commands",
-          "size: S",
-          "P3"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:22:53Z",
-        "updatedAt": "2026-12-26T06:23:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233264,
-        "kind": "pull_request",
-        "title": "fix(models): honor --json for auth profile order writes",
-        "labels": [
-          "docs",
-          "cli",
-          "commands",
-          "size: S",
+          "gateway",
+          "size: M",
           "P2",
           "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-26T06:23:00Z",
-        "updatedAt": "2026-12-26T06:24:20Z",
+        "createdAt": "2026-12-26T12:19:44Z",
+        "updatedAt": "2026-12-26T12:21:10Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
-    "staleItemRecords": [
-      {
-        "number": 164439,
-        "kind": "pull_request",
-        "title": "fix(discord): Activity hangs on npm installs because the SDK asset returns 404",
-        "labels": [
-          "channel: discord",
-          "size: XS",
-          "P1",
-          "proof: sufficient",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T06:17:37.777Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/164439.md"
-      },
-      {
-        "number": 233080,
-        "kind": "pull_request",
-        "title": "fix: keep connected apps available when Codex replaces a thread",
-        "labels": [
-          "size: XL",
-          "extensions: codex",
-          "P2",
-          "impact:session-state",
-          "merge-risk: 🚨 security-boundary",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T06:01:33.227Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/233080.md"
-      },
-      {
-        "number": 233119,
-        "kind": "pull_request",
-        "title": "fix: let automation owners select exact read-only Codex app tools",
-        "labels": [
-          "docs",
-          "agents",
-          "size: XL",
-          "extensions: codex",
-          "P2",
-          "security-sensitive-changed",
-          "impact:ux-friction",
-          "security-review-required",
-          "rating: 🦪 silver shellfish",
-          "status: 📣 needs proof",
-          "merge-risk: 🚨 compatibility",
-          "merge-risk: 🚨 security-boundary"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T06:07:54.725Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/233119.md"
-      }
-    ],
+    "staleItemRecords": [],
     "duplicateRecords": [],
     "protectedProposed": [
       {
@@ -2780,7 +2418,7 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/191580.md",
-        "updatedAt": "2026-12-25T08:51:16Z"
+        "updatedAt": "2026-12-26T08:53:40Z"
       },
       {
         "number": 191738,
@@ -4717,7 +4355,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/215109.md",
         "currentState": "open",
-        "updatedAt": "2026-12-23T18:47:51Z"
+        "updatedAt": "2026-12-26T09:24:37Z"
       },
       {
         "number": 215345,
@@ -5342,7 +4980,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/219351.md",
         "currentState": "open",
-        "updatedAt": "2026-12-19T23:54:06Z"
+        "updatedAt": "2026-12-26T09:37:41Z"
       },
       {
         "number": 221795,
@@ -17762,29 +17400,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/146957.md"
-      },
-      {
-        "number": 147013,
-        "kind": "pull_request",
-        "title": "fix(apple): stop guessing \\\"unowned\\\" for an unconfirmed session routing contract",
-        "labels": [
-          "app: ios",
-          "size: S",
-          "rating: 🦐 gold shrimp",
-          "status: 📣 needs proof",
-          "P1",
-          "merge-risk: 🚨 compatibility",
-          "merge-risk: 🚨 message-delivery",
-          "merge-risk: 🚨 security-boundary"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-09-24T02:30:52.867Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/147013.md"
       },
       {
         "number": 147063,
@@ -60223,27 +59838,6 @@
         "itemPath": "records/openclaw-openclaw/items/198207.md"
       },
       {
-        "number": 198216,
-        "kind": "pull_request",
-        "title": "fix(config): preserve edits after external config reformatting",
-        "labels": [
-          "size: S",
-          "P1",
-          "triage: needs-pr-context",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-01T01:14:40.727Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/198216.md"
-      },
-      {
         "number": 198218,
         "kind": "issue",
         "title": "Doctor/update maintenance livelocks while the Gateway is stopped: update-run admission reader re-hashes the unchanged state DB forever (reproduced on 2026.10.6 and 2026.11.3)",
@@ -63042,28 +62636,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/200170.md"
-      },
-      {
-        "number": 200177,
-        "kind": "pull_request",
-        "title": "fix(msteams): replies with lists, headings, or tables post twice in personal chats",
-        "labels": [
-          "channel: msteams",
-          "size: M",
-          "P1",
-          "proof: sufficient",
-          "proof: 📸 screenshot",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-01T22:40:03.672Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/200177.md"
       },
       {
         "number": 200196,
@@ -73681,28 +73253,6 @@
         "itemPath": "records/openclaw-openclaw/items/205654.md"
       },
       {
-        "number": 205660,
-        "kind": "issue",
-        "title": "[Bug]: Cron jobs that target a conversation (session:<key>) end their turn on the first message-tool send; isolated jobs to the same target do not",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:message-loss",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T01:25:22.947Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/205660.md"
-      },
-      {
         "number": 205688,
         "kind": "pull_request",
         "title": "fix: stop unrelated plugin timestamp updates from blocking plugin enablement",
@@ -75994,28 +75544,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206597.md"
-      },
-      {
-        "number": 206604,
-        "kind": "issue",
-        "title": "[Bug]: OpenAI realtime voice silently falls back to `alloy` when the configured voice is not a realtime voice",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:ux-friction",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T11:15:53.478Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206604.md"
       },
       {
         "number": 206608,
@@ -79234,27 +78762,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/209001.md"
-      },
-      {
-        "number": 209018,
-        "kind": "issue",
-        "title": "[Bug] decision_evaluate: typesafe model rejects images over ~150 KB as unsupported-input while schema advertises 4 MiB",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-info",
-          "P2",
-          "impact:ux-friction",
-          "issue-rating: 🦪 silver shellfish"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-02T18:33:54.373Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/209018.md"
       },
       {
         "number": 209025,
@@ -83372,6 +82879,28 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/222253.md"
+      },
+      {
+        "number": 222834,
+        "kind": "pull_request",
+        "title": "fix(ui): keep unsaved interrupted replies marked across chat reload",
+        "labels": [
+          "app: web-ui",
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "proof: sufficient",
+          "rating: 🦞 diamond lobster",
+          "status: 👀 ready for maintainer look"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-15T07:44:47.053Z",
+        "reviewStatus": "stale_reopened",
+        "currentState": "open",
+        "itemPath": "records/openclaw-openclaw/items/222834.md"
       },
       {
         "number": 222921,
