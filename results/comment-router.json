@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:22:44.578Z",
+  "updated_at": "2026-12-26T04:22:46.744Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:217813:7689581004:2026-12-14T06:17:54Z:re_review",
-      "comment_id": "7689581004",
-      "comment_version_key": "7689581004:2026-12-14T06:17:54Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/217813#issuecomment-7689581004",
-      "comment_created_at": "2026-12-14T06:17:54Z",
-      "comment_updated_at": "2026-12-14T06:17:54Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 217813,
-      "author": "kesku",
-      "author_id": 62210496,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-25T21:14:34.535Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:217813:8044020934:2026-12-24T19:27:55Z:re_review",
       "comment_id": "8044020934",
@@ -34778,6 +34751,51 @@
         {
           "action": "dispatch_clawsweeper",
           "status": "skipped",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:233195:8084412061:2026-12-26T04:21:34Z:re_review",
+      "comment_id": "8084412061",
+      "comment_version_key": "8084412061:2026-12-26T04:21:34Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/233195#issuecomment-8084412061",
+      "comment_created_at": "2026-12-26T04:21:34Z",
+      "comment_updated_at": "2026-12-26T04:21:34Z",
+      "comment_body_sha256": "a579c3fc5ad779eb0fe0698eeebfd2b41f60e03ba2ff2e894f3f6bd6a21a50cb",
+      "repo": "openclaw/openclaw",
+      "issue_number": 233195,
+      "author": "huwei-xydt",
+      "author_id": 298529157,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review — addressed all three blockers: canonical sendmessage now declares a2a-version: 1.0 while the legacy message/send retry declares 0.3; retry triggers on both -32601 (method-first 0.3 peers) and -32009 (version-first 0.3 peers); pr body updated with redacted shipped-cli before/after evidence for version-aware and method-first 0.3 peers plus strict 1.0 peers and a negative control; unit tests 12/12",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-26T04:22:45.599Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/a2a-outbound-version-header",
+        "head_sha": "4c03c87ac2cc244e56a74bb27fe04eb8bbc5eda7"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
           "label": null,
           "job_path": null
         },
