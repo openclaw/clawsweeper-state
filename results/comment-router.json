@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:35:37.732Z",
+  "updated_at": "2026-12-27T07:36:11.431Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw-facetime:99:8109511873:2026-12-27T02:11:01Z:help",
-      "comment_id": "8109511873",
-      "comment_version_key": "8109511873:2026-12-27T02:11:01Z",
-      "comment_url": "https://github.com/openclaw/openclaw-facetime/issues/99#issuecomment-8109511873",
-      "comment_created_at": "2026-12-27T02:11:01Z",
-      "comment_updated_at": "2026-12-27T02:11:01Z",
-      "comment_body_sha256": "b7b88189be1d0f6f43f1dfdf4ba815e620397aeb0d2e6b2834d0d1db7cf30fbd",
-      "repo": "openclaw/openclaw-facetime",
-      "issue_number": 99,
-      "author": "joshavant",
-      "author_id": 830519,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "help",
-      "intent": "help",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-27T02:12:16.585Z",
-      "target": {
-        "kind": "issue"
-      },
-      "actions": [
-        {
-          "action": "comment",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:233777:8109514985:2026-12-27T02:11:11Z:re_review",
       "comment_id": "8109514985",
@@ -34996,6 +34959,51 @@
       "status": "skipped",
       "processed_at": "2026-12-27T07:35:37.732Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:233851:8114966855:2026-12-27T07:35:06Z:re_review",
+      "comment_id": "8114966855",
+      "comment_version_key": "8114966855:2026-12-27T07:35:06Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/233851#issuecomment-8114966855",
+      "comment_created_at": "2026-12-27T07:35:06Z",
+      "comment_updated_at": "2026-12-27T07:35:06Z",
+      "comment_body_sha256": "19564b5835e48b28af1addc3698150ecdefe5e7cd7c186c276a5bc2df5adeb35",
+      "repo": "openclaw/openclaw",
+      "issue_number": 233851,
+      "author": "Leon-SK668",
+      "author_id": 17695126,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-27T07:36:09.283Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "leon/fix-subagent-stop-settle-wake-task-scope",
+        "head_sha": "756e40885630e978722e48c0d8c97e8fbf8d86df"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
