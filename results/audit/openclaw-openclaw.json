@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-27T00:41:21.562Z",
+  "generatedAt": "2026-12-27T06:27:53.803Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
     "pagesScanned": 103,
-    "openItemsSeen": 10299
+    "openItemsSeen": 10297
   },
   "counts": {
-    "itemRecords": 10278,
-    "closedRecords": 126516,
-    "missingOpen": 21,
+    "itemRecords": 10272,
+    "closedRecords": 126668,
+    "missingOpen": 26,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
     "missingProtectedOpen": 5,
-    "missingRecentOpen": 6,
+    "missingRecentOpen": 11,
     "openArchived": 0,
-    "staleItemRecords": 0,
+    "staleItemRecords": 1,
     "duplicateRecords": 0,
     "protectedProposed": 6,
-    "autoCloseOpen": 218,
-    "staleReviews": 3492
+    "autoCloseOpen": 216,
+    "staleReviews": 3489
   },
   "findings": {
     "missingOpen": [
@@ -223,115 +223,192 @@
         "missingReason": "eligible"
       },
       {
-        "number": 233748,
+        "number": 233904,
         "kind": "pull_request",
-        "title": "fix: let your recovery kit set up a browser that lost its keys",
+        "title": "fix(linux): recover Quick Chat answers sent while offline",
+        "labels": [
+          "size: L",
+          "proof: sufficient",
+          "P2",
+          "impact:message-loss",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "proof: 📸 screenshot",
+          "app: linux"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:00:27Z",
+        "updatedAt": "2026-12-27T06:23:24Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233908,
+        "kind": "pull_request",
+        "title": "fix(ios): keep cached chat history consistent after reopening",
+        "labels": [
+          "size: XS",
+          "P2",
+          "impact:session-state",
+          "rating: 🦪 silver shellfish"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:08:58Z",
+        "updatedAt": "2026-12-27T06:25:04Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233909,
+        "kind": "pull_request",
+        "title": "chore(test): stop the usage overview freshness test failing while a background refresh runs",
+        "labels": [
+          "size: XS",
+          "P3",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:10:16Z",
+        "updatedAt": "2026-12-27T06:26:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233910,
+        "kind": "pull_request",
+        "title": "improve: lower peak memory when checking PR checkout paths",
+        "labels": [
+          "scripts",
+          "size: XS",
+          "P3",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:12:24Z",
+        "updatedAt": "2026-12-27T06:24:01Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233911,
+        "kind": "pull_request",
+        "title": "fix: let a spoken follow-up join the agent's turn after a background command finishes",
+        "labels": [
+          "gateway",
+          "size: M",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:12:50Z",
+        "updatedAt": "2026-12-27T06:24:17Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233912,
+        "kind": "pull_request",
+        "title": "refactor(usage): share setup for transcript refresh tests",
+        "labels": [
+          "size: M",
+          "P2"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:15:17Z",
+        "updatedAt": "2026-12-27T06:26:07Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233913,
+        "kind": "pull_request",
+        "title": "chore: drop the Matrix SDK timer workaround",
+        "labels": [
+          "channel: matrix",
+          "scripts",
+          "size: L",
+          "extensions: qa-lab",
+          "dependencies-changed",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:17:38Z",
+        "updatedAt": "2026-12-27T06:18:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233914,
+        "kind": "pull_request",
+        "title": "feat: sign in to saved SSH machines with a password or private key",
         "labels": [
           "docs",
           "app: web-ui",
           "gateway",
-          "size: M",
-          "P1",
-          "impact:session-state",
+          "agents",
+          "size: L",
+          "P2",
           "impact:security",
-          "rating: 🧂 unranked krab",
-          "merge-risk: 🚨 security-boundary",
-          "status: ⏳ waiting on author"
+          "impact:auth-provider",
+          "impact:other",
+          "security-sensitive-changed"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T00:12:42Z",
-        "updatedAt": "2026-12-27T00:39:48Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:20:35Z",
+        "updatedAt": "2026-12-27T06:22:09Z",
         "missingReason": "protected_label"
       },
       {
-        "number": 233755,
+        "number": 233915,
         "kind": "pull_request",
-        "title": "fix: keep each chat listener on its own timeout",
+        "title": "fix: keep vision support for explicitly configured Ollama models",
         "labels": [
-          "size: M",
-          "dependencies-changed",
-          "P2",
-          "impact:session-state"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-27T00:28:49Z",
-        "updatedAt": "2026-12-27T00:29:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233756,
-        "kind": "pull_request",
-        "title": "feat: prepare local embeddings from Labs",
-        "labels": [
-          "docs",
-          "app: web-ui",
-          "size: M",
-          "P2",
-          "plugin: onnx"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T00:33:22Z",
-        "updatedAt": "2026-12-27T00:34:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233757,
-        "kind": "issue",
-        "title": "[Bug]: Accented letters turn into � in Windows command output on code pages 437, 850, 852 and 857",
-        "labels": [
-          "P2",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:34:16Z",
-        "updatedAt": "2026-12-27T00:40:22Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233758,
-        "kind": "pull_request",
-        "title": "fix: keep accented letters in Windows command output",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P2",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:34:18Z",
-        "updatedAt": "2026-12-27T00:35:30Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233759,
-        "kind": "pull_request",
-        "title": "fix: keep memory notes with short words like EU or UK in trigram search results",
-        "labels": [
-          "extensions: memory-core",
+          "agents",
           "size: XS",
           "P2",
-          "impact:other"
+          "impact:ux-friction"
         ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T00:38:26Z",
-        "updatedAt": "2026-12-27T00:40:07Z",
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-27T06:20:40Z",
+        "updatedAt": "2026-12-27T06:21:54Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233760,
-        "kind": "issue",
-        "title": "[Bug]: claude-cli subagent completions skip the session's stored tool allowlist and reset it every time (prompt-tools)",
+        "number": 233916,
+        "kind": "pull_request",
+        "title": "fix: stop repeating the conversation in each Chat Completions follow-up",
         "labels": [
-          "bug",
-          "bug:behavior"
+          "gateway",
+          "agents",
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction"
         ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:39:47Z",
-        "updatedAt": "2026-12-27T00:40:19Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:21:37Z",
+        "updatedAt": "2026-12-27T06:22:51Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233917,
+        "kind": "pull_request",
+        "title": "chore: stop the Telegram QA log ownership test from failing in full CI runs",
+        "labels": [
+          "size: XS"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:25:34Z",
+        "updatedAt": "2026-12-27T06:25:50Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233918,
+        "kind": "pull_request",
+        "title": "chore: stop Gateway tests from downloading the online model catalog",
+        "labels": [
+          "gateway",
+          "size: XS"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:25:44Z",
+        "updatedAt": "2026-12-27T06:26:01Z",
         "missingReason": "recently_created"
       }
     ],
@@ -540,122 +617,221 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 233748,
+        "number": 233914,
         "kind": "pull_request",
-        "title": "fix: let your recovery kit set up a browser that lost its keys",
+        "title": "feat: sign in to saved SSH machines with a password or private key",
         "labels": [
           "docs",
           "app: web-ui",
           "gateway",
-          "size: M",
-          "P1",
-          "impact:session-state",
+          "agents",
+          "size: L",
+          "P2",
           "impact:security",
-          "rating: 🧂 unranked krab",
-          "merge-risk: 🚨 security-boundary",
-          "status: ⏳ waiting on author"
+          "impact:auth-provider",
+          "impact:other",
+          "security-sensitive-changed"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T00:12:42Z",
-        "updatedAt": "2026-12-27T00:39:48Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:20:35Z",
+        "updatedAt": "2026-12-27T06:22:09Z",
         "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 233755,
+        "number": 233904,
         "kind": "pull_request",
-        "title": "fix: keep each chat listener on its own timeout",
+        "title": "fix(linux): recover Quick Chat answers sent while offline",
         "labels": [
-          "size: M",
-          "dependencies-changed",
+          "size: L",
+          "proof: sufficient",
           "P2",
-          "impact:session-state"
+          "impact:message-loss",
+          "rating: 🦐 gold shrimp",
+          "status: ⏳ waiting on author",
+          "proof: 📸 screenshot",
+          "app: linux"
         ],
         "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-27T00:28:49Z",
-        "updatedAt": "2026-12-27T00:29:59Z",
+        "createdAt": "2026-12-27T06:00:27Z",
+        "updatedAt": "2026-12-27T06:23:24Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233756,
+        "number": 233908,
         "kind": "pull_request",
-        "title": "feat: prepare local embeddings from Labs",
+        "title": "fix(ios): keep cached chat history consistent after reopening",
         "labels": [
-          "docs",
-          "app: web-ui",
-          "size: M",
-          "P2",
-          "plugin: onnx"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T00:33:22Z",
-        "updatedAt": "2026-12-27T00:34:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233757,
-        "kind": "issue",
-        "title": "[Bug]: Accented letters turn into � in Windows command output on code pages 437, 850, 852 and 857",
-        "labels": [
-          "P2",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:34:16Z",
-        "updatedAt": "2026-12-27T00:40:22Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233758,
-        "kind": "pull_request",
-        "title": "fix: keep accented letters in Windows command output",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P2",
-          "impact:other"
-        ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:34:18Z",
-        "updatedAt": "2026-12-27T00:35:30Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 233759,
-        "kind": "pull_request",
-        "title": "fix: keep memory notes with short words like EU or UK in trigram search results",
-        "labels": [
-          "extensions: memory-core",
           "size: XS",
           "P2",
-          "impact:other"
+          "impact:session-state",
+          "rating: 🦪 silver shellfish"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T00:38:26Z",
-        "updatedAt": "2026-12-27T00:40:07Z",
+        "createdAt": "2026-12-27T06:08:58Z",
+        "updatedAt": "2026-12-27T06:25:04Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 233760,
-        "kind": "issue",
-        "title": "[Bug]: claude-cli subagent completions skip the session's stored tool allowlist and reset it every time (prompt-tools)",
+        "number": 233909,
+        "kind": "pull_request",
+        "title": "chore(test): stop the usage overview freshness test failing while a background refresh runs",
         "labels": [
-          "bug",
-          "bug:behavior"
+          "size: XS",
+          "P3",
+          "clawsweeper:intake:bug"
         ],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-27T00:39:47Z",
-        "updatedAt": "2026-12-27T00:40:19Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:10:16Z",
+        "updatedAt": "2026-12-27T06:26:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233910,
+        "kind": "pull_request",
+        "title": "improve: lower peak memory when checking PR checkout paths",
+        "labels": [
+          "scripts",
+          "size: XS",
+          "P3",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:12:24Z",
+        "updatedAt": "2026-12-27T06:24:01Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233911,
+        "kind": "pull_request",
+        "title": "fix: let a spoken follow-up join the agent's turn after a background command finishes",
+        "labels": [
+          "gateway",
+          "size: M",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:12:50Z",
+        "updatedAt": "2026-12-27T06:24:17Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233912,
+        "kind": "pull_request",
+        "title": "refactor(usage): share setup for transcript refresh tests",
+        "labels": [
+          "size: M",
+          "P2"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:15:17Z",
+        "updatedAt": "2026-12-27T06:26:07Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233913,
+        "kind": "pull_request",
+        "title": "chore: drop the Matrix SDK timer workaround",
+        "labels": [
+          "channel: matrix",
+          "scripts",
+          "size: L",
+          "extensions: qa-lab",
+          "dependencies-changed",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:17:38Z",
+        "updatedAt": "2026-12-27T06:18:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233915,
+        "kind": "pull_request",
+        "title": "fix: keep vision support for explicitly configured Ollama models",
+        "labels": [
+          "agents",
+          "size: XS",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-27T06:20:40Z",
+        "updatedAt": "2026-12-27T06:21:54Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233916,
+        "kind": "pull_request",
+        "title": "fix: stop repeating the conversation in each Chat Completions follow-up",
+        "labels": [
+          "gateway",
+          "agents",
+          "size: S",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-27T06:21:37Z",
+        "updatedAt": "2026-12-27T06:22:51Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233917,
+        "kind": "pull_request",
+        "title": "chore: stop the Telegram QA log ownership test from failing in full CI runs",
+        "labels": [
+          "size: XS"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:25:34Z",
+        "updatedAt": "2026-12-27T06:25:50Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 233918,
+        "kind": "pull_request",
+        "title": "chore: stop Gateway tests from downloading the online model catalog",
+        "labels": [
+          "gateway",
+          "size: XS"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-27T06:25:44Z",
+        "updatedAt": "2026-12-27T06:26:01Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
-    "staleItemRecords": [],
+    "staleItemRecords": [
+      {
+        "number": 233890,
+        "kind": "pull_request",
+        "title": "fix: keep PixVerse video IDs when status checks fail",
+        "labels": [
+          "size: XS",
+          "P2",
+          "plugin: pixverse",
+          "impact:ux-friction",
+          "proof: sufficient",
+          "rating: 🐚 platinum hermit",
+          "status: 👀 ready for maintainer look"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-27T05:58:33.032Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/233890.md"
+      }
+    ],
     "duplicateRecords": [],
     "protectedProposed": [
       {
@@ -947,11 +1123,11 @@
         "decision": "close",
         "closeReason": "oversized_pull_request",
         "confidence": "high",
-        "reviewedAt": "2026-12-26T20:09:04.806Z",
+        "reviewedAt": "2026-12-27T05:52:08.855Z",
         "reviewStatus": "stale_local_checkout_unverified",
         "itemPath": "records/openclaw-openclaw/items/129388.md",
         "currentState": "open",
-        "updatedAt": "2026-12-26T20:09:10Z"
+        "updatedAt": "2026-12-27T05:52:14Z"
       },
       {
         "number": 130219,
@@ -2845,7 +3021,7 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/197117.md",
-        "updatedAt": "2026-12-20T09:25:15Z"
+        "updatedAt": "2026-12-27T06:23:22Z"
       },
       {
         "number": 197118,
@@ -2908,7 +3084,7 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/197122.md",
-        "updatedAt": "2026-12-13T22:19:12Z"
+        "updatedAt": "2026-12-27T06:25:00Z"
       },
       {
         "number": 197123,
@@ -4100,7 +4276,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/212080.md",
         "currentState": "open",
-        "updatedAt": "2026-12-22T21:29:11Z"
+        "updatedAt": "2026-12-27T05:33:14Z"
       },
       {
         "number": 212126,
@@ -4119,32 +4295,6 @@
         "itemPath": "records/openclaw-openclaw/items/212126.md",
         "currentState": "open",
         "updatedAt": "2026-12-23T06:20:55Z"
-      },
-      {
-        "number": 212492,
-        "kind": "pull_request",
-        "title": "feat(google): forward language hints through talk.client.create to Google Live browser sessions",
-        "labels": [
-          "docs",
-          "app: web-ui",
-          "gateway",
-          "size: S",
-          "extensions: google",
-          "P2",
-          "impact:ux-friction",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "merge-risk: 🚨 compatibility"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "author_pr_budget_exceeded",
-        "confidence": "high",
-        "reviewedAt": "2026-12-16T17:40:57.624Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/212492.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-26T03:35:14Z"
       },
       {
         "number": 212888,
@@ -5252,29 +5402,6 @@
         "itemPath": "records/openclaw-openclaw/items/224186.md",
         "currentState": "open",
         "updatedAt": "2026-12-23T21:27:25Z"
-      },
-      {
-        "number": 225417,
-        "kind": "pull_request",
-        "title": "fix(harness): preserve yieldExecWakeArmed and yieldMessageWaitRegistered in Codex and Copilot attempts",
-        "labels": [
-          "size: S",
-          "extensions: codex",
-          "P2",
-          "impact:session-state",
-          "extensions: copilot",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "author_pr_budget_exceeded",
-        "confidence": "high",
-        "reviewedAt": "2026-12-17T02:52:23.639Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/225417.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-26T15:32:19Z"
       },
       {
         "number": 225911,
@@ -11108,7 +11235,7 @@
         "decision": "close",
         "closeReason": "oversized_pull_request",
         "confidence": "high",
-        "reviewedAt": "2026-12-26T20:09:04.806Z",
+        "reviewedAt": "2026-12-27T05:52:08.855Z",
         "reviewStatus": "stale_local_checkout_unverified",
         "itemPath": "records/openclaw-openclaw/items/129388.md"
       },
@@ -21103,26 +21230,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/154772.md"
-      },
-      {
-        "number": 154812,
-        "kind": "issue",
-        "title": "Gateway: runaway RSS outside V8 heap causes OOM and shutdown timeout",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "P1",
-          "impact:crash-loop",
-          "issue-rating: 🦪 silver shellfish"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-03T13:37:33.929Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/154812.md"
       },
       {
         "number": 154949,
@@ -51110,28 +51217,6 @@
         "itemPath": "records/openclaw-openclaw/items/192690.md"
       },
       {
-        "number": 192706,
-        "kind": "issue",
-        "title": "[Bug]: Matrix credentials store splits writes and reads across state dirs when a runtime resolver ignores env overrides",
-        "labels": [
-          "P2",
-          "impact:other",
-          "no-stale",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-04T10:15:08.219Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/192706.md"
-      },
-      {
         "number": 192727,
         "kind": "issue",
         "title": "Update failure: candidate-state-snapshot (2026.9.7)",
@@ -60270,29 +60355,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/198496.md"
-      },
-      {
-        "number": 198498,
-        "kind": "issue",
-        "title": "[Bug]: Model fallback skipped when primary hits usage limit after progress messages were already delivered (claude-cli runner)",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P1",
-          "impact:auth-provider",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-01T13:28:44.786Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/198498.md"
       },
       {
         "number": 198548,
