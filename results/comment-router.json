@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-27T10:07:12.078Z",
+  "updated_at": "2026-12-27T10:07:53.636Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:212218:7660738217:2026-12-12T22:00:34Z:re_review",
-      "comment_id": "7660738217",
-      "comment_version_key": "7660738217:2026-12-12T22:00:34Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/212218#issuecomment-7660738217",
-      "comment_created_at": "2026-12-12T22:00:34Z",
-      "comment_updated_at": "2026-12-12T22:00:34Z",
-      "comment_body_sha256": "eb43013fd30b8f5b459cd74a9978cbc54a5129763d089d9571343a6963af93f7",
-      "repo": "openclaw/openclaw",
-      "issue_number": 212218,
-      "author": "dankarization",
-      "author_id": 26330178,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-27T05:38:36.631Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:212218:7661302615:2026-12-12T22:39:39Z:re_review",
       "comment_id": "7661302615",
@@ -33837,6 +33810,51 @@
         "kind": "pull_request",
         "branch": "fix/agy-executor",
         "head_sha": "11022db6912f2fc276832a011e4a6c98279165cb"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:233994:8117626316:2026-12-27T10:06:28Z:re_review",
+      "comment_id": "8117626316",
+      "comment_version_key": "8117626316:2026-12-27T10:06:28Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/233994#issuecomment-8117626316",
+      "comment_created_at": "2026-12-27T10:06:28Z",
+      "comment_updated_at": "2026-12-27T10:06:28Z",
+      "comment_body_sha256": "9e2455e269d54b8bc2b8efe3537f737e8c6ae68d8c1b6ee2b9d7c00ed19fb8ef",
+      "repo": "openclaw/openclaw",
+      "issue_number": 233994,
+      "author": "mcdax",
+      "author_id": 7550903,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review: the failure message now goes to the newest question that is still open, with a test for a cancelled one, and the tests check that it closes the question. several call ids for one question already get normal answers the same way on main, so i listed that as a known limit",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-27T10:07:52.107Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/talk-followup-failure-notices",
+        "head_sha": "68c5dd170bdafb4291d486a5fa68cccce091eaab"
       },
       "actions": [
         {
