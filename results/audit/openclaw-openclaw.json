@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-27T18:21:35.009Z",
+  "generatedAt": "2026-12-28T00:42:44.187Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
-    "pagesScanned": 104,
-    "openItemsSeen": 10307
+    "pagesScanned": 103,
+    "openItemsSeen": 10300
   },
   "counts": {
-    "itemRecords": 10290,
-    "closedRecords": 126921,
-    "missingOpen": 21,
+    "itemRecords": 10278,
+    "closedRecords": 127086,
+    "missingOpen": 22,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
     "missingProtectedOpen": 5,
-    "missingRecentOpen": 6,
+    "missingRecentOpen": 7,
     "openArchived": 0,
-    "staleItemRecords": 4,
+    "staleItemRecords": 0,
     "duplicateRecords": 0,
     "protectedProposed": 6,
-    "autoCloseOpen": 220,
-    "staleReviews": 3472
+    "autoCloseOpen": 219,
+    "staleReviews": 3462
   },
   "findings": {
     "missingOpen": [
@@ -223,117 +223,122 @@
         "missingReason": "eligible"
       },
       {
-        "number": 234180,
+        "number": 234335,
         "kind": "pull_request",
-        "title": "improve: split long plain text replies faster",
+        "title": "improve: prepare long replies faster when paragraphs end in spaces",
         "labels": [
           "size: XS",
-          "proof: sufficient",
           "P3",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:01:21Z",
-        "updatedAt": "2026-12-27T18:16:49Z",
+        "createdAt": "2026-12-28T00:17:12Z",
+        "updatedAt": "2026-12-28T00:31:56Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234181,
+        "number": 234339,
         "kind": "pull_request",
-        "title": "fix: avoid reloading plugins for hidden chat drafts on reconnect",
-        "labels": [
-          "app: web-ui",
-          "size: S",
-          "P2",
-          "impact:ux-friction",
-          "ci:full",
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-27T18:04:17Z",
-        "updatedAt": "2026-12-27T18:18:48Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 234183,
-        "kind": "pull_request",
-        "title": "fix: keep usage reports working when a transcript lost its cold archive",
-        "labels": [
-          "size: S",
-          "P2",
-          "impact:session-state"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:13:04Z",
-        "updatedAt": "2026-12-27T18:14:19Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 234184,
-        "kind": "pull_request",
-        "title": "improve: find breaks faster when splitting long replies",
-        "labels": [
-          "size: XS",
-          "P2"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:14:25Z",
-        "updatedAt": "2026-12-27T18:15:39Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 234185,
-        "kind": "issue",
-        "title": "[Bug]: `openclaw update` recommends `sudo openclaw update` for a root-owned npm install, which exits 0 but leaves the user on the old version",
-        "labels": [
-          "clawsweeper:intake:bug"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:15:17Z",
-        "updatedAt": "2026-12-27T18:17:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 234186,
-        "kind": "issue",
-        "title": "[Bug]: media generation, TTS, and video omit configured models.providers.<id>.headers",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:18:09Z",
-        "updatedAt": "2026-12-27T18:20:36Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 234187,
-        "kind": "pull_request",
-        "title": "fix(media): forward configured provider headers to media request resolvers",
+        "title": "fix(tui): quit right away when the connection for the fd download stalls",
         "labels": [
           "agents",
-          "size: S",
-          "extensions: openai",
-          "extensions: minimax",
-          "extensions: byteplus",
-          "extensions: together",
-          "extensions: fal",
-          "extensions: deepinfra",
-          "extensions: google",
-          "extensions: openrouter",
-          "extensions: xai",
-          "extensions: zai",
+          "size: XS",
           "P2",
-          "impact:security",
-          "extensions: novita",
-          "impact:ux-friction",
-          "extensions: vydra",
-          "extensions: runway",
-          "extensions: microsoft-foundry",
-          "extensions: kie"
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-28T00:31:21Z",
+        "updatedAt": "2026-12-28T00:33:05Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234340,
+        "kind": "pull_request",
+        "title": "Surface runId and delivery correlation on message_sent hooks",
+        "labels": [
+          "docs",
+          "channel: discord",
+          "channel: nextcloud-talk",
+          "channel: slack",
+          "channel: telegram",
+          "gateway",
+          "size: L",
+          "P2",
+          "channel: x"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-28T00:31:39Z",
+        "updatedAt": "2026-12-28T00:33:04Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234341,
+        "kind": "pull_request",
+        "title": "fix(plugins): keep the selected profile in the incomplete-install repair hint",
+        "labels": [
+          "size: XS",
+          "P2",
+          "impact:ux-friction"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:19:30Z",
-        "updatedAt": "2026-12-27T18:20:40Z",
+        "createdAt": "2026-12-28T00:36:57Z",
+        "updatedAt": "2026-12-28T00:38:30Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234342,
+        "kind": "pull_request",
+        "title": "fix(update): recommend sudo only when a system service runs this package",
+        "labels": [
+          "cli",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-28T00:39:39Z",
+        "updatedAt": "2026-12-28T00:40:54Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234343,
+        "kind": "pull_request",
+        "title": "fix: keep chats out of the memory index until a feature uses them",
+        "labels": [
+          "docs",
+          "extensions: memory-core",
+          "size: S",
+          "P2",
+          "impact:security"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-28T00:39:40Z",
+        "updatedAt": "2026-12-28T00:40:54Z",
         "missingReason": "protected_label"
+      },
+      {
+        "number": 234344,
+        "kind": "issue",
+        "title": "[Bug]: Opening a tab from the agent switches away from your active Chromium tab",
+        "labels": [],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-28T00:40:37Z",
+        "updatedAt": "2026-12-28T00:40:37Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234345,
+        "kind": "pull_request",
+        "title": "fix: keep your current tab in front when an agent opens another",
+        "labels": [
+          "size: S",
+          "extensions: browser"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-28T00:40:58Z",
+        "updatedAt": "2026-12-28T00:41:14Z",
+        "missingReason": "recently_created"
       }
     ],
     "missingEligibleOpen": [
@@ -541,207 +546,128 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 234187,
+        "number": 234343,
         "kind": "pull_request",
-        "title": "fix(media): forward configured provider headers to media request resolvers",
+        "title": "fix: keep chats out of the memory index until a feature uses them",
         "labels": [
-          "agents",
+          "docs",
+          "extensions: memory-core",
           "size: S",
-          "extensions: openai",
-          "extensions: minimax",
-          "extensions: byteplus",
-          "extensions: together",
-          "extensions: fal",
-          "extensions: deepinfra",
-          "extensions: google",
-          "extensions: openrouter",
-          "extensions: xai",
-          "extensions: zai",
           "P2",
-          "impact:security",
-          "extensions: novita",
-          "impact:ux-friction",
-          "extensions: vydra",
-          "extensions: runway",
-          "extensions: microsoft-foundry",
-          "extensions: kie"
+          "impact:security"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:19:30Z",
-        "updatedAt": "2026-12-27T18:20:40Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-28T00:39:40Z",
+        "updatedAt": "2026-12-28T00:40:54Z",
         "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 234180,
+        "number": 234335,
         "kind": "pull_request",
-        "title": "improve: split long plain text replies faster",
+        "title": "improve: prepare long replies faster when paragraphs end in spaces",
         "labels": [
           "size: XS",
-          "proof: sufficient",
           "P3",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
+          "clawsweeper:intake:bug",
+          "clawsweeper:intake:needs-environment"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:01:21Z",
-        "updatedAt": "2026-12-27T18:16:49Z",
+        "createdAt": "2026-12-28T00:17:12Z",
+        "updatedAt": "2026-12-28T00:31:56Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234181,
+        "number": 234339,
         "kind": "pull_request",
-        "title": "fix: avoid reloading plugins for hidden chat drafts on reconnect",
+        "title": "fix(tui): quit right away when the connection for the fd download stalls",
         "labels": [
-          "app: web-ui",
-          "size: S",
+          "agents",
+          "size: XS",
           "P2",
-          "impact:ux-friction",
-          "ci:full",
-          "clawsweeper:intake:bug"
+          "impact:ux-friction"
         ],
         "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-27T18:04:17Z",
-        "updatedAt": "2026-12-27T18:18:48Z",
+        "createdAt": "2026-12-28T00:31:21Z",
+        "updatedAt": "2026-12-28T00:33:05Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234183,
+        "number": 234340,
         "kind": "pull_request",
-        "title": "fix: keep usage reports working when a transcript lost its cold archive",
+        "title": "Surface runId and delivery correlation on message_sent hooks",
         "labels": [
-          "size: S",
+          "docs",
+          "channel: discord",
+          "channel: nextcloud-talk",
+          "channel: slack",
+          "channel: telegram",
+          "gateway",
+          "size: L",
           "P2",
-          "impact:session-state"
+          "channel: x"
         ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:13:04Z",
-        "updatedAt": "2026-12-27T18:14:19Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-28T00:31:39Z",
+        "updatedAt": "2026-12-28T00:33:04Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234184,
+        "number": 234341,
         "kind": "pull_request",
-        "title": "improve: find breaks faster when splitting long replies",
+        "title": "fix(plugins): keep the selected profile in the incomplete-install repair hint",
         "labels": [
           "size: XS",
-          "P2"
+          "P2",
+          "impact:ux-friction"
         ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-27T18:14:25Z",
-        "updatedAt": "2026-12-27T18:15:39Z",
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-28T00:36:57Z",
+        "updatedAt": "2026-12-28T00:38:30Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234185,
-        "kind": "issue",
-        "title": "[Bug]: `openclaw update` recommends `sudo openclaw update` for a root-owned npm install, which exits 0 but leaves the user on the old version",
+        "number": 234342,
+        "kind": "pull_request",
+        "title": "fix(update): recommend sudo only when a system service runs this package",
         "labels": [
-          "clawsweeper:intake:bug"
+          "cli",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:15:17Z",
-        "updatedAt": "2026-12-27T18:17:59Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-28T00:39:39Z",
+        "updatedAt": "2026-12-28T00:40:54Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 234186,
+        "number": 234344,
         "kind": "issue",
-        "title": "[Bug]: media generation, TTS, and video omit configured models.providers.<id>.headers",
+        "title": "[Bug]: Opening a tab from the agent switches away from your active Chromium tab",
         "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-27T18:18:09Z",
-        "updatedAt": "2026-12-27T18:20:36Z",
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-28T00:40:37Z",
+        "updatedAt": "2026-12-28T00:40:37Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 234345,
+        "kind": "pull_request",
+        "title": "fix: keep your current tab in front when an agent opens another",
+        "labels": [
+          "size: S",
+          "extensions: browser"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-28T00:40:58Z",
+        "updatedAt": "2026-12-28T00:41:14Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
-    "staleItemRecords": [
-      {
-        "number": 231973,
-        "kind": "issue",
-        "title": "[Bug]: A corrupt `control/services.sqlite` dead-ends `doctor --fix` at `config-machine-state` (blocks all later steps); the hint says rerun, `--session-sqlite recover` finds no target, only manual rm recovers",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:ux-friction",
-          "maturity:stable",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-24T11:07:40.250Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/231973.md"
-      },
-      {
-        "number": 232014,
-        "kind": "pull_request",
-        "title": "fix(doctor): explain how to recover a damaged service database offline",
-        "labels": [
-          "gateway",
-          "size: M",
-          "P2",
-          "impact:ux-friction",
-          "rating: 🦪 silver shellfish",
-          "status: 📣 needs proof",
-          "merge-risk: 🚨 compatibility"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T14:25:57.777Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/232014.md"
-      },
-      {
-        "number": 232032,
-        "kind": "pull_request",
-        "title": "fix(doctor): say how to recover from a damaged Gateway service database",
-        "labels": [
-          "docs",
-          "gateway",
-          "size: S",
-          "P2",
-          "impact:ux-friction",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-25T14:29:44.644Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/232032.md"
-      },
-      {
-        "number": 234175,
-        "kind": "pull_request",
-        "title": "fix: keep Windows updates going when the new version's folder is briefly locked",
-        "labels": [
-          "size: S",
-          "P2",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-27T18:05:00.894Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/234175.md"
-      }
-    ],
+    "staleItemRecords": [],
     "duplicateRecords": [],
     "protectedProposed": [
       {
@@ -1034,11 +960,11 @@
         "decision": "close",
         "closeReason": "oversized_pull_request",
         "confidence": "high",
-        "reviewedAt": "2026-12-27T18:03:47.409Z",
+        "reviewedAt": "2026-12-27T22:13:59.617Z",
         "reviewStatus": "stale_local_checkout_unverified",
         "itemPath": "records/openclaw-openclaw/items/129388.md",
         "currentState": "open",
-        "updatedAt": "2026-12-27T18:03:53Z"
+        "updatedAt": "2026-12-27T22:14:05Z"
       },
       {
         "number": 130219,
@@ -2871,30 +2797,6 @@
         "updatedAt": "2026-12-20T03:56:08Z"
       },
       {
-        "number": 196884,
-        "kind": "issue",
-        "title": "[Feature]: Workboard Sessions board: show only pinned (or explicitly listed) sessions",
-        "labels": [
-          "stale",
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "impact:ux-friction"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "implemented_on_main",
-        "confidence": "high",
-        "reviewedAt": "2026-12-20T04:04:52.258Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/196884.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-20T04:05:03Z"
-      },
-      {
         "number": 197116,
         "kind": "pull_request",
         "title": "fix(agents): persist visible child thinking state",
@@ -3085,49 +2987,6 @@
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/199019.md",
         "updatedAt": "2026-12-14T18:57:46Z"
-      },
-      {
-        "number": 199772,
-        "kind": "issue",
-        "title": "kimi-coding: K3.1 Pro rows on main are missing from the 2026.11.x releases",
-        "labels": [
-          "stale",
-          "P2",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "impact:auth-provider",
-          "issue-rating: 🦪 silver shellfish"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "implemented_on_main",
-        "confidence": "high",
-        "reviewedAt": "2026-12-20T21:57:26.728Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/199772.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-20T21:57:37Z"
-      },
-      {
-        "number": 199791,
-        "kind": "issue",
-        "title": "[Feature]: Define a supported lifecycle contract for accepted work spanning root Agent runs",
-        "labels": [
-          "stale",
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-12-20T21:56:05.034Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/199791.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-20T21:56:15Z"
       },
       {
         "number": 200100,
@@ -5537,6 +5396,27 @@
         "updatedAt": "2026-12-26T16:58:37Z"
       },
       {
+        "number": 228262,
+        "kind": "pull_request",
+        "title": "fix(discord): find directory matches beyond the first 200 servers",
+        "labels": [
+          "channel: discord",
+          "size: S",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "status: 📣 needs proof"
+        ],
+        "action": "skipped_same_author_pair",
+        "decision": "close",
+        "closeReason": "author_pr_budget_exceeded",
+        "confidence": "high",
+        "reviewedAt": "2026-12-19T19:24:04.141Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/228262.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-27T20:01:00Z"
+      },
+      {
         "number": 228291,
         "kind": "pull_request",
         "title": "fix(gateway): honor outer replacePaths for nested arrays",
@@ -5904,6 +5784,23 @@
         "itemPath": "records/openclaw-openclaw/items/234161.md",
         "currentState": "open",
         "updatedAt": "2026-12-27T17:42:46Z"
+      },
+      {
+        "number": 234207,
+        "kind": "issue",
+        "title": "[Feature]: Make Knowledge page connections work in Obsidian's graph view",
+        "labels": [
+          "P3"
+        ],
+        "action": "proposed_close",
+        "decision": "close",
+        "closeReason": "clawhub",
+        "confidence": "high",
+        "reviewedAt": "2026-12-27T19:10:39.953Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/234207.md",
+        "currentState": "open",
+        "updatedAt": "2026-12-27T19:46:27Z"
       }
     ],
     "staleReviews": [
@@ -11226,7 +11123,7 @@
         "decision": "close",
         "closeReason": "oversized_pull_request",
         "confidence": "high",
-        "reviewedAt": "2026-12-27T18:03:47.409Z",
+        "reviewedAt": "2026-12-27T22:13:59.617Z",
         "reviewStatus": "stale_local_checkout_unverified",
         "itemPath": "records/openclaw-openclaw/items/129388.md"
       },
@@ -24089,27 +23986,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/159300.md"
-      },
-      {
-        "number": 159302,
-        "kind": "pull_request",
-        "title": "fix: keep WebChat text visible with Codex TTS audio",
-        "labels": [
-          "gateway",
-          "size: M",
-          "proof: 📸 screenshot",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P1"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-15T03:24:17.182Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/159302.md"
       },
       {
         "number": 159319,
@@ -40693,28 +40569,6 @@
         "itemPath": "records/openclaw-openclaw/items/178741.md"
       },
       {
-        "number": 178762,
-        "kind": "pull_request",
-        "title": "fix(imessage): own-device approval taps in direct chats are credited to the other person",
-        "labels": [
-          "docs",
-          "channel: imessage",
-          "size: S",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-21T00:20:13.434Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/178762.md"
-      },
-      {
         "number": 178797,
         "kind": "issue",
         "title": "[Feature]: Expose an evaluation-provider type (explicit-evaluation / TypeSafe · Vercel AI Gateway) in Connect-provider so the Decision Model slot is usable",
@@ -56457,26 +56311,6 @@
         "itemPath": "records/openclaw-openclaw/items/195973.md"
       },
       {
-        "number": 195978,
-        "kind": "pull_request",
-        "title": "fix(gateway): incognito Claude CLI chat shows a reply twice after tool use",
-        "labels": [
-          "gateway",
-          "size: M",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-09T13:12:28.765Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195978.md"
-      },
-      {
         "number": 195981,
         "kind": "issue",
         "title": "Update failure: package-update (2026.10.10)",
@@ -58693,24 +58527,6 @@
         "itemPath": "records/openclaw-openclaw/items/197401.md"
       },
       {
-        "number": 197430,
-        "kind": "issue",
-        "title": "[Bug]: 2026.11.3 usage-cost refresh still exhausts worker heap with bounded SQLite reader already present",
-        "labels": [
-          "issue-rating: 🦪 silver shellfish",
-          "P2",
-          "impact:other"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-02T23:14:30.255Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/197430.md"
-      },
-      {
         "number": 197437,
         "kind": "issue",
         "title": "[Bug]:Windows: managed GitHub identity blocks every exec (\\\"credential is unavailable or insecure\\\")",
@@ -59261,28 +59077,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/197937.md"
-      },
-      {
-        "number": 197946,
-        "kind": "pull_request",
-        "title": "fix: provider plugins cannot route summaries by session",
-        "labels": [
-          "docs",
-          "agents",
-          "size: M",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2",
-          "merge-risk: 🚨 compatibility"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-12T23:01:26.732Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/197946.md"
       },
       {
         "number": 197966,
@@ -60364,30 +60158,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/198792.md"
-      },
-      {
-        "number": 198815,
-        "kind": "pull_request",
-        "title": "fix: keep Gateway available during optional plugin hook conflicts and invalid restarts",
-        "labels": [
-          "docs",
-          "gateway",
-          "cli",
-          "scripts",
-          "size: M",
-          "proof: sufficient",
-          "P2",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-14T11:36:24.713Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/198815.md"
       },
       {
         "number": 198828,
@@ -62141,28 +61911,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/200105.md"
-      },
-      {
-        "number": 200113,
-        "kind": "pull_request",
-        "title": "fix(codex): resumed parents can lose child-result consumption evidence",
-        "labels": [
-          "size: S",
-          "extensions: codex",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2",
-          "merge-risk: 🚨 compatibility",
-          "merge-risk: 🚨 message-delivery"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-16T13:46:32.971Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/200113.md"
       },
       {
         "number": 200120,
@@ -70188,29 +69936,6 @@
         "itemPath": "records/openclaw-openclaw/items/204166.md"
       },
       {
-        "number": 204168,
-        "kind": "issue",
-        "title": "[Bug]: Gateway crash-loops at startup when any tailscale serve handler is a path share (401 must be root ... to serve a path)",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P0",
-          "impact:crash-loop",
-          "maturity:stable"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-23T17:31:22.288Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204168.md"
-      },
-      {
         "number": 204170,
         "kind": "pull_request",
         "title": "fix(state): canonicalize symlinked paths in matchesAgentDatabaseClose",
@@ -75325,29 +75050,6 @@
         "itemPath": "records/openclaw-openclaw/items/206669.md"
       },
       {
-        "number": 206761,
-        "kind": "pull_request",
-        "title": "fix: warn when OpenAI realtime voice falls back",
-        "labels": [
-          "docs",
-          "size: S",
-          "extensions: openai",
-          "P2",
-          "impact:ux-friction",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T22:24:05.088Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206761.md"
-      },
-      {
         "number": 206778,
         "kind": "pull_request",
         "title": "fix: find and resubmit failed events with channel aliases",
@@ -78439,25 +78141,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/209099.md"
-      },
-      {
-        "number": 209100,
-        "kind": "pull_request",
-        "title": "fix: recovery catalog imports keep the same keys across replays",
-        "labels": [
-          "size: S",
-          "P2",
-          "impact:session-state",
-          "clawsweeper:intake:bug"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-30T10:07:43.953Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/209100.md"
       },
       {
         "number": 209119,
