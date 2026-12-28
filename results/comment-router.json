@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-28T00:09:23.680Z",
+  "updated_at": "2026-12-28T00:09:50.959Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:222044:8009633442:2026-12-23T21:32:35Z:re_review",
-      "comment_id": "8009633442",
-      "comment_version_key": "8009633442:2026-12-23T21:32:35Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/222044#issuecomment-8009633442",
-      "comment_created_at": "2026-12-23T21:32:35Z",
-      "comment_updated_at": "2026-12-23T21:32:35Z",
-      "comment_body_sha256": "9952380aa7a73e3a35e14d25a93ba11019fb4b198166afd4f4bcfcc850d76929",
-      "repo": "openclaw/openclaw",
-      "issue_number": 222044,
-      "author": "moguangyu5-design",
-      "author_id": 237363243,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review — head `ee76d616a5a` fixes the p2 doc finding: `docs/reference/session-management-compaction/maintenance.md:63` now states that a changed value applies to eligible runs already in the store, not only to new runs, and explains that the next eligible append runs cleanup with the updated cutoff, so lowering `trajectorymaxage` can delete stored runs older than the new value. the append trigger and protections (older runs first, writing session protected) stay in the same paragraph",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-27T17:24:46.978Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:222044:8010912266:2026-12-23T22:15:13Z:re_review",
       "comment_id": "8010912266",
@@ -33750,6 +33723,51 @@
       "status": "skipped",
       "processed_at": "2026-12-28T00:09:23.680Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:234327:8133925440:2026-12-28T00:08:11Z:re_review",
+      "comment_id": "8133925440",
+      "comment_version_key": "8133925440:2026-12-28T00:08:11Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/234327#issuecomment-8133925440",
+      "comment_created_at": "2026-12-28T00:08:11Z",
+      "comment_updated_at": "2026-12-28T00:08:11Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/openclaw",
+      "issue_number": 234327,
+      "author": "roboclaw-bot",
+      "author_id": 309084314,
+      "author_name": null,
+      "author_association": "COLLABORATOR",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-28T00:09:49.509Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "openclaw/recover-draft-model-account",
+        "head_sha": "d29c8888b9cb59c6af5b34677dc5f02702130772"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
