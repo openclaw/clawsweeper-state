@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-29T14:51:01.452Z",
+  "updated_at": "2026-12-29T14:51:40.464Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:221774:7719284820:2026-12-15T00:55:25Z:re_review",
-      "comment_id": "7719284820",
-      "comment_version_key": "7719284820:2026-12-15T00:55:25Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/221774#issuecomment-7719284820",
-      "comment_created_at": "2026-12-15T00:55:25Z",
-      "comment_updated_at": "2026-12-15T00:55:25Z",
-      "comment_body_sha256": "e0971618b7b1ed3d6249b0ebffd409e183b6935c247a6ab121250b86b89e2ecb",
-      "repo": "openclaw/openclaw",
-      "issue_number": 221774,
-      "author": "PCTEJA",
-      "author_id": 39472754,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review please. both p2s are fixed, non-durable grouping is now explicit matrix opt-in so unrelated plugins keep prior routing, and the description now uses related so the issue stays open for durable and queued sends. the built gateway trace from vinny4820 on 54763ef4 is added to the evidence with credit, covering both non-durable paths, controls, queued raw 404, and ordinary v2026.12.11 recovery",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-29T08:31:28.096Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:221774:7745508267:2026-12-15T18:28:58Z:re_review",
       "comment_id": "7745508267",
@@ -33888,6 +33861,51 @@
       "status": "skipped",
       "processed_at": "2026-12-29T14:51:01.452Z",
       "target": null
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:235116:8189371450:2026-12-29T14:50:05Z:re_review",
+      "comment_id": "8189371450",
+      "comment_version_key": "8189371450:2026-12-29T14:50:05Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/235116#issuecomment-8189371450",
+      "comment_created_at": "2026-12-29T14:50:05Z",
+      "comment_updated_at": "2026-12-29T14:50:05Z",
+      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
+      "repo": "openclaw/openclaw",
+      "issue_number": 235116,
+      "author": "vincentkoc",
+      "author_id": 25068,
+      "author_name": null,
+      "author_association": "MEMBER",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-29T14:51:38.718Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/review-qa-fanout-234258-20261228",
+        "head_sha": "6321dfb566bb5b32f9b80aa9b654056b537da97f"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
     }
   ]
 }
