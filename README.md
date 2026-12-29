@@ -4,7 +4,7 @@ Generated from the durable state branch for [openclaw/clawsweeper](https://githu
 
 ## Sweep Dashboard
 
-Last source update: Dec 29, 2026, 00:45 UTC
+Last source update: Dec 29, 2026, 00:55 UTC
 
 ### Fleet
 
@@ -22,9 +22,9 @@ Last source update: Dec 29, 2026, 00:45 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply finished | Dec 29, 2026, 00:45 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52411690456) |
-| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply idle | Dec 29, 2026, 00:41 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52418281092) |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Planning review | Dec 29, 2026, 00:36 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52417992643) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply finished | Dec 29, 2026, 00:55 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52412325729) |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Planning review | Dec 29, 2026, 00:52 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52420147193) |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Audit finished | Dec 29, 2026, 00:46 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52419404069) |
 
 ### Repositories
 
@@ -61,7 +61,7 @@ Last source update: Dec 29, 2026, 00:45 UTC
 | --- | --- | --- | ---: | ---: | ---: | --- |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Dec 29, 2026, 00:45 UTC | 1 | 2 | 5 | yes |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | clean | Dec 29, 2026, 00:40 UTC | 0 | 0 | 0 | yes |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Dec 28, 2026, 18:24 UTC | 0 | 0 | 0 | yes |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Dec 29, 2026, 00:46 UTC | 0 | 0 | 0 | yes |
 
 
 ## Action Ledger
