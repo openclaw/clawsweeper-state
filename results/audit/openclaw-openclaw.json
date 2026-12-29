@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-29T12:25:54.366Z",
+  "generatedAt": "2026-12-29T18:24:52.275Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
-    "pagesScanned": 103,
-    "openItemsSeen": 10215
+    "pagesScanned": 102,
+    "openItemsSeen": 10157
   },
   "counts": {
-    "itemRecords": 10191,
-    "closedRecords": 128377,
-    "missingOpen": 25,
+    "itemRecords": 10136,
+    "closedRecords": 128580,
+    "missingOpen": 26,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
-    "missingProtectedOpen": 6,
-    "missingRecentOpen": 9,
+    "missingProtectedOpen": 4,
+    "missingRecentOpen": 12,
     "openArchived": 0,
-    "staleItemRecords": 1,
+    "staleItemRecords": 5,
     "duplicateRecords": 0,
-    "protectedProposed": 5,
-    "autoCloseOpen": 209,
-    "staleReviews": 3351
+    "protectedProposed": 4,
+    "autoCloseOpen": 201,
+    "staleReviews": 3319
   },
   "findings": {
     "missingOpen": [
@@ -223,168 +223,183 @@
         "missingReason": "eligible"
       },
       {
-        "number": 235598,
+        "number": 235752,
         "kind": "pull_request",
-        "title": "fix: show how many interrupted worktrees need manual recovery",
+        "title": "perf(sessions): load a long chat without reading every event",
         "labels": [
-          "gateway",
-          "agents",
-          "size: XS",
+          "size: M",
           "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state",
+          "clawsweeper:intake:bug"
         ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:06:26Z",
-        "updatedAt": "2026-12-29T12:23:54Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-29T17:57:00Z",
+        "updatedAt": "2026-12-29T18:24:00Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 235599,
+        "number": 235754,
         "kind": "pull_request",
-        "title": "fix: deduplicate secret egress CA certificates by fingerprint",
+        "title": "fix(ci): skip unused npm lookups in installer smoke tests",
         "labels": [
+          "scripts",
+          "docker",
           "size: S",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "merge-risk: 🚨 security-boundary",
-          "status: 📣 needs proof",
-          "impact:other"
+          "P3",
+          "clawsweeper:intake:bug"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:06:46Z",
-        "updatedAt": "2026-12-29T12:22:59Z",
-        "missingReason": "protected_label"
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:08:37Z",
+        "updatedAt": "2026-12-29T18:20:40Z",
+        "missingReason": "recently_created"
       },
       {
-        "number": 235600,
+        "number": 235755,
         "kind": "pull_request",
-        "title": "fix: keep injected chat notes from sending queued messages",
+        "title": "fix(whatsapp): stop queued replies quoting deleted messages",
+        "labels": [
+          "channel: whatsapp-web",
+          "size: S",
+          "P2",
+          "impact:other",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-29T18:08:52Z",
+        "updatedAt": "2026-12-29T18:23:30Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235756,
+        "kind": "pull_request",
+        "title": "fix: keep showing that a subagent is running after the reply ends",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-29T18:13:28Z",
+        "updatedAt": "2026-12-29T18:14:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235757,
+        "kind": "issue",
+        "title": "[Bug]: Changing Effort in New Session while models are loading erases the remembered model",
+        "labels": [
+          "P2",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:source-repro",
+          "clawsweeper:linked-pr-open",
+          "impact:session-state",
+          "issue-rating: 🦞 diamond lobster"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-29T18:14:02Z",
+        "updatedAt": "2026-12-29T18:20:40Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235758,
+        "kind": "pull_request",
+        "title": "fix: keep your remembered New Session model when changing Effort while models load",
         "labels": [
           "app: web-ui",
           "size: S",
           "P2",
-          "impact:message-loss",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:08:15Z",
-        "updatedAt": "2026-12-29T12:25:05Z",
+        "createdAt": "2026-12-29T18:14:09Z",
+        "updatedAt": "2026-12-29T18:15:36Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 235601,
+        "number": 235759,
         "kind": "pull_request",
-        "title": "fix: preserve worktrees when a pending workspace checkpoint exceeds its limit",
+        "title": "fix: let plugin updates finish while prepared turns wait for reload",
         "labels": [
+          "gateway",
           "agents",
-          "size: M",
-          "P2",
-          "impact:session-state",
-          "impact:data-loss"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:14:05Z",
-        "updatedAt": "2026-12-29T12:18:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235602,
-        "kind": "pull_request",
-        "title": "fix(ci): match workflow version comments to pinned actions",
-        "labels": [
           "size: S",
-          "P3",
-          "rating: 🦞 diamond lobster",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:14:50Z",
-        "updatedAt": "2026-12-29T12:24:09Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235603,
-        "kind": "pull_request",
-        "title": "fix(android): show voice note controls when recording from Details",
-        "labels": [
-          "app: android",
-          "size: XS",
-          "P2",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:17:05Z",
-        "updatedAt": "2026-12-29T12:19:49Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235604,
-        "kind": "pull_request",
-        "title": "fix: avoid duplicate PR installs when shared tooling already matches",
-        "labels": [
-          "scripts",
-          "size: XL",
           "P2"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:18:03Z",
-        "updatedAt": "2026-12-29T12:19:47Z",
+        "createdAt": "2026-12-29T18:14:32Z",
+        "updatedAt": "2026-12-29T18:19:34Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 235605,
+        "number": 235760,
         "kind": "pull_request",
-        "title": "fix: finish generated media under the requester's current access",
+        "title": "fix: stop posting unusable widget buttons in Discord public threads",
         "labels": [
-          "gateway",
-          "agents",
-          "size: M",
-          "P2",
-          "impact:session-state",
-          "impact:security"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:19:11Z",
-        "updatedAt": "2026-12-29T12:20:25Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 235606,
-        "kind": "issue",
-        "title": "[Bug]: [Windows] Gateway main thread spins at 100% of one core and stops answering right after an Anthropic turn starts (2026.12.16, twice in 13 hours)",
-        "labels": [],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-29T12:19:57Z",
-        "updatedAt": "2026-12-29T12:19:57Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235607,
-        "kind": "issue",
-        "title": "[Bug]: You are never told when a sub-agent runs into its time limit",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:22:40Z",
-        "updatedAt": "2026-12-29T12:24:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235608,
-        "kind": "pull_request",
-        "title": "fix: tell you when a sub-agent runs into its time limit",
-        "labels": [
-          "gateway",
-          "agents",
+          "docs",
+          "channel: discord",
           "size: XS",
           "P2",
           "impact:ux-friction"
         ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-29T18:15:29Z",
+        "updatedAt": "2026-12-29T18:17:06Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235761,
+        "kind": "pull_request",
+        "title": "fix: distinguish the Control UI from session dashboards",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P3"
+        ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:22:45Z",
-        "updatedAt": "2026-12-29T12:24:19Z",
+        "createdAt": "2026-12-29T18:21:19Z",
+        "updatedAt": "2026-12-29T18:22:30Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235762,
+        "kind": "issue",
+        "title": "Canceled automatic chat titles are reported as failures",
+        "labels": [],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:21:26Z",
+        "updatedAt": "2026-12-29T18:23:43Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235763,
+        "kind": "pull_request",
+        "title": "fix: settle canceled automatic chat titles without a failure warning",
+        "labels": [
+          "gateway",
+          "size: XS",
+          "P3",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:21:44Z",
+        "updatedAt": "2026-12-29T18:23:05Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235764,
+        "kind": "pull_request",
+        "title": "fix: make idle compaction opt-in for long chats",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: S"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:22:31Z",
+        "updatedAt": "2026-12-29T18:22:49Z",
         "missingReason": "recently_created"
       }
     ],
@@ -591,198 +606,295 @@
         "createdAt": "2026-10-27T13:05:43Z",
         "updatedAt": "2026-10-31T16:02:10Z",
         "missingReason": "protected_label"
-      },
-      {
-        "number": 235599,
-        "kind": "pull_request",
-        "title": "fix: deduplicate secret egress CA certificates by fingerprint",
-        "labels": [
-          "size: S",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "merge-risk: 🚨 security-boundary",
-          "status: 📣 needs proof",
-          "impact:other"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:06:46Z",
-        "updatedAt": "2026-12-29T12:22:59Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 235605,
-        "kind": "pull_request",
-        "title": "fix: finish generated media under the requester's current access",
-        "labels": [
-          "gateway",
-          "agents",
-          "size: M",
-          "P2",
-          "impact:session-state",
-          "impact:security"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:19:11Z",
-        "updatedAt": "2026-12-29T12:20:25Z",
-        "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 235598,
+        "number": 235752,
         "kind": "pull_request",
-        "title": "fix: show how many interrupted worktrees need manual recovery",
+        "title": "perf(sessions): load a long chat without reading every event",
         "labels": [
-          "gateway",
-          "agents",
-          "size: XS",
+          "size: M",
           "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state",
+          "clawsweeper:intake:bug"
         ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:06:26Z",
-        "updatedAt": "2026-12-29T12:23:54Z",
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-29T17:57:00Z",
+        "updatedAt": "2026-12-29T18:24:00Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 235600,
+        "number": 235754,
         "kind": "pull_request",
-        "title": "fix: keep injected chat notes from sending queued messages",
+        "title": "fix(ci): skip unused npm lookups in installer smoke tests",
+        "labels": [
+          "scripts",
+          "docker",
+          "size: S",
+          "P3",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:08:37Z",
+        "updatedAt": "2026-12-29T18:20:40Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235755,
+        "kind": "pull_request",
+        "title": "fix(whatsapp): stop queued replies quoting deleted messages",
+        "labels": [
+          "channel: whatsapp-web",
+          "size: S",
+          "P2",
+          "impact:other",
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-29T18:08:52Z",
+        "updatedAt": "2026-12-29T18:23:30Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235756,
+        "kind": "pull_request",
+        "title": "fix: keep showing that a subagent is running after the reply ends",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-29T18:13:28Z",
+        "updatedAt": "2026-12-29T18:14:52Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235757,
+        "kind": "issue",
+        "title": "[Bug]: Changing Effort in New Session while models are loading erases the remembered model",
+        "labels": [
+          "P2",
+          "clawsweeper:no-new-fix-pr",
+          "clawsweeper:source-repro",
+          "clawsweeper:linked-pr-open",
+          "impact:session-state",
+          "issue-rating: 🦞 diamond lobster"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-29T18:14:02Z",
+        "updatedAt": "2026-12-29T18:20:40Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235758,
+        "kind": "pull_request",
+        "title": "fix: keep your remembered New Session model when changing Effort while models load",
         "labels": [
           "app: web-ui",
           "size: S",
           "P2",
-          "impact:message-loss",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:session-state"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:08:15Z",
-        "updatedAt": "2026-12-29T12:25:05Z",
+        "createdAt": "2026-12-29T18:14:09Z",
+        "updatedAt": "2026-12-29T18:15:36Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 235601,
+        "number": 235759,
         "kind": "pull_request",
-        "title": "fix: preserve worktrees when a pending workspace checkpoint exceeds its limit",
-        "labels": [
-          "agents",
-          "size: M",
-          "P2",
-          "impact:session-state",
-          "impact:data-loss"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:14:05Z",
-        "updatedAt": "2026-12-29T12:18:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235602,
-        "kind": "pull_request",
-        "title": "fix(ci): match workflow version comments to pinned actions",
-        "labels": [
-          "size: S",
-          "P3",
-          "rating: 🦞 diamond lobster",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:14:50Z",
-        "updatedAt": "2026-12-29T12:24:09Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235603,
-        "kind": "pull_request",
-        "title": "fix(android): show voice note controls when recording from Details",
-        "labels": [
-          "app: android",
-          "size: XS",
-          "P2",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-29T12:17:05Z",
-        "updatedAt": "2026-12-29T12:19:49Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235604,
-        "kind": "pull_request",
-        "title": "fix: avoid duplicate PR installs when shared tooling already matches",
-        "labels": [
-          "scripts",
-          "size: XL",
-          "P2"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-29T12:18:03Z",
-        "updatedAt": "2026-12-29T12:19:47Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235606,
-        "kind": "issue",
-        "title": "[Bug]: [Windows] Gateway main thread spins at 100% of one core and stops answering right after an Anthropic turn starts (2026.12.16, twice in 13 hours)",
-        "labels": [],
-        "authorAssociation": "NONE",
-        "createdAt": "2026-12-29T12:19:57Z",
-        "updatedAt": "2026-12-29T12:19:57Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235607,
-        "kind": "issue",
-        "title": "[Bug]: You are never told when a sub-agent runs into its time limit",
-        "labels": [],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:22:40Z",
-        "updatedAt": "2026-12-29T12:24:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 235608,
-        "kind": "pull_request",
-        "title": "fix: tell you when a sub-agent runs into its time limit",
+        "title": "fix: let plugin updates finish while prepared turns wait for reload",
         "labels": [
           "gateway",
           "agents",
+          "size: S",
+          "P2"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:14:32Z",
+        "updatedAt": "2026-12-29T18:19:34Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235760,
+        "kind": "pull_request",
+        "title": "fix: stop posting unusable widget buttons in Discord public threads",
+        "labels": [
+          "docs",
+          "channel: discord",
           "size: XS",
           "P2",
           "impact:ux-friction"
         ],
+        "authorAssociation": "NONE",
+        "createdAt": "2026-12-29T18:15:29Z",
+        "updatedAt": "2026-12-29T18:17:06Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235761,
+        "kind": "pull_request",
+        "title": "fix: distinguish the Control UI from session dashboards",
+        "labels": [
+          "app: web-ui",
+          "size: XS",
+          "P3"
+        ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-29T12:22:45Z",
-        "updatedAt": "2026-12-29T12:24:19Z",
+        "createdAt": "2026-12-29T18:21:19Z",
+        "updatedAt": "2026-12-29T18:22:30Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235762,
+        "kind": "issue",
+        "title": "Canceled automatic chat titles are reported as failures",
+        "labels": [],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:21:26Z",
+        "updatedAt": "2026-12-29T18:23:43Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235763,
+        "kind": "pull_request",
+        "title": "fix: settle canceled automatic chat titles without a failure warning",
+        "labels": [
+          "gateway",
+          "size: XS",
+          "P3",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:21:44Z",
+        "updatedAt": "2026-12-29T18:23:05Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 235764,
+        "kind": "pull_request",
+        "title": "fix: make idle compaction opt-in for long chats",
+        "labels": [
+          "docs",
+          "gateway",
+          "agents",
+          "size: S"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-29T18:22:31Z",
+        "updatedAt": "2026-12-29T18:22:49Z",
         "missingReason": "recently_created"
       }
     ],
     "openArchived": [],
     "staleItemRecords": [
       {
-        "number": 235586,
-        "kind": "pull_request",
-        "title": "fix: keep Antigravity replies streaming cleanly",
+        "number": 227806,
+        "kind": "issue",
+        "title": "Non-blocking `sessions_send` follow-up to a persistent ACP session: parent gets no completion notice (and no progress)",
         "labels": [
-          "channel: telegram",
-          "size: M",
-          "extensions: acpx",
+          "no-stale",
           "P2",
-          "impact:session-state",
-          "impact:ux-friction",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
+          "impact:message-loss",
+          "issue-rating: 🦞 diamond lobster",
+          "clawsweeper:source-repro",
+          "clawsweeper:queueable-fix",
+          "clawsweeper:fix-shape-clear"
         ],
-        "action": "skipped_changed_since_review",
+        "action": "kept_open",
         "decision": "keep_open",
         "closeReason": "none",
         "confidence": "high",
-        "reviewedAt": "2026-12-29T12:14:45.812Z",
+        "reviewedAt": "2026-12-19T05:45:58.981Z",
         "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/235586.md"
+        "itemPath": "records/openclaw-openclaw/items/227806.md"
+      },
+      {
+        "number": 230335,
+        "kind": "pull_request",
+        "title": "fix: notify the parent when a non-blocking follow-up to its persistent ACP session finishes",
+        "labels": [
+          "docs",
+          "agents",
+          "size: XS",
+          "P2",
+          "impact:session-state",
+          "proof: sufficient",
+          "rating: 🦞 diamond lobster",
+          "status: 👀 ready for maintainer look"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-22T12:04:05.638Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/230335.md"
+      },
+      {
+        "number": 235264,
+        "kind": "issue",
+        "title": "[Docs Bug]: The Control UI pairing page says an unapproved browser shows `disconnected (1008): pairing required`, but the UI shows \\\"Approve this browser\\",
+        "labels": [
+          "P2",
+          "impact:ux-friction",
+          "no-stale",
+          "issue-rating: 🦞 diamond lobster",
+          "clawsweeper:source-repro",
+          "clawsweeper:queueable-fix",
+          "clawsweeper:fix-shape-clear"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-29T03:54:22.463Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/235264.md"
+      },
+      {
+        "number": 235280,
+        "kind": "pull_request",
+        "title": "docs: name the Approve this browser screen in the pairing guide",
+        "labels": [
+          "docs",
+          "size: XS",
+          "P3",
+          "rating: 🦞 diamond lobster",
+          "status: 👀 ready for maintainer look"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-29T18:08:13.662Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/235280.md"
+      },
+      {
+        "number": 235753,
+        "kind": "pull_request",
+        "title": "fix: keep recently active automation sessions from being pruned as inactive",
+        "labels": [
+          "size: XS",
+          "P2",
+          "impact:session-state",
+          "rating: 🧂 unranked krab",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 compatibility",
+          "merge-risk: 🚨 session-state"
+        ],
+        "action": "kept_open",
+        "decision": "keep_open",
+        "closeReason": "none",
+        "confidence": "high",
+        "reviewedAt": "2026-12-29T18:15:51.714Z",
+        "reviewStatus": "complete",
+        "itemPath": "records/openclaw-openclaw/items/235753.md"
       }
     ],
     "duplicateRecords": [],
@@ -827,27 +939,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/147935.md"
-      },
-      {
-        "number": 207012,
-        "kind": "issue",
-        "title": "[Feature]: Keep existing destination files while importing independent migration items",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:bulk-filed",
-          "P3",
-          "impact:ux-friction"
-        ],
-        "action": "proposed_close",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:38:25.309Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207012.md"
       },
       {
         "number": 207824,
@@ -1402,32 +1493,6 @@
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/145753.md",
         "updatedAt": "2026-12-12T01:13:26Z"
-      },
-      {
-        "number": 146339,
-        "kind": "pull_request",
-        "title": "fix(mcp): report a missing stdio launcher command instead of a generic transport close",
-        "labels": [
-          "cli",
-          "agents",
-          "stale",
-          "size: M",
-          "proof: sufficient",
-          "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "action": "skipped_low_signal_live_guard",
-        "decision": "close",
-        "closeReason": "low_signal_unmergeable_pr",
-        "confidence": "high",
-        "reviewedAt": "2026-11-12T23:00:45.881Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/146339.md",
-        "updatedAt": "2026-11-12T23:00:56Z"
       },
       {
         "number": 146341,
@@ -3018,31 +3083,6 @@
         "updatedAt": "2026-12-27T07:15:43Z"
       },
       {
-        "number": 197910,
-        "kind": "issue",
-        "title": "[Bug]: macOS: update repair fails with ENOENT on <anchor>/launchers after APFS device renumbering (2026.11.3)",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "P1",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "maturity:stable",
-          "impact:ux-friction"
-        ],
-        "action": "kept_open",
-        "decision": "close",
-        "closeReason": "implemented_on_main",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T14:15:51.539Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/197910.md",
-        "updatedAt": "2026-12-11T17:49:52Z"
-      },
-      {
         "number": 198910,
         "kind": "issue",
         "title": "[Feature]: Release-matched synthetic example for offline migration and lifecycle qualification",
@@ -3338,131 +3378,25 @@
         "updatedAt": "2026-12-29T09:53:41Z"
       },
       {
-        "number": 206187,
-        "kind": "issue",
-        "title": "Talk: synthetic `talk-…` parent IDs propagate as Matrix `replyToId`",
-        "labels": [
-          "P2",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-info",
-          "issue-rating: 🦐 gold shrimp",
-          "impact:other"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "duplicate_or_superseded",
-        "confidence": "high",
-        "reviewedAt": "2026-12-03T20:50:10.950Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/206187.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-21T21:39:53Z"
-      },
-      {
         "number": 206368,
         "kind": "issue",
         "title": "[Bug]: [Bug]: QQ Bot c2c — ambiguous final-text replay reuses a consumed one-time msg_id and permanently dead-letters (请求参数msg_id无效或越权)",
         "labels": [
           "bug",
+          "stale",
           "bug:behavior",
           "P2",
           "impact:message-loss"
         ],
-        "action": "skipped_changed_since_review",
+        "action": "proposed_close",
         "decision": "close",
         "closeReason": "not_actionable_in_repo",
         "confidence": "high",
-        "reviewedAt": "2026-11-27T04:30:59.644Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
+        "reviewedAt": "2026-12-29T15:35:45.263Z",
+        "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/206368.md",
-        "updatedAt": "2026-11-28T07:39:25Z"
-      },
-      {
-        "number": 206772,
-        "kind": "issue",
-        "title": "[Feature]: Filter the Gateway log tail by subsystem",
-        "labels": [
-          "stale",
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "impact:ux-friction"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-12-22T11:20:50.592Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/206772.md",
         "currentState": "open",
-        "updatedAt": "2026-12-22T11:21:02Z"
-      },
-      {
-        "number": 207012,
-        "kind": "issue",
-        "title": "[Feature]: Keep existing destination files while importing independent migration items",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:bulk-filed",
-          "P3",
-          "impact:ux-friction"
-        ],
-        "action": "proposed_close",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:38:25.309Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207012.md",
-        "updatedAt": "2026-12-22T03:30:27Z"
-      },
-      {
-        "number": 207231,
-        "kind": "issue",
-        "title": "[Feature]: Add movable dividers between personal shortcuts in the Control UI navigation rail",
-        "labels": [
-          "stale",
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "impact:ux-friction"
-        ],
-        "action": "skipped_protected_label",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-12-22T12:03:48.230Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/207231.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-22T12:03:58Z"
-      },
-      {
-        "number": 207298,
-        "kind": "issue",
-        "title": "Update failure: package-permissions (2026.11.6)",
-        "labels": [
-          "stale",
-          "P2",
-          "impact:ux-friction"
-        ],
-        "action": "proposed_close",
-        "decision": "close",
-        "closeReason": "not_actionable_in_repo",
-        "confidence": "high",
-        "reviewedAt": "2026-12-22T12:24:44.505Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/207298.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-22T12:25:14Z"
+        "updatedAt": "2026-12-29T15:36:42Z"
       },
       {
         "number": 207824,
@@ -4809,11 +4743,11 @@
         "decision": "close",
         "closeReason": "unconfirmed_product_direction",
         "confidence": "high",
-        "reviewedAt": "2026-12-28T17:22:46.156Z",
+        "reviewedAt": "2026-12-29T17:23:06.553Z",
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/222070.md",
         "currentState": "open",
-        "updatedAt": "2026-12-28T17:24:46Z"
+        "updatedAt": "2026-12-29T17:25:20Z"
       },
       {
         "number": 222272,
@@ -5006,28 +4940,6 @@
         "itemPath": "records/openclaw-openclaw/items/223790.md",
         "currentState": "open",
         "updatedAt": "2026-12-26T15:29:33Z"
-      },
-      {
-        "number": 224186,
-        "kind": "pull_request",
-        "title": "fix: identify WhatsApp accounts in connection logs",
-        "labels": [
-          "docs",
-          "channel: whatsapp-web",
-          "size: S",
-          "P3",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "author_pr_budget_exceeded",
-        "confidence": "high",
-        "reviewedAt": "2026-12-16T05:10:30.215Z",
-        "reviewStatus": "complete",
-        "itemPath": "records/openclaw-openclaw/items/224186.md",
-        "currentState": "open",
-        "updatedAt": "2026-12-23T21:27:25Z"
       },
       {
         "number": 225911,
@@ -5453,7 +5365,7 @@
         "reviewStatus": "complete",
         "itemPath": "records/openclaw-openclaw/items/231437.md",
         "currentState": "open",
-        "updatedAt": "2026-12-28T20:00:35Z"
+        "updatedAt": "2026-12-29T13:11:22Z"
       },
       {
         "number": 231833,
@@ -16965,31 +16877,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/146234.md"
-      },
-      {
-        "number": 146339,
-        "kind": "pull_request",
-        "title": "fix(mcp): report a missing stdio launcher command instead of a generic transport close",
-        "labels": [
-          "cli",
-          "agents",
-          "stale",
-          "size: M",
-          "proof: sufficient",
-          "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "action": "skipped_low_signal_live_guard",
-        "decision": "close",
-        "closeReason": "low_signal_unmergeable_pr",
-        "confidence": "high",
-        "reviewedAt": "2026-11-12T23:00:45.881Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/146339.md"
       },
       {
         "number": 146341,
@@ -30224,28 +30111,6 @@
         "itemPath": "records/openclaw-openclaw/items/166399.md"
       },
       {
-        "number": 166404,
-        "kind": "issue",
-        "title": "[Bug]: 2026.10.1-beta.1 removed plugin-sdk exports, breaking @tencent-weixin/openclaw-weixin",
-        "labels": [
-          "P0",
-          "impact:message-loss",
-          "impact:ux-release-blocker",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-07T02:54:20.527Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/166404.md"
-      },
-      {
         "number": 166407,
         "kind": "issue",
         "title": "[Feature] Allow SecretRef on hooks.token (re-filing stale-closed #140421; still rejected on 2026.9.8)",
@@ -36479,26 +36344,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/173184.md"
-      },
-      {
-        "number": 173204,
-        "kind": "issue",
-        "title": "[Bug]: Control UI \\\"Add agent\\\" spins forever on 2026.10.3; asks for a Control UI confirmation that never appears, no RPC reaches gateway",
-        "labels": [
-          "P0",
-          "impact:ux-release-blocker",
-          "issue-rating: 🦪 silver shellfish",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-15T14:51:09.338Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/173204.md"
       },
       {
         "number": 173244,
@@ -50008,26 +49853,6 @@
         "itemPath": "records/openclaw-openclaw/items/191719.md"
       },
       {
-        "number": 191745,
-        "kind": "pull_request",
-        "title": "fix(voice-call): post-call summaries fail after startup caller completes",
-        "labels": [
-          "channel: voice-call",
-          "size: S",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T16:25:38.723Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/191745.md"
-      },
-      {
         "number": 191811,
         "kind": "pull_request",
         "title": "fix: resolve conflicting instructions for chat updates and final replies",
@@ -50393,27 +50218,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/192436.md"
-      },
-      {
-        "number": 192437,
-        "kind": "issue",
-        "title": "Update failure: gateway-recovery-verification (2026.10.9)",
-        "labels": [
-          "P0",
-          "impact:ux-release-blocker",
-          "issue-rating: 🐚 platinum hermit",
-          "clawsweeper:needs-live-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-04T01:13:33.294Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/192437.md"
       },
       {
         "number": 192498,
@@ -51383,29 +51187,6 @@
         "itemPath": "records/openclaw-openclaw/items/193154.md"
       },
       {
-        "number": 193159,
-        "kind": "issue",
-        "title": "[Bug]: Telegram: an incomplete ask_user reply gets no \\\"answer was not accepted\\\" notice and is replayed into the next message",
-        "labels": [
-          "P1",
-          "impact:message-loss",
-          "impact:session-state",
-          "no-stale",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-05T04:04:37.458Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/193159.md"
-      },
-      {
         "number": 193166,
         "kind": "pull_request",
         "title": "docs: clarify exit codes and failure output for path commands",
@@ -51701,26 +51482,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/193396.md"
-      },
-      {
-        "number": 193400,
-        "kind": "pull_request",
-        "title": "fix(auto-reply): deliver the rejected question answer notice without replay",
-        "labels": [
-          "size: XS",
-          "proof: sufficient",
-          "P1",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-05T11:34:58.402Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/193400.md"
       },
       {
         "number": 193407,
@@ -52742,27 +52503,6 @@
         "itemPath": "records/openclaw-openclaw/items/194047.md"
       },
       {
-        "number": 194056,
-        "kind": "pull_request",
-        "title": "fix(cli): keep diagnostics export paths on one report line",
-        "labels": [
-          "cli",
-          "size: XS",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-06T09:33:02.675Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/194056.md"
-      },
-      {
         "number": 194101,
         "kind": "issue",
         "title": "Mattermost: linked owner gets no owner authority on 2026.11.1, backport of #188029 is partial",
@@ -53015,25 +52755,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/194274.md"
-      },
-      {
-        "number": 194291,
-        "kind": "issue",
-        "title": "Update failure: update-recovery-pending (2026.10.10)",
-        "labels": [
-          "P0",
-          "impact:ux-release-blocker",
-          "issue-rating: 🐚 platinum hermit",
-          "clawsweeper:needs-live-repro"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-06T19:45:02.375Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/194291.md"
       },
       {
         "number": 194296,
@@ -58803,30 +58524,6 @@
         "itemPath": "records/openclaw-openclaw/items/197891.md"
       },
       {
-        "number": 197910,
-        "kind": "issue",
-        "title": "[Bug]: macOS: update repair fails with ENOENT on <anchor>/launchers after APFS device renumbering (2026.11.3)",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "P1",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "maturity:stable",
-          "impact:ux-friction"
-        ],
-        "action": "kept_open",
-        "decision": "close",
-        "closeReason": "implemented_on_main",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T14:15:51.539Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/197910.md"
-      },
-      {
         "number": 197915,
         "kind": "issue",
         "title": "[Bug]: UI Control issue",
@@ -62314,26 +62011,6 @@
         "itemPath": "records/openclaw-openclaw/items/200445.md"
       },
       {
-        "number": 200449,
-        "kind": "pull_request",
-        "title": "fix: speed up backup capture in large state directories",
-        "labels": [
-          "commands",
-          "size: XS",
-          "P2",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-17T06:44:00.815Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/200449.md"
-      },
-      {
         "number": 200481,
         "kind": "pull_request",
         "title": "fix(theme): warn about invalid colors in custom themes instead of loading them silently",
@@ -64323,28 +64000,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/201608.md"
-      },
-      {
-        "number": 201609,
-        "kind": "issue",
-        "title": "[Bug]: 2026.11.5 Linux: spawn broker dies silently after ~1-2 days and is never respawned; all exec/MCP/cli-backend spawns fail until Gateway restart (regression of #173222?)",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:linked-pr-open",
-          "P1",
-          "impact:crash-loop",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-21T10:04:09.715Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/201609.md"
       },
       {
         "number": 201633,
@@ -67246,27 +66901,6 @@
         "itemPath": "records/openclaw-openclaw/items/203380.md"
       },
       {
-        "number": 203387,
-        "kind": "issue",
-        "title": "[Bug]: Voice Call on GPT-Live never hears the caller after the opening greeting",
-        "labels": [
-          "P1",
-          "impact:message-loss",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-22T02:59:32.239Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/203387.md"
-      },
-      {
         "number": 203391,
         "kind": "issue",
         "title": "Pre-update cron automations fail at agent-run start with Scheduled account unavailable until recreated; cron edit does not rebind",
@@ -69042,27 +68676,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/204204.md"
-      },
-      {
-        "number": 204208,
-        "kind": "pull_request",
-        "title": "fix(infra): exclude doctor's own re-exec and worker descendants from process census",
-        "labels": [
-          "size: S",
-          "triage: needs-pr-context",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof",
-          "P2",
-          "merge-risk: 🚨 availability"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-23T20:01:49.171Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/204208.md"
       },
       {
         "number": 204211,
@@ -71496,28 +71109,6 @@
         "itemPath": "records/openclaw-openclaw/items/205985.md"
       },
       {
-        "number": 206006,
-        "kind": "issue",
-        "title": "[Bug]: iOS Talk and Voice Wake have no audio-session interruption handling, so a call, Siri or alarm can leave them showing \\\"Listening\\\" with a dead microphone",
-        "labels": [
-          "P2",
-          "impact:ux-friction",
-          "maturity:stable",
-          "issue-rating: 🐚 platinum hermit",
-          "clawsweeper:needs-live-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T15:36:38.374Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206006.md"
-      },
-      {
         "number": 206012,
         "kind": "issue",
         "title": "[Bug]: Slack: edits/deletes of bot messages bypass allowBots \\\"mentions\\\" and fill the session system-event queue",
@@ -71538,27 +71129,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206012.md"
-      },
-      {
-        "number": 206015,
-        "kind": "issue",
-        "title": "[Bug]: iOS Talk does not handle audio route changes; connecting or removing AirPods mid-call can stop capture or leave it on a stale format",
-        "labels": [
-          "P2",
-          "impact:ux-friction",
-          "maturity:stable",
-          "issue-rating: 🦪 silver shellfish",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T15:38:36.777Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206015.md"
       },
       {
         "number": 206017,
@@ -71583,51 +71153,6 @@
         "itemPath": "records/openclaw-openclaw/items/206017.md"
       },
       {
-        "number": 206021,
-        "kind": "issue",
-        "title": "[Bug]: Teams 1:1 chat: a file sent from the iOS app never reaches the agent (activity has no attachments)",
-        "labels": [
-          "P1",
-          "impact:message-loss",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T15:48:28.935Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206021.md"
-      },
-      {
-        "number": 206023,
-        "kind": "pull_request",
-        "title": "fix: files sent in a Teams 1:1 chat from the iPhone app reach the agent",
-        "labels": [
-          "docs",
-          "channel: msteams",
-          "size: S",
-          "proof: sufficient",
-          "P2",
-          "impact:message-loss",
-          "rating: 🦐 gold shrimp",
-          "merge-risk: 🚨 compatibility",
-          "status: ⏳ waiting on author"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T20:23:59.475Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206023.md"
-      },
-      {
         "number": 206025,
         "kind": "issue",
         "title": "WebChat shows a turn's private final text when a peer agent's sessions_send started it (message_tool_only turn)",
@@ -71647,25 +71172,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206025.md"
-      },
-      {
-        "number": 206027,
-        "kind": "issue",
-        "title": "[Bug]: Local whisper-cli transcription assumes English when `tools.media.audio.language` is unset, although the docs say unset means autodetection",
-        "labels": [
-          "P2",
-          "impact:other",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-26T16:05:18.229Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206027.md"
       },
       {
         "number": 206033,
@@ -72403,30 +71909,6 @@
         "itemPath": "records/openclaw-openclaw/items/206272.md"
       },
       {
-        "number": 206284,
-        "kind": "issue",
-        "title": "[Bug]: macOS app re-dials its operator connection forever after the device's operator token is revoked (token_mismatch, then token_missing); no way to stay node-only",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P2",
-          "impact:auth-provider"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T01:53:35.574Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206284.md"
-      },
-      {
         "number": 206291,
         "kind": "pull_request",
         "title": "fix: stop announcing before_model_resolve routing as a model fallback",
@@ -72515,27 +71997,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206324.md"
-      },
-      {
-        "number": 206326,
-        "kind": "issue",
-        "title": "[Bug]: Control UI:",
-        "labels": [
-          "bug",
-          "regression",
-          "P2",
-          "impact:ux-friction",
-          "issue-rating: 🦪 silver shellfish",
-          "clawsweeper:needs-info"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T03:29:55.094Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206326.md"
       },
       {
         "number": 206337,
@@ -72650,45 +72111,6 @@
         "itemPath": "records/openclaw-openclaw/items/206364.md"
       },
       {
-        "number": 206368,
-        "kind": "issue",
-        "title": "[Bug]: [Bug]: QQ Bot c2c — ambiguous final-text replay reuses a consumed one-time msg_id and permanently dead-letters (请求参数msg_id无效或越权)",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "P2",
-          "impact:message-loss"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "not_actionable_in_repo",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T04:30:59.644Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206368.md"
-      },
-      {
-        "number": 206424,
-        "kind": "issue",
-        "title": "Reduce redundant model-facing runtime metadata and stabilize prompt prefixes",
-        "labels": [
-          "P3",
-          "impact:other",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T06:07:29.900Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206424.md"
-      },
-      {
         "number": 206426,
         "kind": "issue",
         "title": "[Bug]: Cron outcome prompt can select an unrelated connector instead of OpenClaw automations",
@@ -72753,23 +72175,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206445.md"
-      },
-      {
-        "number": 206472,
-        "kind": "issue",
-        "title": "Consolidate native and ACP spawn admission ownership",
-        "labels": [
-          "P3",
-          "issue-rating: 🌊 off-meta tidepool"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T07:28:38.479Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206472.md"
       },
       {
         "number": 206499,
@@ -72882,30 +72287,6 @@
         "itemPath": "records/openclaw-openclaw/items/206575.md"
       },
       {
-        "number": 206589,
-        "kind": "issue",
-        "title": "[Bug]: Worker lifecycle: replacement host worker spawned while original stays alive; dead workers left as unreaped zombies under Gateway PID",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "issue-rating: 🦪 silver shellfish",
-          "P2",
-          "impact:other",
-          "clawsweeper:needs-info",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T10:52:47.905Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206589.md"
-      },
-      {
         "number": 206597,
         "kind": "pull_request",
         "title": "fix: keep TTS replies visible on Google Chat and Zalo",
@@ -72949,28 +72330,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/206608.md"
-      },
-      {
-        "number": 206637,
-        "kind": "issue",
-        "title": "[Bug]: Feishu drops the message text when an `.ogg`/`.opus` attachment is sent with a caption",
-        "labels": [
-          "P2",
-          "impact:message-loss",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T11:44:07.663Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/206637.md"
       },
       {
         "number": 206644,
@@ -73345,92 +72704,6 @@
         "itemPath": "records/openclaw-openclaw/items/206970.md"
       },
       {
-        "number": 207011,
-        "kind": "issue",
-        "title": "[Feature]: Preview the next Workboard dispatch before starting workers",
-        "labels": [
-          "clawsweeper:bulk-filed",
-          "P3",
-          "impact:ux-friction",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:42:08.226Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207011.md"
-      },
-      {
-        "number": 207012,
-        "kind": "issue",
-        "title": "[Feature]: Keep existing destination files while importing independent migration items",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:bulk-filed",
-          "P3",
-          "impact:ux-friction"
-        ],
-        "action": "proposed_close",
-        "decision": "close",
-        "closeReason": "unsponsored_feature_request",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:38:25.309Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207012.md"
-      },
-      {
-        "number": 207013,
-        "kind": "issue",
-        "title": "[Feature]: Export a selected passage from a meeting transcript",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:bulk-filed",
-          "P3",
-          "impact:ux-friction"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:38:05.254Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207013.md"
-      },
-      {
-        "number": 207014,
-        "kind": "issue",
-        "title": "[Feature]: Compare the requirements of two agent Template revisions before adding one",
-        "labels": [
-          "clawsweeper:bulk-filed",
-          "P3",
-          "issue-rating: 🌊 off-meta tidepool",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-27T23:42:48.113Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207014.md"
-      },
-      {
         "number": 207015,
         "kind": "pull_request",
         "title": "fix(slack): identify the invalid relay URL setting",
@@ -73641,30 +72914,6 @@
         "itemPath": "records/openclaw-openclaw/items/207140.md"
       },
       {
-        "number": 207161,
-        "kind": "issue",
-        "title": "[Bug]: Code Mode can return completed with empty output while a side-effectful nested exec is still running`",
-        "labels": [
-          "bug",
-          "bug:behavior",
-          "P2",
-          "impact:other",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-maintainer-review",
-          "clawsweeper:needs-product-decision"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T03:04:56.049Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207161.md"
-      },
-      {
         "number": 207198,
         "kind": "issue",
         "title": "Reply-session rollover hangs 15s: ownerSettlement never resolves on /stop supersede (retain leak + missing settleOwner in abortOperation)",
@@ -73683,27 +72932,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/207198.md"
-      },
-      {
-        "number": 207256,
-        "kind": "issue",
-        "title": "Main push CI skips the mobile protocol check while the iOS allowlist is stale",
-        "labels": [
-          "P2",
-          "impact:other",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-28T05:17:57.360Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/207256.md"
       },
       {
         "number": 207263,
