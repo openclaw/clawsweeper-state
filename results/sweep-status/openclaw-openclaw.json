@@ -3,9 +3,9 @@
   "slug": "openclaw-openclaw",
   "display_name": "OpenClaw",
   "target_repo": "openclaw/openclaw",
-  "state": "Planning review",
-  "detail": "Planner is scanning GitHub for the next review candidates. Selected candidates will be offered to the shared review queue.",
-  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52579415538",
+  "state": "Apply in progress",
+  "detail": "Checkpoint 1 finished. Fresh closes in checkpoint: 0. Total fresh closes in this run: 0/40. Candidates examined: 160. Action records: 75, including durable review comment syncs.",
+  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52573758504",
   "planned_count": null,
   "planned_capacity": null,
   "planned_shards": null,
@@ -19,21 +19,20 @@
   "failed_review_retry_exhaustions": null,
   "bot_owned_proof_decisions_requested": null,
   "bot_owned_proof_dispatches": null,
-  "apply_health": null,
-  "last_close_apply_health": {
+  "apply_health": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T17:31:12.120Z",
+    "generated_at": "2026-12-29T18:08:42.951Z",
     "target_repo": "openclaw/openclaw",
     "mode": "close",
-    "status": "ok",
-    "summary": "161 examined; 77/600 action records; 0 closed, 2 comments synced, 75 skipped; cursor at #212144.",
-    "examined": 161,
-    "action_records": 77,
-    "processed": 77,
+    "status": "needs_attention",
+    "summary": "160 examined; 75/600 action records; 0 closed, 0 comments synced, 75 skipped; cursor at #217656. Attention: kept_open, skipped_same_author_pair, skipped_stale_review_comment_sync.",
+    "examined": 160,
+    "action_records": 75,
+    "processed": 75,
     "processed_limit": 600,
     "close_limit": 40,
     "closed": 0,
-    "comment_synced": 2,
+    "comment_synced": 0,
     "skipped": 75,
     "skip_reasons": {
       "kept_open": 69,
@@ -52,9 +51,9 @@
         }
       },
       "comment_sync": {
-        "processed": 6,
+        "processed": 4,
         "closed": 0,
-        "comment_synced": 2,
+        "comment_synced": 0,
         "skipped": 4,
         "skip_reasons": {
           "skipped_stale_review_comment_sync": 4
@@ -100,32 +99,147 @@
     },
     "cycle": {
       "basis": "scheduled_close_cursor",
-      "apply_ready_count": 154,
+      "apply_ready_count": 156,
       "candidate_counts": {
         "confirmed_proposal": 48,
         "guarded_retry": 103,
         "proof_required": 2,
-        "promotion_total": 403,
-        "promotion_eligible": 3,
-        "promotion_cooldown_eligible": 9,
-        "cooldown_eligible_total": 161,
+        "promotion_total": 406,
+        "promotion_eligible": 5,
+        "promotion_cooldown_eligible": 11,
+        "cooldown_eligible_total": 163,
         "inconsistent_or_stale": 1
       },
-      "window_size": 161,
+      "window_size": 160,
       "estimated_full_cycle_windows": 1,
       "estimated_full_cycle_minutes": 15,
       "scheduled_interval_minutes": 15,
-      "label": "154 currently actionable close candidates (48 confirmed proposals, 103 guarded retries, 3/403 promotion probes admitted; 2 require proof; 161 cooldown-eligible backlog (9 promotions); 1 inconsistent or stale record excluded) at 161 records per latest cursor advance: about 1 window; scheduled cadence alone would take roughly 15 min at 15-minute intervals, while successful windows can continue sooner."
+      "label": "156 currently actionable close candidates (48 confirmed proposals, 103 guarded retries, 5/406 promotion probes admitted; 2 require proof; 163 cooldown-eligible backlog (11 promotions); 1 inconsistent or stale record excluded) at 160 records per latest cursor advance: about 1 window; scheduled cadence alone would take roughly 15 min at 15-minute intervals, while successful windows can continue sooner."
     },
-    "attention_reasons": [],
+    "attention_reasons": [
+      "kept_open",
+      "skipped_same_author_pair",
+      "skipped_stale_review_comment_sync"
+    ],
     "cursor_required": true,
     "cursor": {
       "path": "results/apply-cursors/openclaw-openclaw.json",
-      "next_after_number": 212144,
-      "next_after_apply_checked_at": "2026-12-29T17:29:49.571Z",
-      "updated_at": "2026-12-29T17:29:53.663Z"
+      "next_after_number": 217656,
+      "next_after_apply_checked_at": "2026-12-29T18:07:30.071Z",
+      "updated_at": "2026-12-29T18:07:33.522Z"
     },
-    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52567942207"
+    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52573758504"
   },
-  "updated_at": "2026-12-29T17:59:02.502Z"
+  "last_close_apply_health": {
+    "schema_version": 1,
+    "generated_at": "2026-12-29T18:08:42.951Z",
+    "target_repo": "openclaw/openclaw",
+    "mode": "close",
+    "status": "needs_attention",
+    "summary": "160 examined; 75/600 action records; 0 closed, 0 comments synced, 75 skipped; cursor at #217656. Attention: kept_open, skipped_same_author_pair, skipped_stale_review_comment_sync.",
+    "examined": 160,
+    "action_records": 75,
+    "processed": 75,
+    "processed_limit": 600,
+    "close_limit": 40,
+    "closed": 0,
+    "comment_synced": 0,
+    "skipped": 75,
+    "skip_reasons": {
+      "kept_open": 69,
+      "skipped_same_author_pair": 2,
+      "skipped_stale_review_comment_sync": 4
+    },
+    "lanes": {
+      "closure": {
+        "processed": 71,
+        "closed": 0,
+        "comment_synced": 0,
+        "skipped": 71,
+        "skip_reasons": {
+          "kept_open": 69,
+          "skipped_same_author_pair": 2
+        }
+      },
+      "comment_sync": {
+        "processed": 4,
+        "closed": 0,
+        "comment_synced": 0,
+        "skipped": 4,
+        "skip_reasons": {
+          "skipped_stale_review_comment_sync": 4
+        }
+      }
+    },
+    "next_actions": [
+      {
+        "reason": "kept_open",
+        "count": 69,
+        "bucket": "inspect",
+        "owner": "maintainer",
+        "retryable": false,
+        "label": "Inspect skip",
+        "summary": "Apply reported an unmapped skip bucket.",
+        "next_step": "Inspect the workflow run and add a deterministic mapping if this repeats."
+      },
+      {
+        "reason": "skipped_stale_review_comment_sync",
+        "count": 4,
+        "bucket": "review_refresh",
+        "owner": "clawsweeper",
+        "retryable": true,
+        "label": "Refresh review state",
+        "summary": "The durable review comment is newer than the local review report.",
+        "next_step": "Queue a fresh review instead of overwriting the newer durable comment."
+      },
+      {
+        "reason": "skipped_same_author_pair",
+        "count": 2,
+        "bucket": "stable_skip",
+        "owner": "none",
+        "retryable": false,
+        "label": "Stable skip",
+        "summary": "The source and canonical items have the same author, so automated duplicate close is intentionally conservative.",
+        "next_step": "Leave as a stable skip unless maintainers change the same-author close policy."
+      }
+    ],
+    "next_action_buckets": {
+      "inspect": 69,
+      "review_refresh": 4,
+      "stable_skip": 2
+    },
+    "cycle": {
+      "basis": "scheduled_close_cursor",
+      "apply_ready_count": 156,
+      "candidate_counts": {
+        "confirmed_proposal": 48,
+        "guarded_retry": 103,
+        "proof_required": 2,
+        "promotion_total": 406,
+        "promotion_eligible": 5,
+        "promotion_cooldown_eligible": 11,
+        "cooldown_eligible_total": 163,
+        "inconsistent_or_stale": 1
+      },
+      "window_size": 160,
+      "estimated_full_cycle_windows": 1,
+      "estimated_full_cycle_minutes": 15,
+      "scheduled_interval_minutes": 15,
+      "label": "156 currently actionable close candidates (48 confirmed proposals, 103 guarded retries, 5/406 promotion probes admitted; 2 require proof; 163 cooldown-eligible backlog (11 promotions); 1 inconsistent or stale record excluded) at 160 records per latest cursor advance: about 1 window; scheduled cadence alone would take roughly 15 min at 15-minute intervals, while successful windows can continue sooner."
+    },
+    "attention_reasons": [
+      "kept_open",
+      "skipped_same_author_pair",
+      "skipped_stale_review_comment_sync"
+    ],
+    "cursor_required": true,
+    "cursor": {
+      "path": "results/apply-cursors/openclaw-openclaw.json",
+      "next_after_number": 217656,
+      "next_after_apply_checked_at": "2026-12-29T18:07:30.071Z",
+      "updated_at": "2026-12-29T18:07:33.522Z"
+    },
+    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52573758504"
+  },
+  "updated_at": "2026-12-29T18:08:43.141Z"
 }
