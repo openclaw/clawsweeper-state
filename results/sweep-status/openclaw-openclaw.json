@@ -3,9 +3,9 @@
   "slug": "openclaw-openclaw",
   "display_name": "OpenClaw",
   "target_repo": "openclaw/openclaw",
-  "state": "Apply finished",
-  "detail": "Apply/comment-sync run finished with 0 fresh closes out of requested limit 40. See apply-report.json for per-item results.",
-  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52543094484",
+  "state": "Apply in progress",
+  "detail": "Starting apply/comment-sync run for up to 40 fresh all closes. Close reasons: all. Scan window: 600 records (base_window). Existing Codex automated review comments are updated in place when closing or when comment-only sync is stale by 0 day(s); checkpoints commit every 40 fresh closes; close delay is 2000ms; sync-comments-only=true; item numbers=218515,234007,234602,234273,231277,225575,194794,233230,234707,228367,231938,233844,232214,216567,192184,233756,234050,232827,209849,188022,233868,233500,233357,141346,125333,210855,210519,216740,203027,142769,211046,211562,126532,130219,206772,218861,136976,215109,135178,198910.",
+  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52543541982",
   "planned_count": null,
   "planned_capacity": null,
   "planned_shards": null,
@@ -19,130 +19,7 @@
   "failed_review_retry_exhaustions": null,
   "bot_owned_proof_decisions_requested": null,
   "bot_owned_proof_dispatches": null,
-  "apply_health": {
-    "schema_version": 1,
-    "generated_at": "2026-12-29T15:07:23.821Z",
-    "target_repo": "openclaw/openclaw",
-    "mode": "close",
-    "status": "needs_attention",
-    "summary": "160 examined; 77/600 action records; 0 closed, 0 comments synced, 77 skipped; cursor at #191301. Attention: kept_open, skipped_changed_since_review, skipped_same_author_pair, skipped_stale_review_comment_sync.",
-    "examined": 160,
-    "action_records": 77,
-    "processed": 77,
-    "processed_limit": 600,
-    "close_limit": 40,
-    "closed": 0,
-    "comment_synced": 0,
-    "skipped": 77,
-    "skip_reasons": {
-      "kept_open": 70,
-      "skipped_changed_since_review": 1,
-      "skipped_same_author_pair": 2,
-      "skipped_stale_review_comment_sync": 4
-    },
-    "lanes": {
-      "closure": {
-        "processed": 73,
-        "closed": 0,
-        "comment_synced": 0,
-        "skipped": 73,
-        "skip_reasons": {
-          "kept_open": 70,
-          "skipped_changed_since_review": 1,
-          "skipped_same_author_pair": 2
-        }
-      },
-      "comment_sync": {
-        "processed": 4,
-        "closed": 0,
-        "comment_synced": 0,
-        "skipped": 4,
-        "skip_reasons": {
-          "skipped_stale_review_comment_sync": 4
-        }
-      }
-    },
-    "next_actions": [
-      {
-        "reason": "kept_open",
-        "count": 70,
-        "bucket": "inspect",
-        "owner": "maintainer",
-        "retryable": false,
-        "label": "Inspect skip",
-        "summary": "Apply reported an unmapped skip bucket.",
-        "next_step": "Inspect the workflow run and add a deterministic mapping if this repeats."
-      },
-      {
-        "reason": "skipped_stale_review_comment_sync",
-        "count": 4,
-        "bucket": "review_refresh",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Refresh review state",
-        "summary": "The durable review comment is newer than the local review report.",
-        "next_step": "Queue a fresh review instead of overwriting the newer durable comment."
-      },
-      {
-        "reason": "skipped_same_author_pair",
-        "count": 2,
-        "bucket": "stable_skip",
-        "owner": "none",
-        "retryable": false,
-        "label": "Stable skip",
-        "summary": "The source and canonical items have the same author, so automated duplicate close is intentionally conservative.",
-        "next_step": "Leave as a stable skip unless maintainers change the same-author close policy."
-      },
-      {
-        "reason": "skipped_changed_since_review",
-        "count": 1,
-        "bucket": "review_refresh",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Refresh review",
-        "summary": "The item changed after the review that proposed closing it.",
-        "next_step": "Queue a fresh ClawSweeper review before any close retry."
-      }
-    ],
-    "next_action_buckets": {
-      "inspect": 70,
-      "review_refresh": 5,
-      "stable_skip": 2
-    },
-    "cycle": {
-      "basis": "scheduled_close_cursor",
-      "apply_ready_count": 171,
-      "candidate_counts": {
-        "confirmed_proposal": 49,
-        "guarded_retry": 106,
-        "proof_required": 2,
-        "promotion_total": 397,
-        "promotion_eligible": 16,
-        "promotion_cooldown_eligible": 22,
-        "cooldown_eligible_total": 178,
-        "inconsistent_or_stale": 1
-      },
-      "window_size": 160,
-      "estimated_full_cycle_windows": 2,
-      "estimated_full_cycle_minutes": 30,
-      "scheduled_interval_minutes": 15,
-      "label": "171 currently actionable close candidates (49 confirmed proposals, 106 guarded retries, 16/397 promotion probes admitted; 2 require proof; 178 cooldown-eligible backlog (22 promotions); 1 inconsistent or stale record excluded) at 160 records per latest cursor advance: about 2 windows; scheduled cadence alone would take roughly 30 min at 15-minute intervals, while successful windows can continue sooner."
-    },
-    "attention_reasons": [
-      "kept_open",
-      "skipped_changed_since_review",
-      "skipped_same_author_pair",
-      "skipped_stale_review_comment_sync"
-    ],
-    "cursor_required": true,
-    "cursor": {
-      "path": "results/apply-cursors/openclaw-openclaw.json",
-      "next_after_number": 191301,
-      "next_after_apply_checked_at": "2026-12-29T15:05:54.010Z",
-      "updated_at": "2026-12-29T15:05:57.635Z"
-    },
-    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52543094484"
-  },
+  "apply_health": null,
   "last_close_apply_health": {
     "schema_version": 1,
     "generated_at": "2026-12-29T15:07:23.821Z",
@@ -267,5 +144,5 @@
     },
     "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/52543094484"
   },
-  "updated_at": "2026-12-29T15:07:24.044Z"
+  "updated_at": "2026-12-29T15:12:38.153Z"
 }
