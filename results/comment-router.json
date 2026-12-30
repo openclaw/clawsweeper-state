@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-30T15:35:36.047Z",
+  "updated_at": "2026-12-30T15:36:17.780Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:233896:8158160014:2026-12-28T17:14:34Z:re_review",
-      "comment_id": "8158160014",
-      "comment_version_key": "8158160014:2026-12-28T17:14:34Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/233896#issuecomment-8158160014",
-      "comment_created_at": "2026-12-28T17:14:34Z",
-      "comment_updated_at": "2026-12-28T17:14:34Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 233896,
-      "author": "roboclaw-bot",
-      "author_id": 309084314,
-      "author_name": null,
-      "author_association": "COLLABORATOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-30T11:27:25.705Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:235973:8210176831:2026-12-30T04:43:24Z:re_review",
       "comment_id": "8210176831",
@@ -32637,6 +32610,51 @@
         "kind": "pull_request",
         "branch": "fix/587-install-policy-git-ref-remedy",
         "head_sha": "260a29ff016bedc61a98a8eaff25bc81d686507f"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:233994:8225894614:2026-12-30T15:34:58Z:re_review",
+      "comment_id": "8225894614",
+      "comment_version_key": "8225894614:2026-12-30T15:34:58Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/233994#issuecomment-8225894614",
+      "comment_created_at": "2026-12-30T15:34:58Z",
+      "comment_updated_at": "2026-12-30T15:34:58Z",
+      "comment_body_sha256": "dd0c6c921da836d8dfa30e867619284e2704520b867fe24388a6e8637ae102ec",
+      "repo": "openclaw/openclaw",
+      "issue_number": 233994,
+      "author": "mcdax",
+      "author_id": 7550903,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review fixed. a follow-up that already had a progress line now keeps the `steered_follow_up` reason however it is closed, so gemini closes it silently when the task fails with a newer question open, and also after a chat stop, which no longer replaces that result. the newest open question still gets the failure message out loud. covered by \"failed with two questions\" and the new \"stopped after an update\" case",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-30T15:36:16.038Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "fix/talk-followup-failure-notices",
+        "head_sha": "999b94172a7d15dc742170c4924d0fb2e638445e"
       },
       "actions": [
         {
