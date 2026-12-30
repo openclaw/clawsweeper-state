@@ -22,7 +22,7 @@ Last source update: Dec 30, 2026, 18:19 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply in progress | Dec 30, 2026, 18:17 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52806456088) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Planning review | Dec 30, 2026, 18:19 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52811195021) |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply idle | Dec 30, 2026, 18:19 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52810991815) |
 | [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Planning review | Dec 30, 2026, 17:49 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52806034632) |
 
