@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-30T18:22:26.165Z",
+  "updated_at": "2026-12-30T18:23:20.238Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:233994:8225368776:2026-12-30T15:15:59Z:re_review",
-      "comment_id": "8225368776",
-      "comment_version_key": "8225368776:2026-12-30T15:15:59Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/233994#issuecomment-8225368776",
-      "comment_created_at": "2026-12-30T15:15:59Z",
-      "comment_updated_at": "2026-12-30T15:15:59Z",
-      "comment_body_sha256": "ca78a04db2afb0572bdca4eb4a13bd7b5eb8d8275f821a6f43faf4cd11782900",
-      "repo": "openclaw/openclaw",
-      "issue_number": 233994,
-      "author": "mcdax",
-      "author_id": 7550903,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review merged main, which now has #234569. the conflict was in how a follow-up gets closed: it stays open until the running task ends, and the `steered_follow_up` reason from #234569 is sent at that point for questions that had a progress line after them. new test case \"spoken before a second question\" covers a question asked after the last progress line. the description is updated",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-30T15:17:21.522Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/talk-followup-failure-notices",
-        "head_sha": "8af3971bb7894323c5696bedfbcf9b495dbf42cf"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:231888:8225380006:2026-12-30T15:16:23Z:re_review",
       "comment_id": "8225380006",
@@ -30729,6 +30684,51 @@
         "kind": "pull_request",
         "branch": "work/sessions-full-key-hint",
         "head_sha": "f7d26cb0badc3fa201c78afff2ce75444b0a24ae"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:232097:8230440387:2026-12-30T18:21:57Z:re_review",
+      "comment_id": "8230440387",
+      "comment_version_key": "8230440387:2026-12-30T18:21:57Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/232097#issuecomment-8230440387",
+      "comment_created_at": "2026-12-30T18:21:57Z",
+      "comment_updated_at": "2026-12-30T18:21:57Z",
+      "comment_body_sha256": "ec2ed425ad0240c8dc15cbae627283d10dd4a92ef4af67c60e52f2e7cd1d3295",
+      "repo": "openclaw/openclaw",
+      "issue_number": 232097,
+      "author": "arsotirchellis",
+      "author_id": 8223314,
+      "author_name": null,
+      "author_association": "NONE",
+      "trigger": "mention",
+      "command": "re-review",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-30T18:23:18.312Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "feat/web-push-scheduled-task-finished",
+        "head_sha": "81531845591ff5198a3437690f91a7474b64db44"
       },
       "actions": [
         {
