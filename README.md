@@ -4,7 +4,7 @@ Generated from the durable state branch for [openclaw/clawsweeper](https://githu
 
 ## Sweep Dashboard
 
-Last source update: Dec 30, 2026, 06:28 UTC
+Last source update: Dec 30, 2026, 06:30 UTC
 
 ### Fleet
 
@@ -22,9 +22,9 @@ Last source update: Dec 30, 2026, 06:28 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Planning review | Dec 30, 2026, 06:28 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52694245241) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply in progress | Dec 30, 2026, 06:30 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52690382659) |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | Audit finished | Dec 30, 2026, 06:25 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52694251229) |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Planning review | Dec 30, 2026, 05:59 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52690721406) |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Audit finished | Dec 30, 2026, 06:30 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/52694946730) |
 
 ### Repositories
 
@@ -59,9 +59,9 @@ Last source update: Dec 30, 2026, 06:28 UTC
 
 | Repository | Status | Last audit | Missing eligible | Stale records | Protected proposed | Scan complete |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Dec 30, 2026, 00:40 UTC | 1 | 5 | 4 | yes |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Dec 30, 2026, 06:30 UTC | 1 | 0 | 4 | yes |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | clean | Dec 30, 2026, 06:25 UTC | 0 | 0 | 0 | yes |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Dec 30, 2026, 00:38 UTC | 0 | 0 | 0 | yes |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Dec 30, 2026, 06:30 UTC | 0 | 0 | 0 | yes |
 
 
 ## Action Ledger
