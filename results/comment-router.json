@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-30T15:28:50.780Z",
+  "updated_at": "2026-12-30T15:29:02.807Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:231937:8219121782:2026-12-30T11:17:25Z:re_review",
-      "comment_id": "8219121782",
-      "comment_version_key": "8219121782:2026-12-30T11:17:25Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/231937#issuecomment-8219121782",
-      "comment_created_at": "2026-12-30T11:17:25Z",
-      "comment_updated_at": "2026-12-30T11:17:25Z",
-      "comment_body_sha256": "1f73b9fdcd39a5084718ee3ed5bb9ce8746b74a4c0cbb0916cda890988dc8ced",
-      "repo": "openclaw/openclaw",
-      "issue_number": 231937,
-      "author": "Atlas-45",
-      "author_id": 193712260,
-      "author_name": null,
-      "author_association": "NONE",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "executed",
-      "processed_at": "2026-12-30T11:21:04.153Z",
-      "target": {
-        "kind": "pull_request",
-        "branch": "fix/markdown-bullets-image-values",
-        "head_sha": "f38918cccdaa9d06513f3ccb8c4b13e55476a258"
-      },
-      "actions": [
-        {
-          "action": "dispatch_clawsweeper",
-          "status": "executed",
-          "label": null,
-          "job_path": null
-        },
-        {
-          "action": "comment",
-          "status": "skipped",
-          "label": null,
-          "job_path": null
-        }
-      ]
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:236023:8219133402:2026-12-30T11:17:53Z:re_review",
       "comment_id": "8219133402",
@@ -32655,6 +32610,51 @@
         "kind": "pull_request",
         "branch": "juan/ai-224-private-upstream-to-openclawopenclaw-200420",
         "head_sha": "e45099e1ed1f052616b886151cb99d01a89aa5e9"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:216908:8225695977:2026-12-30T15:27:43Z:re_review",
+      "comment_id": "8225695977",
+      "comment_version_key": "8225695977:2026-12-30T15:27:43Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/216908#issuecomment-8225695977",
+      "comment_created_at": "2026-12-30T15:27:43Z",
+      "comment_updated_at": "2026-12-30T15:27:43Z",
+      "comment_body_sha256": "fd6cf695845228ce83d8ee95db45fbc92ad69f3149b89bbae2f3fb83aebd0592",
+      "repo": "openclaw/openclaw",
+      "issue_number": 216908,
+      "author": "mcdax",
+      "author_id": 7550903,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review both points are fixed. the check now uses its own capability, `supportsinstructions: false`, which only google live translation sets. vllm-omni keeps `supportsagentconsult: false` and gets the context now, since its bridge already sends the instructions. the handler test covers both cases. the two comments are gone",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-30T15:29:00.778Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "feat/talk-session-instructions",
+        "head_sha": "baafec43f37fea6c9fdd4493c8a5b02d4fa3a070"
       },
       "actions": [
         {
