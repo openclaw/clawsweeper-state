@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:45:00.064Z",
+  "updated_at": "2026-12-30T23:45:14.652Z",
   "commands": [
-    {
-      "idempotency_key": "comment-router:openclaw/openclaw:222589:7745208296:2026-12-15T18:18:07Z:re_review",
-      "comment_id": "7745208296",
-      "comment_version_key": "7745208296:2026-12-15T18:18:07Z",
-      "comment_url": "https://github.com/openclaw/openclaw/pull/222589#issuecomment-7745208296",
-      "comment_created_at": "2026-12-15T18:18:07Z",
-      "comment_updated_at": "2026-12-15T18:18:07Z",
-      "comment_body_sha256": "4bce0ba29a31402242cf23d8133337a05b34989cf317ce7c4bf8708a928c548e",
-      "repo": "openclaw/openclaw",
-      "issue_number": 222589,
-      "author": "LinzeShi",
-      "author_id": 143524280,
-      "author_name": null,
-      "author_association": "CONTRIBUTOR",
-      "trigger": "mention",
-      "command": "re-review",
-      "intent": "re_review",
-      "trusted_bot": false,
-      "trusted_bot_author": null,
-      "automation_source": null,
-      "repair_reason": null,
-      "expected_head_sha": null,
-      "finding_id": null,
-      "status": "skipped",
-      "processed_at": "2026-12-30T18:39:33.803Z",
-      "target": null
-    },
     {
       "idempotency_key": "comment-router:openclaw/openclaw:222589:8160663294:2026-12-28T18:46:22Z:re_review",
       "comment_id": "8160663294",
@@ -33751,6 +33724,51 @@
         "kind": "pull_request",
         "branch": "fix/native-login-warning",
         "head_sha": "605efa8ff4a48afa3667e36be9ccd4a46d23f578"
+      },
+      "actions": [
+        {
+          "action": "dispatch_clawsweeper",
+          "status": "executed",
+          "label": null,
+          "job_path": null
+        },
+        {
+          "action": "comment",
+          "status": "skipped",
+          "label": null,
+          "job_path": null
+        }
+      ]
+    },
+    {
+      "idempotency_key": "comment-router:openclaw/openclaw:236654:8238355918:2026-12-30T23:44:09Z:re_review",
+      "comment_id": "8238355918",
+      "comment_version_key": "8238355918:2026-12-30T23:44:09Z",
+      "comment_url": "https://github.com/openclaw/openclaw/pull/236654#issuecomment-8238355918",
+      "comment_created_at": "2026-12-30T23:44:09Z",
+      "comment_updated_at": "2026-12-30T23:44:09Z",
+      "comment_body_sha256": "154f636b78b6a3873241517c502104055464e4cb942f93c8ba2c771caea79889",
+      "repo": "openclaw/openclaw",
+      "issue_number": 236654,
+      "author": "Leon-SK668",
+      "author_id": 17695126,
+      "author_name": null,
+      "author_association": "CONTRIBUTOR",
+      "trigger": "mention",
+      "command": "re-review added the requested zero-mock local `createbundledstaticcatalogmodelresolver` before-and-after proof (`src/agents/embedded-agent-runner/model.static-catalog.ts`) with the bundled hugging face plugin manifest loaded (`origin: \"bundled\"`, `discovery: { huggingface: \"refreshable\" }`, `stripprefixes: [\"huggingface/\"]`) and `includeruntimediscovery: true` to the pr body (no code changes; head remains `a7505f7b9413`). looking up `huggingface/  huggingface/deepseek-ai/deepseek-r1 ` for provider `huggingface` returns `null` on base (`374c7786f259`) and resolves to the bundled `deepseek-ai/deepseek-r1` row on head (`a7505f7b9413`), while canonical and unknown-model controls remain unchanged",
+      "intent": "re_review",
+      "trusted_bot": false,
+      "trusted_bot_author": null,
+      "automation_source": null,
+      "repair_reason": null,
+      "expected_head_sha": null,
+      "finding_id": null,
+      "status": "executed",
+      "processed_at": "2026-12-30T23:45:13.392Z",
+      "target": {
+        "kind": "pull_request",
+        "branch": "leon/fix-huggingface-model-id-prefix-trim",
+        "head_sha": "a7505f7b94134f3fbc452cfe224c90e0ba9d4f55"
       },
       "actions": [
         {
