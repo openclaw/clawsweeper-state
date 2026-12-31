@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-31T12:27:28.279Z",
+  "generatedAt": "2026-12-31T18:23:42.502Z",
   "targetRepo": "openclaw/openclaw",
   "scan": {
     "complete": true,
-    "pagesScanned": 101,
-    "openItemsSeen": 10046
+    "pagesScanned": 103,
+    "openItemsSeen": 10274
   },
   "counts": {
-    "itemRecords": 10016,
-    "closedRecords": 130122,
-    "missingOpen": 30,
+    "itemRecords": 10227,
+    "closedRecords": 130440,
+    "missingOpen": 47,
     "missingEligibleOpen": 1,
     "missingMaintainerOpen": 9,
-    "missingProtectedOpen": 6,
-    "missingRecentOpen": 14,
+    "missingProtectedOpen": 5,
+    "missingRecentOpen": 32,
     "openArchived": 0,
     "staleItemRecords": 0,
     "duplicateRecords": 0,
     "protectedProposed": 4,
-    "autoCloseOpen": 196,
-    "staleReviews": 4613
+    "autoCloseOpen": 195,
+    "staleReviews": 4580
   },
   "findings": {
     "missingOpen": [
@@ -223,277 +223,539 @@
         "missingReason": "eligible"
       },
       {
-        "number": 237211,
+        "number": 237730,
         "kind": "pull_request",
-        "title": "fix(android): stop downloading chat messages the app already has",
+        "title": "fix(auto-reply): ignore inherited group thread broadcast entries",
         "labels": [
-          "docs",
+          "size: XS",
+          "P2",
+          "impact:crash-loop",
+          "rating: 🧂 unranked krab",
+          "status: 📣 needs proof"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:04:55Z",
+        "updatedAt": "2026-12-31T18:21:49Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237745,
+        "kind": "pull_request",
+        "title": "improve(android): show what is sending and stop a reply without losing queued messages",
+        "labels": [
           "app: android",
-          "app: web-ui",
-          "gateway",
           "size: M",
           "P2",
           "rating: 🧂 unranked krab",
           "merge-risk: 🚨 compatibility",
-          "merge-risk: 🚨 session-state",
-          "status: 📣 needs proof",
-          "impact:other",
-          "security-sensitive-changed",
-          "security-review-required"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:06:43Z",
-        "updatedAt": "2026-12-31T12:23:35Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 237212,
-        "kind": "pull_request",
-        "title": "docs: correct the ClawHub URL in the install policy example so allowlists match it",
-        "labels": [
-          "docs",
-          "size: XS",
-          "P2",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:06:52Z",
-        "updatedAt": "2026-12-31T12:23:50Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237214,
-        "kind": "pull_request",
-        "title": "fix: show the chat app link prompt in Notifications settings",
-        "labels": [
-          "app: web-ui",
-          "gateway",
-          "size: M",
-          "proof: sufficient",
-          "P2",
-          "rating: 🦐 gold shrimp",
           "merge-risk: 🚨 message-delivery",
           "status: ⏳ waiting on author",
           "impact:ux-friction"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:07:50Z",
-        "updatedAt": "2026-12-31T12:25:44Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:06Z",
+        "updatedAt": "2026-12-31T18:19:05Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237216,
+        "number": 237746,
         "kind": "pull_request",
-        "title": "docs: fix the nginx sign-in example so the Gateway accepts signed-in users",
+        "title": "feat: start from a checkpoint at the automatic context limit when opted in",
         "labels": [
           "docs",
           "gateway",
-          "size: XS",
+          "agents",
+          "size: M",
           "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "impact:ux-friction"
+          "impact:session-state",
+          "clawsweeper:intake:feature"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:08:39Z",
-        "updatedAt": "2026-12-31T12:24:29Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:20Z",
+        "updatedAt": "2026-12-31T18:17:02Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237219,
+        "number": 237747,
         "kind": "pull_request",
-        "title": "fix: show why the Telegram QA canary gets no reply",
+        "title": "feat(android): review, edit or discard messages that wait for the reply",
         "labels": [
-          "size: S",
-          "extensions: qa-lab",
-          "P3",
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 compatibility",
+          "merge-risk: 🚨 message-delivery",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:22Z",
+        "updatedAt": "2026-12-31T18:18:29Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237750,
+        "kind": "pull_request",
+        "title": "improve(android): hide task progress and restore it from Chat settings",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 session-state",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:01Z",
+        "updatedAt": "2026-12-31T18:19:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237752,
+        "kind": "pull_request",
+        "title": "feat: see a chat's details on Android without leaving it",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 compatibility",
+          "merge-risk: 🚨 session-state",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:32Z",
+        "updatedAt": "2026-12-31T18:19:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237754,
+        "kind": "pull_request",
+        "title": "improve(android): keep each reply easy to follow as it streams",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:35Z",
+        "updatedAt": "2026-12-31T18:19:46Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237757,
+        "kind": "pull_request",
+        "title": "fix(providers): preserve Responses sender evidence through failures",
+        "labels": [
+          "agents",
+          "size: M",
+          "P2",
+          "impact:security",
           "rating: 🦐 gold shrimp",
-          "merge-risk: 🚨 security-boundary",
           "status: ⏳ waiting on author"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:11:54Z",
-        "updatedAt": "2026-12-31T12:22:15Z",
+        "createdAt": "2026-12-31T18:10:46Z",
+        "updatedAt": "2026-12-31T18:19:35Z",
         "missingReason": "protected_label"
       },
       {
-        "number": 237220,
+        "number": 237758,
+        "kind": "pull_request",
+        "title": "improve(android): show one clear work summary in chat",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:48Z",
+        "updatedAt": "2026-12-31T18:20:34Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237760,
+        "kind": "pull_request",
+        "title": "improve(android): follow a live step in Activity",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:11:02Z",
+        "updatedAt": "2026-12-31T18:22:12Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237761,
+        "kind": "pull_request",
+        "title": "fix: keep bundled plugins on the active Git release after dev updates",
+        "labels": [
+          "commands",
+          "size: S",
+          "P2"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:11:36Z",
+        "updatedAt": "2026-12-31T18:22:35Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237762,
+        "kind": "pull_request",
+        "title": "feat: see who is viewing or typing in a shared chat on Android",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:11:47Z",
+        "updatedAt": "2026-12-31T18:22:19Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237763,
         "kind": "issue",
-        "title": "[Bug]: Fast scrolling in a long chat can leave the message area blank",
+        "title": "Android: messages from other people look like your own in a shared chat",
         "labels": [
           "P2",
-          "clawsweeper:no-new-fix-pr",
           "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
+          "issue-rating: 🦞 diamond lobster",
+          "maturity:stable",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:40Z",
+        "updatedAt": "2026-12-31T18:20:20Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237764,
+        "kind": "pull_request",
+        "title": "improve(android): identify each message by participant, chat or channel",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 compatibility",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:44Z",
+        "updatedAt": "2026-12-31T18:22:49Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237765,
+        "kind": "issue",
+        "title": "Android: delegated work is hard to follow and cannot be stopped one worker at a time",
+        "labels": [
+          "P2",
+          "clawsweeper:source-repro",
           "issue-rating: 🦞 diamond lobster",
           "impact:ux-friction"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:14:21Z",
-        "updatedAt": "2026-12-31T12:21:24Z",
+        "createdAt": "2026-12-31T18:13:53Z",
+        "updatedAt": "2026-12-31T18:19:40Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237221,
+        "number": 237766,
         "kind": "pull_request",
-        "title": "fix: keep messages visible when you scroll quickly through a long chat",
+        "title": "improve(android): retry sharing a workspace file without downloading it again",
         "labels": [
-          "app: web-ui",
+          "app: android",
           "size: S",
-          "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "proof: 📸 screenshot",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:14:37Z",
-        "updatedAt": "2026-12-31T12:25:50Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237222,
-        "kind": "pull_request",
-        "title": "fix(agents): skip earlier NO_REPLY at CLI delivery while preserving transcript text",
-        "labels": [
-          "agents",
-          "size: S",
-          "P2",
-          "impact:message-loss"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:18:22Z",
-        "updatedAt": "2026-12-31T12:19:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237223,
-        "kind": "pull_request",
-        "title": "fix: stop loading more chat history than a small model can hold",
-        "labels": [
-          "agents",
-          "size: S",
-          "P2",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:19:06Z",
-        "updatedAt": "2026-12-31T12:23:50Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237224,
-        "kind": "issue",
-        "title": "Cron \"Run now\" test fails intermittently when a database write is slow",
-        "labels": [
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:19:32Z",
-        "updatedAt": "2026-12-31T12:25:54Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237225,
-        "kind": "pull_request",
-        "title": "fix: stop a \"Run now\" test from failing when database writes are slow",
-        "labels": [
-          "size: XS",
-          "P3",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:20:16Z",
-        "updatedAt": "2026-12-31T12:24:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237226,
-        "kind": "pull_request",
-        "title": "perf(gateway): retain live session rows across clock-only list refreshes",
-        "labels": [
-          "app: web-ui",
-          "gateway",
-          "size: M",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:15Z",
-        "updatedAt": "2026-12-31T12:24:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237227,
-        "kind": "pull_request",
-        "title": "perf(sessions): drain tracked transcript changes without rescanning clean sessions",
-        "labels": [
-          "size: M",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:16Z",
-        "updatedAt": "2026-12-31T12:24:55Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237228,
-        "kind": "pull_request",
-        "title": "fix: shorter freezes when older chat messages load",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
           "P2",
           "impact:ux-friction",
           "clawsweeper:intake:bug",
           "clawsweeper:intake:needs-environment"
         ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:43Z",
-        "updatedAt": "2026-12-31T12:25:51Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:54Z",
+        "updatedAt": "2026-12-31T18:22:35Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237229,
+        "number": 237767,
         "kind": "pull_request",
-        "title": "perf(gateway): diff advancing workspace templates in the guarded source",
+        "title": "improve(android): follow delegated work and stop only the selected worker",
         "labels": [
-          "gateway",
-          "size: M",
+          "app: android",
+          "size: XL",
           "P2",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:51Z",
-        "updatedAt": "2026-12-31T12:25:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237230,
-        "kind": "pull_request",
-        "title": "fix: read PDFs that web_fetch receives as binary/octet-stream",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:bug"
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:23:32Z",
-        "updatedAt": "2026-12-31T12:26:03Z",
+        "createdAt": "2026-12-31T18:13:56Z",
+        "updatedAt": "2026-12-31T18:17:03Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237768,
+        "kind": "pull_request",
+        "title": "improve(android): edit the current goal without losing an unconfirmed change",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:14:56Z",
+        "updatedAt": "2026-12-31T18:19:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237769,
+        "kind": "pull_request",
+        "title": "feat: invite people to a chat and set their access from Android",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:15:26Z",
+        "updatedAt": "2026-12-31T18:18:08Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237770,
+        "kind": "pull_request",
+        "title": "fix: let the owner steer a subagent result turn from web chat",
+        "labels": [
+          "docs",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:15:46Z",
+        "updatedAt": "2026-12-31T18:20:01Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237771,
+        "kind": "pull_request",
+        "title": "fix: keep status diagnostic retries on the selected gateway",
+        "labels": [
+          "cli",
+          "commands",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:16:10Z",
+        "updatedAt": "2026-12-31T18:17:13Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237772,
+        "kind": "pull_request",
+        "title": "feat: see and stop the device a chat runs on from Android",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:18:23Z",
+        "updatedAt": "2026-12-31T18:20:50Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237773,
+        "kind": "issue",
+        "title": "Bare openclaw models auth order exits 1 and prints help to stderr",
+        "labels": [
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:18:37Z",
+        "updatedAt": "2026-12-31T18:21:15Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237774,
+        "kind": "pull_request",
+        "title": "fix(cli): show help successfully for bare openclaw models auth order",
+        "labels": [
+          "cli",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:18:58Z",
+        "updatedAt": "2026-12-31T18:20:05Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237775,
+        "kind": "pull_request",
+        "title": "improve(android): send a suggestion to the owner without granting approval rights",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:19:21Z",
+        "updatedAt": "2026-12-31T18:22:28Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237776,
+        "kind": "pull_request",
+        "title": "fix: restore main-chat unread dots in Show all",
+        "labels": [
+          "app: web-ui",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-31T18:20:41Z",
+        "updatedAt": "2026-12-31T18:22:11Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237777,
+        "kind": "pull_request",
+        "title": "improve(android): find an automation and inspect its schedule and current state",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:20:53Z",
+        "updatedAt": "2026-12-31T18:22:48Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237778,
+        "kind": "pull_request",
+        "title": "improve(android): pause, resume or run the selected automation and check its result",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:20:57Z",
+        "updatedAt": "2026-12-31T18:22:07Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237779,
+        "kind": "pull_request",
+        "title": "improve(android): distinguish run outcomes from delivery failures in automation history",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:00Z",
+        "updatedAt": "2026-12-31T18:22:42Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237780,
+        "kind": "pull_request",
+        "title": "fix: make chat search find everything without false incomplete warnings",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "gateway",
+          "agents",
+          "size: XL",
+          "P2"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-31T18:21:36Z",
+        "updatedAt": "2026-12-31T18:22:44Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237781,
+        "kind": "pull_request",
+        "title": "improve(android): edit a schedule or command trigger without losing unsaved changes",
+        "labels": [
+          "app: android",
+          "size: XL"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:43Z",
+        "updatedAt": "2026-12-31T18:22:03Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237782,
+        "kind": "pull_request",
+        "title": "feat(android): create an automation from a schedule or an editable example",
+        "labels": [
+          "app: android",
+          "size: L"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:47Z",
+        "updatedAt": "2026-12-31T18:22:00Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237783,
+        "kind": "pull_request",
+        "title": "improve(android): confirm the exact automation to delete",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "impact:data-loss",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:50Z",
+        "updatedAt": "2026-12-31T18:22:54Z",
         "missingReason": "recently_created"
       }
     ],
@@ -702,279 +964,541 @@
         "missingReason": "protected_label"
       },
       {
-        "number": 237211,
+        "number": 237757,
         "kind": "pull_request",
-        "title": "fix(android): stop downloading chat messages the app already has",
+        "title": "fix(providers): preserve Responses sender evidence through failures",
         "labels": [
-          "docs",
-          "app: android",
-          "app: web-ui",
-          "gateway",
+          "agents",
           "size: M",
           "P2",
-          "rating: 🧂 unranked krab",
-          "merge-risk: 🚨 compatibility",
-          "merge-risk: 🚨 session-state",
-          "status: 📣 needs proof",
-          "impact:other",
-          "security-sensitive-changed",
-          "security-review-required"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:06:43Z",
-        "updatedAt": "2026-12-31T12:23:35Z",
-        "missingReason": "protected_label"
-      },
-      {
-        "number": 237219,
-        "kind": "pull_request",
-        "title": "fix: show why the Telegram QA canary gets no reply",
-        "labels": [
-          "size: S",
-          "extensions: qa-lab",
-          "P3",
+          "impact:security",
           "rating: 🦐 gold shrimp",
-          "merge-risk: 🚨 security-boundary",
           "status: ⏳ waiting on author"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:11:54Z",
-        "updatedAt": "2026-12-31T12:22:15Z",
+        "createdAt": "2026-12-31T18:10:46Z",
+        "updatedAt": "2026-12-31T18:19:35Z",
         "missingReason": "protected_label"
       }
     ],
     "missingRecentOpen": [
       {
-        "number": 237212,
+        "number": 237730,
         "kind": "pull_request",
-        "title": "docs: correct the ClawHub URL in the install policy example so allowlists match it",
+        "title": "fix(auto-reply): ignore inherited group thread broadcast entries",
         "labels": [
-          "docs",
           "size: XS",
           "P2",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
+          "impact:crash-loop",
+          "rating: 🧂 unranked krab",
+          "status: 📣 needs proof"
         ],
         "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:06:52Z",
-        "updatedAt": "2026-12-31T12:23:50Z",
+        "createdAt": "2026-12-31T18:04:55Z",
+        "updatedAt": "2026-12-31T18:21:49Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237214,
+        "number": 237745,
         "kind": "pull_request",
-        "title": "fix: show the chat app link prompt in Notifications settings",
+        "title": "improve(android): show what is sending and stop a reply without losing queued messages",
         "labels": [
-          "app: web-ui",
-          "gateway",
+          "app: android",
           "size: M",
-          "proof: sufficient",
           "P2",
-          "rating: 🦐 gold shrimp",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 compatibility",
           "merge-risk: 🚨 message-delivery",
           "status: ⏳ waiting on author",
           "impact:ux-friction"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:07:50Z",
-        "updatedAt": "2026-12-31T12:25:44Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:06Z",
+        "updatedAt": "2026-12-31T18:19:05Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237216,
+        "number": 237746,
         "kind": "pull_request",
-        "title": "docs: fix the nginx sign-in example so the Gateway accepts signed-in users",
+        "title": "feat: start from a checkpoint at the automatic context limit when opted in",
         "labels": [
           "docs",
           "gateway",
-          "size: XS",
+          "agents",
+          "size: M",
           "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "impact:ux-friction"
+          "impact:session-state",
+          "clawsweeper:intake:feature"
         ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:08:39Z",
-        "updatedAt": "2026-12-31T12:24:29Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:20Z",
+        "updatedAt": "2026-12-31T18:17:02Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237220,
+        "number": 237747,
+        "kind": "pull_request",
+        "title": "feat(android): review, edit or discard messages that wait for the reply",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:message-loss",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 compatibility",
+          "merge-risk: 🚨 message-delivery",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:09:22Z",
+        "updatedAt": "2026-12-31T18:18:29Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237750,
+        "kind": "pull_request",
+        "title": "improve(android): hide task progress and restore it from Chat settings",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 session-state",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:01Z",
+        "updatedAt": "2026-12-31T18:19:22Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237752,
+        "kind": "pull_request",
+        "title": "feat: see a chat's details on Android without leaving it",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "merge-risk: 🚨 compatibility",
+          "merge-risk: 🚨 session-state",
+          "status: ⏳ waiting on author",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:32Z",
+        "updatedAt": "2026-12-31T18:19:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237754,
+        "kind": "pull_request",
+        "title": "improve(android): keep each reply easy to follow as it streams",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:35Z",
+        "updatedAt": "2026-12-31T18:19:46Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237758,
+        "kind": "pull_request",
+        "title": "improve(android): show one clear work summary in chat",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "rating: 🦪 silver shellfish",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:10:48Z",
+        "updatedAt": "2026-12-31T18:20:34Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237760,
+        "kind": "pull_request",
+        "title": "improve(android): follow a live step in Activity",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:11:02Z",
+        "updatedAt": "2026-12-31T18:22:12Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237761,
+        "kind": "pull_request",
+        "title": "fix: keep bundled plugins on the active Git release after dev updates",
+        "labels": [
+          "commands",
+          "size: S",
+          "P2"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:11:36Z",
+        "updatedAt": "2026-12-31T18:22:35Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237762,
+        "kind": "pull_request",
+        "title": "feat: see who is viewing or typing in a shared chat on Android",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:11:47Z",
+        "updatedAt": "2026-12-31T18:22:19Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237763,
         "kind": "issue",
-        "title": "[Bug]: Fast scrolling in a long chat can leave the message area blank",
+        "title": "Android: messages from other people look like your own in a shared chat",
         "labels": [
           "P2",
-          "clawsweeper:no-new-fix-pr",
           "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
+          "issue-rating: 🦞 diamond lobster",
+          "maturity:stable",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:40Z",
+        "updatedAt": "2026-12-31T18:20:20Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237764,
+        "kind": "pull_request",
+        "title": "improve(android): identify each message by participant, chat or channel",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "rating: 🧂 unranked krab",
+          "merge-risk: 🚨 compatibility",
+          "status: ⏳ waiting on author",
+          "merge-risk: 🚨 other",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:44Z",
+        "updatedAt": "2026-12-31T18:22:49Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237765,
+        "kind": "issue",
+        "title": "Android: delegated work is hard to follow and cannot be stopped one worker at a time",
+        "labels": [
+          "P2",
+          "clawsweeper:source-repro",
           "issue-rating: 🦞 diamond lobster",
           "impact:ux-friction"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:14:21Z",
-        "updatedAt": "2026-12-31T12:21:24Z",
+        "createdAt": "2026-12-31T18:13:53Z",
+        "updatedAt": "2026-12-31T18:19:40Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237221,
+        "number": 237766,
         "kind": "pull_request",
-        "title": "fix: keep messages visible when you scroll quickly through a long chat",
+        "title": "improve(android): retry sharing a workspace file without downloading it again",
         "labels": [
-          "app: web-ui",
+          "app: android",
           "size: S",
-          "P2",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look",
-          "proof: 📸 screenshot",
-          "impact:ux-friction"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:14:37Z",
-        "updatedAt": "2026-12-31T12:25:50Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237222,
-        "kind": "pull_request",
-        "title": "fix(agents): skip earlier NO_REPLY at CLI delivery while preserving transcript text",
-        "labels": [
-          "agents",
-          "size: S",
-          "P2",
-          "impact:message-loss"
-        ],
-        "authorAssociation": "CONTRIBUTOR",
-        "createdAt": "2026-12-31T12:18:22Z",
-        "updatedAt": "2026-12-31T12:19:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237223,
-        "kind": "pull_request",
-        "title": "fix: stop loading more chat history than a small model can hold",
-        "labels": [
-          "agents",
-          "size: S",
-          "P2",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:19:06Z",
-        "updatedAt": "2026-12-31T12:23:50Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237224,
-        "kind": "issue",
-        "title": "Cron \"Run now\" test fails intermittently when a database write is slow",
-        "labels": [
-          "P3",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:19:32Z",
-        "updatedAt": "2026-12-31T12:25:54Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237225,
-        "kind": "pull_request",
-        "title": "fix: stop a \"Run now\" test from failing when database writes are slow",
-        "labels": [
-          "size: XS",
-          "P3",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:20:16Z",
-        "updatedAt": "2026-12-31T12:24:37Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237226,
-        "kind": "pull_request",
-        "title": "perf(gateway): retain live session rows across clock-only list refreshes",
-        "labels": [
-          "app: web-ui",
-          "gateway",
-          "size: M",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:15Z",
-        "updatedAt": "2026-12-31T12:24:59Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237227,
-        "kind": "pull_request",
-        "title": "perf(sessions): drain tracked transcript changes without rescanning clean sessions",
-        "labels": [
-          "size: M",
-          "P2",
-          "impact:other",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:16Z",
-        "updatedAt": "2026-12-31T12:24:55Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237228,
-        "kind": "pull_request",
-        "title": "fix: shorter freezes when older chat messages load",
-        "labels": [
-          "app: web-ui",
-          "size: XS",
           "P2",
           "impact:ux-friction",
           "clawsweeper:intake:bug",
           "clawsweeper:intake:needs-environment"
         ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:43Z",
-        "updatedAt": "2026-12-31T12:25:51Z",
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:13:54Z",
+        "updatedAt": "2026-12-31T18:22:35Z",
         "missingReason": "recently_created"
       },
       {
-        "number": 237229,
+        "number": 237767,
         "kind": "pull_request",
-        "title": "perf(gateway): diff advancing workspace templates in the guarded source",
+        "title": "improve(android): follow delegated work and stop only the selected worker",
         "labels": [
-          "gateway",
-          "size: M",
+          "app: android",
+          "size: XL",
           "P2",
-          "clawsweeper:intake:bug",
-          "clawsweeper:intake:needs-environment"
-        ],
-        "authorAssociation": "COLLABORATOR",
-        "createdAt": "2026-12-31T12:22:51Z",
-        "updatedAt": "2026-12-31T12:25:52Z",
-        "missingReason": "recently_created"
-      },
-      {
-        "number": 237230,
-        "kind": "pull_request",
-        "title": "fix: read PDFs that web_fetch receives as binary/octet-stream",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P2",
-          "clawsweeper:intake:bug"
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
         ],
         "authorAssociation": "MEMBER",
-        "createdAt": "2026-12-31T12:23:32Z",
-        "updatedAt": "2026-12-31T12:26:03Z",
+        "createdAt": "2026-12-31T18:13:56Z",
+        "updatedAt": "2026-12-31T18:17:03Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237768,
+        "kind": "pull_request",
+        "title": "improve(android): edit the current goal without losing an unconfirmed change",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:14:56Z",
+        "updatedAt": "2026-12-31T18:19:47Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237769,
+        "kind": "pull_request",
+        "title": "feat: invite people to a chat and set their access from Android",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:15:26Z",
+        "updatedAt": "2026-12-31T18:18:08Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237770,
+        "kind": "pull_request",
+        "title": "fix: let the owner steer a subagent result turn from web chat",
+        "labels": [
+          "docs",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:15:46Z",
+        "updatedAt": "2026-12-31T18:20:01Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237771,
+        "kind": "pull_request",
+        "title": "fix: keep status diagnostic retries on the selected gateway",
+        "labels": [
+          "cli",
+          "commands",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:16:10Z",
+        "updatedAt": "2026-12-31T18:17:13Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237772,
+        "kind": "pull_request",
+        "title": "feat: see and stop the device a chat runs on from Android",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:18:23Z",
+        "updatedAt": "2026-12-31T18:20:50Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237773,
+        "kind": "issue",
+        "title": "Bare openclaw models auth order exits 1 and prints help to stderr",
+        "labels": [
+          "clawsweeper:intake:bug"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:18:37Z",
+        "updatedAt": "2026-12-31T18:21:15Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237774,
+        "kind": "pull_request",
+        "title": "fix(cli): show help successfully for bare openclaw models auth order",
+        "labels": [
+          "cli",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "CONTRIBUTOR",
+        "createdAt": "2026-12-31T18:18:58Z",
+        "updatedAt": "2026-12-31T18:20:05Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237775,
+        "kind": "pull_request",
+        "title": "improve(android): send a suggestion to the owner without granting approval rights",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction",
+          "clawsweeper:intake:feature"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:19:21Z",
+        "updatedAt": "2026-12-31T18:22:28Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237776,
+        "kind": "pull_request",
+        "title": "fix: restore main-chat unread dots in Show all",
+        "labels": [
+          "app: web-ui",
+          "size: S",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-31T18:20:41Z",
+        "updatedAt": "2026-12-31T18:22:11Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237777,
+        "kind": "pull_request",
+        "title": "improve(android): find an automation and inspect its schedule and current state",
+        "labels": [
+          "app: android",
+          "size: XL",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:20:53Z",
+        "updatedAt": "2026-12-31T18:22:48Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237778,
+        "kind": "pull_request",
+        "title": "improve(android): pause, resume or run the selected automation and check its result",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:20:57Z",
+        "updatedAt": "2026-12-31T18:22:07Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237779,
+        "kind": "pull_request",
+        "title": "improve(android): distinguish run outcomes from delivery failures in automation history",
+        "labels": [
+          "app: android",
+          "size: L",
+          "P2",
+          "impact:session-state",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:00Z",
+        "updatedAt": "2026-12-31T18:22:42Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237780,
+        "kind": "pull_request",
+        "title": "fix: make chat search find everything without false incomplete warnings",
+        "labels": [
+          "docs",
+          "app: web-ui",
+          "gateway",
+          "agents",
+          "size: XL",
+          "P2"
+        ],
+        "authorAssociation": "COLLABORATOR",
+        "createdAt": "2026-12-31T18:21:36Z",
+        "updatedAt": "2026-12-31T18:22:44Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237781,
+        "kind": "pull_request",
+        "title": "improve(android): edit a schedule or command trigger without losing unsaved changes",
+        "labels": [
+          "app: android",
+          "size: XL"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:43Z",
+        "updatedAt": "2026-12-31T18:22:03Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237782,
+        "kind": "pull_request",
+        "title": "feat(android): create an automation from a schedule or an editable example",
+        "labels": [
+          "app: android",
+          "size: L"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:47Z",
+        "updatedAt": "2026-12-31T18:22:00Z",
+        "missingReason": "recently_created"
+      },
+      {
+        "number": 237783,
+        "kind": "pull_request",
+        "title": "improve(android): confirm the exact automation to delete",
+        "labels": [
+          "app: android",
+          "size: M",
+          "P2",
+          "impact:data-loss",
+          "impact:ux-friction"
+        ],
+        "authorAssociation": "MEMBER",
+        "createdAt": "2026-12-31T18:21:50Z",
+        "updatedAt": "2026-12-31T18:22:54Z",
         "missingReason": "recently_created"
       }
     ],
@@ -1920,32 +2444,6 @@
         "updatedAt": "2026-12-20T07:37:09Z"
       },
       {
-        "number": 160325,
-        "kind": "pull_request",
-        "title": "fix(agents): keep a finished Claude turn that outgrew its stream budget, and stop child text leaking into the parent reply",
-        "labels": [
-          "docs",
-          "gateway",
-          "scripts",
-          "agents",
-          "size: XL",
-          "P1",
-          "merge-risk: 🚨 message-delivery",
-          "proof: telegram-e2e",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "author_pr_budget_exceeded",
-        "confidence": "high",
-        "reviewedAt": "2026-11-14T00:18:15.508Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/160325.md",
-        "updatedAt": "2026-12-27T07:15:43Z"
-      },
-      {
         "number": 161249,
         "kind": "issue",
         "title": "[Feature]:Per-channel tool rights table (allow / ask / off), switchable from the chat – available as a plugin",
@@ -2671,7 +3169,7 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/191580.md",
-        "updatedAt": "2026-12-30T08:52:14Z"
+        "updatedAt": "2026-12-31T13:27:13Z"
       },
       {
         "number": 191738,
@@ -24016,31 +24514,6 @@
         "itemPath": "records/openclaw-openclaw/items/160237.md"
       },
       {
-        "number": 160325,
-        "kind": "pull_request",
-        "title": "fix(agents): keep a finished Claude turn that outgrew its stream budget, and stop child text leaking into the parent reply",
-        "labels": [
-          "docs",
-          "gateway",
-          "scripts",
-          "agents",
-          "size: XL",
-          "P1",
-          "merge-risk: 🚨 message-delivery",
-          "proof: telegram-e2e",
-          "rating: 🧂 unranked krab",
-          "status: 📣 needs proof"
-        ],
-        "action": "skipped_changed_since_review",
-        "decision": "close",
-        "closeReason": "author_pr_budget_exceeded",
-        "confidence": "high",
-        "reviewedAt": "2026-11-14T00:18:15.508Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/160325.md"
-      },
-      {
         "number": 160343,
         "kind": "issue",
         "title": "Redaction masks non-secret env/code references (corrupting source) and has no exemption list",
@@ -24128,28 +24601,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/160364.md"
-      },
-      {
-        "number": 160383,
-        "kind": "issue",
-        "title": "test: focused Doctor cold start compiles workers inside a timed case",
-        "labels": [
-          "P2",
-          "impact:other",
-          "no-stale",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-09-28T10:59:52.466Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/160383.md"
       },
       {
         "number": 160501,
@@ -33627,27 +34078,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/169232.md"
-      },
-      {
-        "number": 169233,
-        "kind": "pull_request",
-        "title": "fix(discord): prevent shutdown failure after hot plugin updates",
-        "labels": [
-          "channel: discord",
-          "size: M",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-11T18:06:33.772Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/169233.md"
       },
       {
         "number": 169242,
@@ -44247,29 +44677,6 @@
         "itemPath": "records/openclaw-openclaw/items/186637.md"
       },
       {
-        "number": 186638,
-        "kind": "issue",
-        "title": "Pre-compaction memory flush on the session-maintenance path is always recorded `untrusted` and downgrades the shared daily note for the rest of the day",
-        "labels": [
-          "P2",
-          "impact:security",
-          "impact:session-state",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:needs-product-decision",
-          "clawsweeper:needs-security-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-10-28T08:14:10.223Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/186638.md"
-      },
-      {
         "number": 186661,
         "kind": "issue",
         "title": "Codex harness: before_agent_finalize never runs for sub-agents (restricted turns drop the native hook relay), so plugin finalize policies are silently bypassed",
@@ -52480,49 +52887,6 @@
         "itemPath": "records/openclaw-openclaw/items/194962.md"
       },
       {
-        "number": 194963,
-        "kind": "issue",
-        "title": "[Bug]: Failed Muse activity recovery silently omits tools and reports replay safety",
-        "labels": [
-          "no-stale",
-          "P2",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:source-repro",
-          "impact:session-state",
-          "issue-rating: 🦞 diamond lobster"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-08T02:36:23.667Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/194963.md"
-      },
-      {
-        "number": 194984,
-        "kind": "pull_request",
-        "title": "fix(muse): warn when failed activity recovery omits tools",
-        "labels": [
-          "size: L",
-          "plugin: muse",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look",
-          "P2"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-08T15:18:40.492Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/194984.md"
-      },
-      {
         "number": 195007,
         "kind": "issue",
         "title": "Matrix: commands.ownerAllowFrom in the documented \\\"matrix:user:@user:server\\\" form matches nobody and silently blocks /acp for everyone",
@@ -52628,30 +52992,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/195051.md"
-      },
-      {
-        "number": 195066,
-        "kind": "issue",
-        "title": "[Bug]: ordinary message tool drops accepted message IDs from partial-delivery errors",
-        "labels": [
-          "no-stale",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P2",
-          "impact:message-loss",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-08T06:32:09.490Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195066.md"
       },
       {
         "number": 195069,
@@ -53546,28 +53886,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/195533.md"
-      },
-      {
-        "number": 195534,
-        "kind": "issue",
-        "title": "Agents: host seeds are not bounded by the model window when no budget is set",
-        "labels": [
-          "no-stale",
-          "P2",
-          "clawsweeper:fix-shape-clear",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:source-repro",
-          "impact:session-state",
-          "issue-rating: 🦞 diamond lobster"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-09T02:41:41.351Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/195534.md"
       },
       {
         "number": 195540,
@@ -55175,28 +55493,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/196515.md"
-      },
-      {
-        "number": 196529,
-        "kind": "pull_request",
-        "title": "docs: use exact scope keys in sandbox recreation help",
-        "labels": [
-          "cli",
-          "docker",
-          "size: XS",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look",
-          "P3"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-10T10:32:05.402Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/196529.md"
       },
       {
         "number": 196545,
@@ -57699,26 +57995,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/198625.md"
-      },
-      {
-        "number": 198630,
-        "kind": "pull_request",
-        "title": "docs: add Outrun provider guide",
-        "labels": [
-          "docs",
-          "size: XS",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look",
-          "P3"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-14T04:05:37.731Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/198630.md"
       },
       {
         "number": 198633,
@@ -72254,26 +72530,6 @@
         "itemPath": "records/openclaw-openclaw/items/208790.md"
       },
       {
-        "number": 208813,
-        "kind": "pull_request",
-        "title": "chore: trim routine UI presentation test samples",
-        "labels": [
-          "app: web-ui",
-          "size: L",
-          "P2",
-          "rating: 🦪 silver shellfish",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-11-30T05:08:05.442Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/208813.md"
-      },
-      {
         "number": 208843,
         "kind": "issue",
         "title": "main: mock-isolation ratchet fails on channel-settings-presentation.transport.node.test.tsx:25 (#208738)",
@@ -75973,27 +76229,6 @@
         "itemPath": "records/openclaw-openclaw/items/229566.md"
       },
       {
-        "number": 229568,
-        "kind": "pull_request",
-        "title": "perf(agents): skip a second read when fork history cannot fit",
-        "labels": [
-          "agents",
-          "size: S",
-          "P2",
-          "impact:other",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-21T14:54:06.422Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/229568.md"
-      },
-      {
         "number": 229608,
         "kind": "issue",
         "title": "[Bug]: X work origin guidance includes the author and post URL but omits the stored sender tier",
@@ -76813,26 +77048,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/229888.md"
-      },
-      {
-        "number": 229889,
-        "kind": "pull_request",
-        "title": "fix: avoid starting a second idle SQLite checkpoint during a stall",
-        "labels": [
-          "size: M",
-          "P2",
-          "impact:other",
-          "rating: 🦐 gold shrimp",
-          "status: ⏳ waiting on author"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-21T23:54:11.214Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/229889.md"
       },
       {
         "number": 229890,
@@ -78348,26 +78563,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/230262.md"
-      },
-      {
-        "number": 230266,
-        "kind": "pull_request",
-        "title": "improve: use less memory when reading long chat histories",
-        "labels": [
-          "scripts",
-          "size: S",
-          "P2",
-          "rating: 🦐 gold shrimp",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-22T10:11:30.609Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/230266.md"
       },
       {
         "number": 230268,
@@ -81449,28 +81644,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/231039.md"
-      },
-      {
-        "number": 231041,
-        "kind": "issue",
-        "title": "A rate limit after a finished tool skips your healthy second account",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:auth-provider",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-23T06:35:55.806Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/231041.md"
       },
       {
         "number": 231042,
@@ -85911,28 +86084,6 @@
         "itemPath": "records/openclaw-openclaw/items/231934.md"
       },
       {
-        "number": 231935,
-        "kind": "pull_request",
-        "title": "fix: keep nested model settings when merging provider models by ID",
-        "labels": [
-          "cli",
-          "size: S",
-          "P2",
-          "impact:data-loss",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-24T12:11:40.982Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/231935.md"
-      },
-      {
         "number": 231939,
         "kind": "pull_request",
         "title": "fix: show the correct tool output and status in exported conversations",
@@ -90093,28 +90244,6 @@
         "itemPath": "records/openclaw-openclaw/items/232613.md"
       },
       {
-        "number": 232621,
-        "kind": "issue",
-        "title": "[Bug]: A2A task loses the final answer when the agent waits for a background command with sessions_yield",
-        "labels": [
-          "no-stale",
-          "P1",
-          "impact:message-loss",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-25T07:51:31.701Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/232621.md"
-      },
-      {
         "number": 232628,
         "kind": "pull_request",
         "title": "fix: recover full saved user messages before copying",
@@ -91107,28 +91236,6 @@
         "itemPath": "records/openclaw-openclaw/items/232753.md"
       },
       {
-        "number": 232754,
-        "kind": "pull_request",
-        "title": "fix: wake the parent agent when its helper finishes, even while the helper's memory is being saved",
-        "labels": [
-          "agents",
-          "size: XS",
-          "P2",
-          "impact:session-state",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-25T12:22:30.692Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/232754.md"
-      },
-      {
         "number": 232779,
         "kind": "pull_request",
         "title": "fix: show plain text instead of raw Markdown in Android reply notifications",
@@ -91237,28 +91344,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/232799.md"
-      },
-      {
-        "number": 232800,
-        "kind": "issue",
-        "title": "[Bug]: Slack: from your second message on, every thread with the agent has the same internal name",
-        "labels": [
-          "no-stale",
-          "P2",
-          "impact:ux-friction",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:queueable-fix",
-          "clawsweeper:fix-shape-clear"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-25T13:13:43.516Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/232800.md"
       },
       {
         "number": 232805,
@@ -91581,29 +91666,6 @@
         "itemPath": "records/openclaw-openclaw/items/232854.md"
       },
       {
-        "number": 232857,
-        "kind": "pull_request",
-        "title": "fix(slack): omit titles from channel-thread status updates",
-        "labels": [
-          "channel: slack",
-          "size: XS",
-          "P2",
-          "impact:session-state",
-          "proof: sufficient",
-          "proof: 📸 screenshot",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T16:34:23.119Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/232857.md"
-      },
-      {
         "number": 232858,
         "kind": "issue",
         "title": "Update failure: package-update (2026.11.1)",
@@ -91621,27 +91683,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/232858.md"
-      },
-      {
-        "number": 232861,
-        "kind": "pull_request",
-        "title": "fix(cron): admit and run agent-less jobs as the owner the scheduler resolves",
-        "labels": [
-          "size: XS",
-          "P2",
-          "impact:session-state",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-25T20:27:02.267Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/232861.md"
       },
       {
         "number": 232865,
@@ -93880,71 +93921,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/233246.md"
-      },
-      {
-        "number": 233251,
-        "kind": "pull_request",
-        "title": "improve: open large Skill Library files and chat attachments faster",
-        "labels": [
-          "app: web-ui",
-          "scripts",
-          "size: L",
-          "P3",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T07:50:05.449Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/233251.md"
-      },
-      {
-        "number": 233258,
-        "kind": "pull_request",
-        "title": "improve: open groups of settings faster with fewer temporary allocations",
-        "labels": [
-          "scripts",
-          "size: L",
-          "P3",
-          "proof: sufficient",
-          "rating: 🐚 platinum hermit",
-          "status: ⏳ waiting on author",
-          "merge-risk: 🚨 other"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T16:35:28.492Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/233258.md"
-      },
-      {
-        "number": 233259,
-        "kind": "pull_request",
-        "title": "improve: speed up memory search for keyword matches",
-        "labels": [
-          "extensions: memory-core",
-          "size: XS",
-          "P2",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-26T07:21:02.788Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/233259.md"
       },
       {
         "number": 233279,
@@ -98378,55 +98354,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/234016.md"
-      },
-      {
-        "number": 234024,
-        "kind": "issue",
-        "title": "[Bug]: sessions.list rewrites an unknown agent id to another configured agent",
-        "labels": [
-          "clawsweeper:no-new-fix-pr",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "issue-rating: 🦞 diamond lobster",
-          "P2",
-          "impact:session-state",
-          "maturity:stable",
-          "clawsweeper:needs-security-review"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T07:11:27.854Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/234024.md"
-      },
-      {
-        "number": 234025,
-        "kind": "pull_request",
-        "title": "fix(sessions): reject agent ids that normalize to another agent",
-        "labels": [
-          "gateway",
-          "agents",
-          "size: L",
-          "extensions: codex",
-          "P1",
-          "impact:security",
-          "security-sensitive-changed",
-          "security-review-required",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: ⏳ waiting on maintainer"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T09:50:20.008Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/234025.md"
       },
       {
         "number": 234036,
@@ -103432,25 +103359,6 @@
         "itemPath": "records/openclaw-openclaw/items/234847.md"
       },
       {
-        "number": 234850,
-        "kind": "pull_request",
-        "title": "fix(android): keep your place while replies stream and finish",
-        "labels": [
-          "app: android",
-          "size: L",
-          "P2",
-          "impact:other"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-28T23:36:29.594Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/234850.md"
-      },
-      {
         "number": 234852,
         "kind": "issue",
         "title": "CLI: infer tts providers --gateway treats malformed Gateway replies as an empty provider list",
@@ -103835,28 +103743,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/234956.md"
-      },
-      {
-        "number": 234959,
-        "kind": "pull_request",
-        "title": "fix: keep chats working with restricted Deep Research actions",
-        "labels": [
-          "size: S",
-          "P2",
-          "impact:ux-friction",
-          "extensions: deep-research",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-28T20:55:31.353Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/234959.md"
       },
       {
         "number": 234965,
@@ -105218,27 +105104,6 @@
         "itemPath": "records/openclaw-openclaw/items/235255.md"
       },
       {
-        "number": 235256,
-        "kind": "issue",
-        "title": "[Bug]: openclaw id reset without --yes on non-interactive stdin prints the prompt then fails with a generic CLI error",
-        "labels": [
-          "clawsweeper:source-repro",
-          "issue-rating: 🦞 diamond lobster",
-          "P2",
-          "impact:ux-friction",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T06:42:06.301Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/235256.md"
-      },
-      {
         "number": 235259,
         "kind": "issue",
         "title": "[Bug]: When a model provider's address cannot be reached, the error sends you to `openclaw logs`, but the log names neither the address nor the reason",
@@ -105690,28 +105555,6 @@
         "itemPath": "records/openclaw-openclaw/items/235321.md"
       },
       {
-        "number": 235322,
-        "kind": "pull_request",
-        "title": "fix(cli): keep piped id reset confirmation and guide retry on EOF",
-        "labels": [
-          "cli",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T06:52:31.799Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/235322.md"
-      },
-      {
         "number": 235326,
         "kind": "pull_request",
         "title": "fix: stop the edit tool from editing the wrong line when a match is tab-delimited",
@@ -105733,50 +105576,6 @@
         "itemPath": "records/openclaw-openclaw/items/235326.md"
       },
       {
-        "number": 235332,
-        "kind": "issue",
-        "title": "[Bug]: unauthorized SIGUSR2 restart hint drops the selected profile from the recovery command",
-        "labels": [
-          "P2",
-          "impact:ux-friction",
-          "maturity:stable",
-          "issue-rating: 🦞 diamond lobster",
-          "clawsweeper:source-repro",
-          "clawsweeper:linked-pr-open",
-          "clawsweeper:no-new-fix-pr"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T05:09:41.197Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/235332.md"
-      },
-      {
-        "number": 235333,
-        "kind": "pull_request",
-        "title": "fix(gateway): keep the selected profile in the unauthorized SIGUSR2 restart hint",
-        "labels": [
-          "cli",
-          "size: XS",
-          "P2",
-          "impact:ux-friction",
-          "proof: sufficient",
-          "rating: 🦞 diamond lobster",
-          "status: 👀 ready for maintainer look"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T05:21:48.203Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/235333.md"
-      },
-      {
         "number": 235334,
         "kind": "issue",
         "title": "ChatGPT can stay blocked for days after quota returns",
@@ -105796,27 +105595,6 @@
         "reviewStatus": "stale_reopened",
         "currentState": "open",
         "itemPath": "records/openclaw-openclaw/items/235334.md"
-      },
-      {
-        "number": 235337,
-        "kind": "pull_request",
-        "title": "fix: open Control UI chat links directly for Tailscale Serve sign-ins",
-        "labels": [
-          "app: web-ui",
-          "gateway",
-          "size: XS",
-          "P2",
-          "rating: 🦪 silver shellfish",
-          "status: 📣 needs proof"
-        ],
-        "action": "kept_open",
-        "decision": "keep_open",
-        "closeReason": "none",
-        "confidence": "high",
-        "reviewedAt": "2026-12-29T08:55:21.857Z",
-        "reviewStatus": "stale_reopened",
-        "currentState": "open",
-        "itemPath": "records/openclaw-openclaw/items/235337.md"
       },
       {
         "number": 235339,
