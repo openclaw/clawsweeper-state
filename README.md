@@ -22,7 +22,7 @@ Last source update: Dec 31, 2026, 18:23 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Planning review | Dec 31, 2026, 18:23 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53015389596) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Audit finished | Dec 31, 2026, 18:23 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53015320573) |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply idle | Dec 31, 2026, 18:19 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53015230782) |
 | [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Audit finished | Dec 31, 2026, 18:23 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53016190590) |
 
@@ -59,7 +59,7 @@ Last source update: Dec 31, 2026, 18:23 UTC
 
 | Repository | Status | Last audit | Missing eligible | Stale records | Protected proposed | Scan complete |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Dec 31, 2026, 12:27 UTC | 1 | 0 | 4 | yes |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Dec 31, 2026, 18:23 UTC | 1 | 0 | 4 | yes |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | clean | Dec 31, 2026, 18:18 UTC | 0 | 0 | 0 | yes |
 | [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Dec 31, 2026, 18:23 UTC | 0 | 0 | 0 | yes |
 
