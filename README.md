@@ -4,7 +4,7 @@ Generated from the durable state branch for [openclaw/clawsweeper](https://githu
 
 ## Sweep Dashboard
 
-Last source update: Jan 1, 2027, 18:18 UTC
+Last source update: Jan 1, 2027, 18:24 UTC
 
 ### Fleet
 
@@ -22,9 +22,9 @@ Last source update: Jan 1, 2027, 18:18 UTC
 
 | Repository | State | Updated | Run |
 | --- | --- | --- | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Apply in progress | Jan 1, 2027, 18:11 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53174705610) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Audit finished | Jan 1, 2027, 18:24 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53179105676) |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | Apply idle | Jan 1, 2027, 18:18 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53179030891) |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Planning review | Jan 1, 2027, 16:58 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53169393463) |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | Audit finished | Jan 1, 2027, 18:23 UTC | [run](https://github.com/openclaw/clawsweeper/actions/runs/53179844112) |
 
 ### Repositories
 
@@ -59,9 +59,9 @@ Last source update: Jan 1, 2027, 18:18 UTC
 
 | Repository | Status | Last audit | Missing eligible | Stale records | Protected proposed | Scan complete |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Jan 1, 2027, 12:27 UTC | 1 | 0 | 4 | yes |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | protected proposed closes | Jan 1, 2027, 18:24 UTC | 1 | 2 | 4 | yes |
 | [openclaw/clawhub](https://github.com/openclaw/clawhub) | clean | Jan 1, 2027, 18:18 UTC | 0 | 0 | 0 | yes |
-| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Jan 1, 2027, 12:27 UTC | 0 | 0 | 0 | yes |
+| [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) | clean | Jan 1, 2027, 18:23 UTC | 0 | 0 | 0 | yes |
 
 
 ## Action Ledger
