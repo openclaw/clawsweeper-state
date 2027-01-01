@@ -3,9 +3,9 @@
   "slug": "openclaw-openclaw",
   "display_name": "OpenClaw",
   "target_repo": "openclaw/openclaw",
-  "state": "Planning review",
-  "detail": "Planner is scanning GitHub for the next review candidates. Selected candidates will be offered to the shared review queue.",
-  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/53150366487",
+  "state": "Apply in progress",
+  "detail": "Starting apply/comment-sync run for up to 40 fresh all closes. Close reasons: all. Close candidate mix: 28 implemented-on-main, 3 duplicate/superseded, 2 needs PR close proof, 23 needs live promotion check, 22 aging/low-signal, 32 policy-sensitive, 34 retry after guard skip, 13 other close candidates. Scan window: 600 records (base_window). Existing Codex automated review comments are updated in place when closing or when comment-only sync is stale by 7 day(s); checkpoints commit every 40 fresh closes; close delay is 2000ms; sync-comments-only=false; item numbers=212126,218110,232324,215605,236367,213057,236997,230297,233199,234036,235778,234207,217724,232475,231111,231833,227364,226031,232537,232533,128217,132303,156394,153205,223254,210909,210810,196656,213611,222272,145753,161735,162196,212036,236866,236131,234475,218115,217177,226673,225990,209388,210701,167093,222602,231134,164122,140955,144614,146348,149269,199019,138040,214483,161388,158752,155353,158840,176304,158841,183901,234583,234607,234608,179864,190230,184263,149965,77969,215345,222654,226529,227773,219167,229232,215109,135178,87790,138924,187552,207824,142769,211046,126532,130219,136976,198910,229608,196052,196379,134472,149320,156484,146631,147935,210852,166629,191580,196545,228262,161249,194962,167154,176348,152768,163794,167149,167156,167212,167213,167209,167217,167210,204821,146341,164178,167109,167153,167147,167155,167211,216657,141346,125333,218861,129366,217695,205992,218485,214264,216740,203027,211562,197353,135290,143015,206296,218144,228002,149322,197832,232030,228825,228820,218745,228821,216038,213529,204239,194832,198282.",
+  "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/53147506596",
   "planned_count": null,
   "planned_capacity": null,
   "planned_shards": null,
@@ -19,90 +19,7 @@
   "failed_review_retry_exhaustions": null,
   "bot_owned_proof_decisions_requested": null,
   "bot_owned_proof_dispatches": null,
-  "apply_health": {
-    "schema_version": 1,
-    "generated_at": "2027-01-01T14:13:26.156Z",
-    "target_repo": "openclaw/openclaw",
-    "mode": "comment_sync",
-    "status": "ok",
-    "summary": "1 examined; 7/40 action records; 0 closed, 4 comments synced, 3 skipped; cursor at #219700.",
-    "examined": 1,
-    "action_records": 7,
-    "processed": 7,
-    "processed_limit": 40,
-    "close_limit": 40,
-    "closed": 0,
-    "comment_synced": 4,
-    "skipped": 3,
-    "skip_reasons": {
-      "kept_open": 1,
-      "skipped_runtime_budget": 2
-    },
-    "lanes": {
-      "closure": {
-        "processed": 0,
-        "closed": 0,
-        "comment_synced": 0,
-        "skipped": 0,
-        "skip_reasons": {}
-      },
-      "comment_sync": {
-        "processed": 7,
-        "closed": 0,
-        "comment_synced": 4,
-        "skipped": 3,
-        "skip_reasons": {
-          "kept_open": 1,
-          "skipped_runtime_budget": 2
-        }
-      }
-    },
-    "next_actions": [
-      {
-        "reason": "skipped_runtime_budget",
-        "count": 2,
-        "bucket": "run_budget",
-        "owner": "clawsweeper",
-        "retryable": true,
-        "label": "Runtime budget",
-        "summary": "The apply lane stopped because it reached its bounded runtime.",
-        "next_step": "Let the next scheduled run continue; tune runtime or batch size if this repeats."
-      },
-      {
-        "reason": "kept_open",
-        "count": 1,
-        "bucket": "inspect",
-        "owner": "maintainer",
-        "retryable": false,
-        "label": "Inspect skip",
-        "summary": "Apply reported an unmapped skip bucket.",
-        "next_step": "Inspect the workflow run and add a deterministic mapping if this repeats."
-      }
-    ],
-    "next_action_buckets": {
-      "inspect": 1,
-      "run_budget": 2
-    },
-    "cycle": {
-      "basis": "not_close_cursor",
-      "apply_ready_count": null,
-      "candidate_counts": null,
-      "window_size": 1,
-      "estimated_full_cycle_windows": null,
-      "estimated_full_cycle_minutes": null,
-      "scheduled_interval_minutes": null,
-      "label": "Cycle estimate is only reported for scheduled close cursor windows."
-    },
-    "attention_reasons": [],
-    "cursor_required": true,
-    "cursor": {
-      "path": "results/comment-sync-cursors/openclaw-openclaw.json",
-      "next_after_number": 219700,
-      "next_after_apply_checked_at": null,
-      "updated_at": "2027-01-01T14:13:11.186Z"
-    },
-    "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/53146344630"
-  },
+  "apply_health": null,
   "last_close_apply_health": {
     "schema_version": 1,
     "generated_at": "2027-01-01T14:03:59.332Z",
@@ -200,5 +117,5 @@
     },
     "run_url": "https://github.com/openclaw/clawsweeper/actions/runs/53144391734"
   },
-  "updated_at": "2027-01-01T14:20:38.541Z"
+  "updated_at": "2027-01-01T14:21:25.257Z"
 }
